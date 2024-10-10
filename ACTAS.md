@@ -1,0 +1,1 @@
+Colección de actas celebradas para el desarrollo del proyecto.
