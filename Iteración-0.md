@@ -1,4 +1,4 @@
-# Iteración 1
+# Iteración 0
 
 ## 1. Introducción
 
