@@ -120,11 +120,11 @@ Hemos considerado oportuno para llevar a cabo la planificación de este proyecto
 
 En este primer acercamiento que hacemos, observamos que el equipo de desarrollo tiene establecidos distintos costes dependiendo de la especialidad que se trata, por lo que lo plasmamos en la siguiente tabla:
 
-![image-20241016230146607](C:\Users\adefe\AppData\Roaming\Typora\typora-user-images\image-20241016230146607.png)
+![image-20241016230146607](https://github.com/user-attachments/assets/0c2c7a95-2b1d-4059-afd3-380c4f3877b2)
 
 Finalmente, confeccionamos esta tabla, donde introducimos los datos que hasta ahora conocemos:
 
-![375723094-c6b886ab-61ca-4160-99b5-c0e9dabe48d9](C:\Users\adefe\AppData\Roaming\Typora\typora-user-images\375723094-c6b886ab-61ca-4160-99b5-c0e9dabe48d9.png)
+![375723094-c6b886ab-61ca-4160-99b5-c0e9dabe48d9](https://github.com/user-attachments/assets/8a0223c9-86c4-4c76-8701-5504ea7ea1bf)
 
 Más adelante, cuando llevemos a cabo la identificación de requisitios y el mapeo de CDU, determinaremos cuantas serán las iteraciones y CDU necesarios, así como la distribución de horas para cada fase, para así poder rellenar esa tabla correctamente.
 
