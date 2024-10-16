@@ -66,7 +66,7 @@ Acordamos celebrar la próxima reunión de control el próximo 16/10 a las 16:00
 
 
 
-# Reunión 0.5 - 11/10/2024
+# Reunión 1 - 11/10/2024
 
 ## Asistentes
 
