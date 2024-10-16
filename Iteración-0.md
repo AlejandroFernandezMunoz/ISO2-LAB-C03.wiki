@@ -394,7 +394,7 @@ Para trabajar de forma más eficiente y rápida, utilizaremos la técnica de los
 
 Esta última será la que utilicemos para determinar de forma precisa a continuación el presupuesto final del proyecto.
 
-### 9. Presupuesto del proyecto
+## 9. Presupuesto del proyecto
 
 Haciendo los cálculos en la tabla:
 
