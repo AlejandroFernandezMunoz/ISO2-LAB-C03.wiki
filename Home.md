@@ -6,7 +6,7 @@ Bienvenido a la página principal de la wiki del proyecto para la asignatura **I
 
 El contenido de la wiki de este proyecto se organiza de la siguiente manera:
 
-- **Actas:** Es el diario de sesiones donde se recoge la evolución semanal del proyecto. Se destina una página a cada una.
+- **Actas:** Es el diario de sesiones donde se recoge la evolución semanal del proyecto. Se anotarán todas ellas en la siguiente página: [Actas](https://github.com/AlejandroFernandezMunoz/ISO2-LAB-C03/wiki/Actas)
 
 - **Iteraciones:** Se recoge el desarrollo de cada uno de los casos de uso. Se destina una página a cada una.
 
