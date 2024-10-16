@@ -12,7 +12,7 @@ El contenido de la wiki de este proyecto se organiza de la siguiente manera:
 
 ## Enunciado del Proyecto
 
-En este proyecto se seguirán las directrices e instrucciones marcadas por el siguiente enunciado: [ENUNCIADO_LAB_ISO2.pdf](https://github.com/user-attachments/files/17401336/ENUNCIADO_LAB_ISO2.pdf)
+En este proyecto se seguirán las directrices e instrucciones marcadas por el siguiente enunciado: [enunciadoPracticaESPv1.13.pdf](https://campusvirtual.uclm.es/mod/resource/view.php?id=429997)
 
 ## Herramientas Utilizadas
 
