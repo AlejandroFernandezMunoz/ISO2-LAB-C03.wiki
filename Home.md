@@ -20,5 +20,6 @@ Durante el desarrollo del proyecto, se utilizan las siguientes herramientas:
 
 - **Visual Paradigm 17.1**
 - **Microsoft Excel**
+- **Microsoft Teams**
 - **Eclipse IDE 2024-06**
 - **Maven 3.9.9**
