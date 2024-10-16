@@ -384,13 +384,13 @@ También nos fijamos en su complejidad técnica. Al utilizarse una arquitectura 
 
 Por tanto, obtenemos estas tablas:
 
-![image-20241016072002245](https://github.com/user-attachments/assets/6cea30da-9820-4d20-9f06-fa3deb1d4cb1)
+![image](https://github.com/user-attachments/assets/502ea88e-71a2-4683-b919-4c5a3400e982)
 
-![image-20241016072029760](https://github.com/user-attachments/assets/2a9dc726-bbdf-4b42-a0ae-6c8b4971626f)
+![image](https://github.com/user-attachments/assets/be46c449-298d-44d8-b309-a27c7d498df0)
 
 Para trabajar de forma más eficiente y rápida, utilizaremos la técnica de los grupos funcionales, que consiste en unir los CDU del cliente y del servidor que se corresponden entre sí sumando ambas cargas de trabajo en cada fase:
 
-![image-20241016072356042](https://github.com/user-attachments/assets/57418a56-895e-4612-82d6-7572299dc462)
+![image](https://github.com/user-attachments/assets/7f031d1f-640d-46ea-8969-9fd8fe2b991a)
 
 Esta última será la que utilicemos para determinar de forma precisa a continuación el presupuesto final del proyecto.
 
@@ -398,6 +398,6 @@ Esta última será la que utilicemos para determinar de forma precisa a continua
 
 Haciendo los cálculos en la tabla:
 
-![image-20241016085149081](https://github.com/user-attachments/assets/db5a8baa-cd2e-43a5-96cc-661dbbb62ec8)
+![image](https://github.com/user-attachments/assets/ad207f22-eda0-4143-9968-50966e6f6e9e)
 
-Obtenemos que el presupuesto final del proyecto rondará aproximadamente 74730€, que eventualmente sería terminado el 24/3.
+Obtenemos que el presupuesto final del proyecto rondará aproximadamente 49870€, que eventualmente sería terminado el 29/01.
