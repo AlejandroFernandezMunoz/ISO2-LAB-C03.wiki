@@ -147,3 +147,122 @@ Para así poder hacer una primera estimación de presupuesto y duración del pro
 - ¿Son todos los requisitos de la documentación casos de uso?
 
 
+------
+
+# Reunión 2 - 16/10/2024
+
+## Asistentes
+
+- Arturo Avilés Morillas
+- Jesús Calleja Soto
+- Alejandro Fernández Muñoz
+- María Belén Gallego-Casilda Sánchez
+- Lucía García Sánchez
+- Elías González Valdepeñas
+
+
+
+## Orden del día
+
+1. Identificar requisitos funcionales
+2. Mapear requisitos funcionales a casos de uso
+3. Hacer una estimación de horas de trabajo
+4. Puesta en situación de tareas a llevar a cabo
+5. Ruegos y preguntas
+6. Fijar la próxima reunión
+
+
+
+### 1. Identificar requisitos funcionales
+
+Lo trabajado en los puntos 1, 2 y 3 se encuentra almacenado en el apartado Iteración 1 de la Wiki. 
+
+Antes de nada, para saber con más precisión con lo que estamos trabajando, incluímos un apartado de introducción donde investigamos de forma breve algunos conceptos, y otro donde describimos el objetivo de este sistema. También confeccionamos una tabla en la que hacemos un breve resumen de la utilidad de cada funcionalidad del sistema.
+
+Tras esto, analizamos los tipos de usuarios presentes en el sistema, adjudicando a cada uno una serie de requisitos funcionales.
+
+Durante la identificación de requisitos funcionales, **nos surge la duda de si son necesarios más requisitos funcionales de los que especificamos**, por lo que lo consultaremos próximamente.
+
+
+
+### 2. Mapear requisitos funcionales a casos de uso
+
+Una vez identificados los requisitos funcionales, procedemos a transformar los requisitos en casos de uso, agrupando uno o varios requisitos funcionales en varios caso de uso (CDU). 
+
+Tras debatir durante un tiempo, obtenemos finalmente 9 casos de uso:
+
+| CDU      | Nombre                                           | RF Incluidos            |
+| -------- | ------------------------------------------------ | ----------------------- |
+| **CDU1** | Configurar y gestionar proyectos de datos        | RF1, RF2, RF4, RF6, RF7 |
+| **CDU2** | Clasificar y organizar datos                     | RF3                     |
+| **CDU3** | Aprobar o rechazar flujos de trabajo             | RF5                     |
+| **CDU4** | Proponer y gestionar datos para el mapa          | RF8, RF9                |
+| **CDU5** | Explorar y descubrir datos en repositorios       | RF10                    |
+| **CDU6** | Solicitar y generar informes de calidad de datos | RF11, RF15              |
+| **CDU7** | Administrar permisos de acceso                   | RF12                    |
+| **CDU8** | Realizar evaluaciones y mediciones de calidad    | RF13, RF14              |
+| **CDU9** | Consultar y usar metadatos                       | RF16                    |
+
+
+
+### 3. Hacer una estimación de horas de trabajo
+
+Hechos los casos de uso, pasamos a hacer una estimación aproximada de las horas de trabajo que van a ser necesarias para llevar a cabo el proyecto, con el objetivo de dar con un presupuesto final.
+
+Para hacerlo, primero tenemos que asignar prioridades a los casos de uso que han sido mapeados previamente. Establecemos 3 niveles de prioridad según la importancia de los casos de uso:
+
+- **Prioridad 1:** Aquellos CDU que resultan fundamentales para la arquitectura del sistema.
+- **Prioridad 2:** Casos de uso que son importantes, pero dependen de los casos de uso de prioridad 1.
+- **Prioridad 3:** Casos de uso más específicos y menos críticos para el sistema.
+
+Con esto, obtenemos:
+
+| CDU      | Nombre                                           | Prioridad |
+| -------- | ------------------------------------------------ | --------- |
+| **CDU1** | Configurar y gestionar proyectos de datos        | 1         |
+| **CDU2** | Clasificar y organizar datos                     | 2         |
+| **CDU3** | Aprobar o rechazar flujos de trabajo             | 3         |
+| **CDU4** | Proponer y gestionar datos para el mapa          | 1         |
+| **CDU5** | Explorar y descubrir datos en repositorios       | 2         |
+| **CDU6** | Solicitar y generar informes de calidad de datos | 1         |
+| **CDU7** | Administrar permisos de acceso                   | 2         |
+| **CDU8** | Realizar evaluaciones y mediciones de calidad    | 3         |
+| **CDU9** | Consultar y usar metadatos                       | 3         |
+
+Hecho esto, hacemos una distribución de horas a cada fase de cada iteración, y finalmente rellenamos la tabla que hicimos en la reunión 0.5, obteniendo así un presupuesto total de 48970€, que calculamos terminará el 29/01.
+
+![Captura de pantalla 2024-10-17 012422](C:\Users\adefe\Pictures\Screenshots\Captura de pantalla 2024-10-17 012422.png)
+
+
+
+### 4. Puesta en situación de tareas a llevar a cabo
+
+Una vez hemos terminado esta planificación, acordamos una serie de tareas que debemos llevar a cabo de cara a la celebración de la próxima reunión:
+
+- **T1 - ALEJANDRO:** Cuadrar la distribución de horas en el Excel para que la fecha de finalización encaje con el 16/12.
+
+- **T2 - LUCÍA:** Tarea dependiente de la finalización de T1. Confeccionar un calendario con los plazos de cada iteración obtenidos con T1. 
+
+- **T3 - ELÍAS/JESÚS:** Confeccionar un diagrama de casos de uso por CDU existente.
+
+- **T4 - BELÉN:** Confeccionar una lista de recursos funcionales adicionales que se podrían añadir a cada caso de uso presente.
+
+- **T5 - ARTURO:** Tarea dependiente de la finalización y del resultado de T4. Ponerse en contacto con los profesores para resolver los ruegos y preguntas establecidos, que se detallan a continuación.
+
+  
+
+### 5. Ruegos y preguntas
+
+Durante la celebración de esta reunión y la planificación del proyecto nos han surgido las siguientes cuestiones:
+
+- **¿Es necesario que haya un número determinado de CDUs por cada integrante del grupo, habiendo por ejemplo 2 CDUs por miembro?**
+
+- **¿Es necesario añadir una serie de requisitos funcionales adicionales a los CDUs existentes?**
+
+- **¿Es necesario que la fecha de finalización del proyecto cuadre con la fecha real de entrega de la práctica en el laboratorio?**
+
+  
+
+### 6. Fijar la próxima reunión
+
+  Acordamos celebrar la próxima reunión de control el próximo martes, 22/10, a las 18:00.
