@@ -1,3 +1,5 @@
+# Iteración 1
+
 ## 1. Introducción
 
 Para saber exactamente en que consiste esta práctica, primero hacemos una breve investigación de los siguientes conceptos:
