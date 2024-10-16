@@ -231,8 +231,8 @@ Con esto, obtenemos:
 
 Hecho esto, hacemos una distribución de horas a cada fase de cada iteración, y finalmente rellenamos la tabla que hicimos en la reunión 0.5, obteniendo así un presupuesto total de 48970€, que calculamos terminará el 29/01.
 
-![Captura de pantalla 2024-10-17 012422](C:\Users\adefe\Pictures\Screenshots\Captura de pantalla 2024-10-17 012422.png)
 
+![Captura de pantalla 2024-10-17 012422](https://github.com/user-attachments/assets/fcb2b980-cc37-4b55-ac19-aec7ca2c513b)
 
 
 ### 4. Puesta en situación de tareas a llevar a cabo
@@ -240,13 +240,9 @@ Hecho esto, hacemos una distribución de horas a cada fase de cada iteración, y
 Una vez hemos terminado esta planificación, acordamos una serie de tareas que debemos llevar a cabo de cara a la celebración de la próxima reunión:
 
 - **T1 - ALEJANDRO:** Cuadrar la distribución de horas en el Excel para que la fecha de finalización encaje con el 16/12.
-
 - **T2 - LUCÍA:** Tarea dependiente de la finalización de T1. Confeccionar un calendario con los plazos de cada iteración obtenidos con T1. 
-
 - **T3 - ELÍAS/JESÚS:** Confeccionar un diagrama de casos de uso por CDU existente.
-
 - **T4 - BELÉN:** Confeccionar una lista de recursos funcionales adicionales que se podrían añadir a cada caso de uso presente.
-
 - **T5 - ARTURO:** Tarea dependiente de la finalización y del resultado de T4. Ponerse en contacto con los profesores para resolver los ruegos y preguntas establecidos, que se detallan a continuación.
 
   
@@ -256,9 +252,7 @@ Una vez hemos terminado esta planificación, acordamos una serie de tareas que d
 Durante la celebración de esta reunión y la planificación del proyecto nos han surgido las siguientes cuestiones:
 
 - **¿Es necesario que haya un número determinado de CDUs por cada integrante del grupo, habiendo por ejemplo 2 CDUs por miembro?**
-
 - **¿Es necesario añadir una serie de requisitos funcionales adicionales a los CDUs existentes?**
-
 - **¿Es necesario que la fecha de finalización del proyecto cuadre con la fecha real de entrega de la práctica en el laboratorio?**
 
   
