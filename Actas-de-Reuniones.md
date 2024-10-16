@@ -71,11 +71,8 @@ Acordamos celebrar la próxima reunión de control el próximo 16/10 a las 16:00
 ## Asistentes
 
 - Jesús Calleja Soto
-
 - Alejandro Fernández Muñoz
-
 - María Belén Gallego-Casilda Sánchez
-
 - Lucía García Sánchez
 
   
@@ -85,10 +82,8 @@ Acordamos celebrar la próxima reunión de control el próximo 16/10 a las 16:00
 Aprovechando lo estrechamente relacionados que se encuentran este proyecto y el trabajo teórico, utilizamos el espacio que brinda la sesión de teoría destinada al avance en el trabajo teórico para, de manera improvisada, seguir avanzando en el proyecto, con lo siguientes puntos a llevar acabo:
 
 1. Analizar detalladamente el enunciado
-
-1. Puesta en situación de tareas a llevar a cabo
-
-1. Ruegos y preguntas
+2. Puesta en situación de tareas a llevar a cabo
+3. Ruegos y preguntas
 
 
 ### 1. Analizar detalladamente el enunciado
@@ -140,7 +135,6 @@ Más adelante, cuando llevemos a cabo la identificación de requisitios y el map
 Una vez hecho este primer acercamiento, establecemos que los siguientes puntos a llevar a cabo son:
 
 - **Identificar requisitos funcionales en el enunciado**
-
 - **Mapear requisitos funcionales en casos de uso (CDU)**
 
 Para así poder hacer una primera estimación de presupuesto y duración del proyecto con la distribución de horas para cada caso de uso.
