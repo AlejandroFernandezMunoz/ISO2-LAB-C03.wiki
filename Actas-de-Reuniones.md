@@ -16,7 +16,7 @@
 1. [Determinar los roles que ocupa cada miembro del equipo](#1-determinar-los-roles-que-ocupa-cada-miembro-del-equipo)
 2. [Puesta en situación de tareas a llevar a cabo](#2-puesta-en-situación-de-tareas-a-llevar-a-cabo)
 3. [Ruegos y preguntas](#3-ruegos-y-preguntas)
-4. [Fijar la próxima reunión](#4-fijar-la-proxima-reunion)
+4. [Fijar la próxima reunión](#4-fijar-la-próxima-reunión)
 
 
 
@@ -81,9 +81,9 @@ Acordamos celebrar la próxima reunión de control el próximo 16/10 a las 16:00
 
 Aprovechando lo estrechamente relacionados que se encuentran este proyecto y el trabajo teórico, utilizamos el espacio que brinda la sesión de teoría destinada al avance en el trabajo teórico para, de manera improvisada, seguir avanzando en el proyecto, con lo siguientes puntos a llevar acabo:
 
-1. Analizar detalladamente el enunciado
-2. Puesta en situación de tareas a llevar a cabo
-3. Ruegos y preguntas
+1. [Analizar detalladamente el enunciado](#1-analizar-detalladamente-el-enunciado)
+2. [Puesta en situación de tareas a llevar a cabo](#2-puesta-en-situación-de-tareas-a-llevar-a-cabo-1)
+3. [Ruegos y preguntas](#3-ruegos-y-preguntas-1)
 
 
 ### 1. Analizar detalladamente el enunciado
@@ -163,13 +163,13 @@ Para así poder hacer una primera estimación de presupuesto y duración del pro
 
 ## Orden del día
 
-1. Identificar requisitos funcionales
-2. Mapear requisitos funcionales a casos de uso
-3. Hacer una estimación de horas de trabajo
-4. Sobre GitHub
-5. Puesta en situación de tareas a llevar a cabo
-6. Ruegos y preguntas
-7. Fijar la próxima reunión
+1. [Identificar requisitos funcionales](#1-identificar-requisitos-funcionales)
+2. [Mapear requisitos funcionales a casos de uso](#2-mapear-requisitos-funcionales-a-casos-de-uso)
+3. [Hacer una estimación de horas de trabajo](#3-hacer-una-estimación-de-horas-de-trabajo)
+4. [Sobre GitHub](#4-sobre-github)
+5. [Puesta en situación de tareas a llevar a cabo](#5-puesta-en-situación-de-tareas-a-llevar-a-cabo)
+6. [Ruegos y preguntas](#6-ruegos-y-preguntas)
+7. [Fijar la próxima reunión](#7-fijar-la-próxima-reunión)
 
 
 
