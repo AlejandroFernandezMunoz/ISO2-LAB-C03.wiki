@@ -250,6 +250,7 @@ Una vez hemos terminado esta planificación, acordamos una serie de tareas que d
 
 Durante la celebración de esta reunión y la planificación del proyecto nos han surgido las siguientes cuestiones:
 
+- [¿Es óptimo el número de casos de uso extraído o debería ser mayor/menor?](https://github.com/AlejandroFernandezMunoz/ISO2-LAB-C03/issues/5)
 - [¿Es necesario que haya un número determinado de CDUs por cada integrante del grupo?](https://github.com/AlejandroFernandezMunoz/ISO2-LAB-C03/issues/2)
 - [¿Es necesario añadir una serie de requisitos funcionales adicionales a los CDUs existentes?](https://github.com/AlejandroFernandezMunoz/ISO2-LAB-C03/issues/3)
 - [¿Es necesario que la fecha de finalización del proyecto cuadre con la fecha real de entrega de la práctica en el laboratorio?](https://github.com/AlejandroFernandezMunoz/ISO2-LAB-C03/issues/4)
