@@ -396,7 +396,7 @@ Esta última será la que utilicemos para determinar de forma precisa a continua
 
 ## 9. Presupuesto del proyecto
 
-Haciendo los cálculos en la tabla:
+Haciendo los cálculos en la [tabla](https://pruebasaluuclm-my.sharepoint.com/:x:/g/personal/alejandro_fdez3_alu_uclm_es/ES-ZhgLuq0BLrI3MF1Wi33kBgojH0JsBeHnxK0OSDoZCZg?e=0LJ14q):
 
 ![image](https://github.com/user-attachments/assets/ad207f22-eda0-4143-9968-50966e6f6e9e)
 
