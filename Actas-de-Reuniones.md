@@ -228,7 +228,7 @@ Con esto, obtenemos:
 | **CDU8** | Realizar evaluaciones y mediciones de calidad    | 3         |
 | **CDU9** | Consultar y usar metadatos                       | 3         |
 
-Hecho esto, hacemos una distribución de horas a cada fase de cada iteración, y finalmente rellenamos la [tabla](https://pruebasaluuclm-my.sharepoint.com/:x:/g/personal/alejandro_fdez3_alu_uclm_es/ES-ZhgLuq0BLrI3MF1Wi33kBgojH0JsBeHnxK0OSDoZCZg?e=0LJ14q) que hicimos en la reunión 0.5, obteniendo así un presupuesto total de 49870€, que calculamos terminará el 29/01.
+Hecho esto, hacemos una distribución de horas a cada fase de cada iteración, y finalmente rellenamos la [tabla](https://pruebasaluuclm-my.sharepoint.com/:x:/g/personal/alejandro_fdez3_alu_uclm_es/ES-ZhgLuq0BLrI3MF1Wi33kBgojH0JsBeHnxK0OSDoZCZg?e=0LJ14q) que hicimos en la reunión 1, obteniendo así un presupuesto total de 49870€, que calculamos terminará el 29/01.
 
 
 ![Captura de pantalla 2024-10-17 012422](https://github.com/user-attachments/assets/fcb2b980-cc37-4b55-ac19-aec7ca2c513b)
