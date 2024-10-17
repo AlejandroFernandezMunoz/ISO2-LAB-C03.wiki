@@ -144,7 +144,6 @@ Para así poder hacer una primera estimación de presupuesto y duración del pro
 ### 3. Ruegos y preguntas
 
 - [¿Son todos los requisitos que salen en la documentación del proyecto funcionales?](https://github.com/AlejandroFernandezMunoz/ISO2-LAB-C03/issues/1)
-- ¿Son todos los requisitos de la documentación casos de uso?
 
 
 ------
