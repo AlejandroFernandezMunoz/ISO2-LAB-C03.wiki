@@ -259,4 +259,4 @@ Durante la celebración de esta reunión y la planificación del proyecto nos ha
 
 ### 6. Fijar la próxima reunión
 
-  Acordamos celebrar la próxima reunión de control el próximo martes, 22/10, a las 18:00.
+  Acordamos celebrar la próxima reunión de control el próximo martes 22/10, a las 18:00.
