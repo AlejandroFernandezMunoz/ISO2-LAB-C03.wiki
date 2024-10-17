@@ -166,9 +166,10 @@ Para así poder hacer una primera estimación de presupuesto y duración del pro
 1. Identificar requisitos funcionales
 2. Mapear requisitos funcionales a casos de uso
 3. Hacer una estimación de horas de trabajo
-4. Puesta en situación de tareas a llevar a cabo
-5. Ruegos y preguntas
-6. Fijar la próxima reunión
+4. Sobre GitHub
+5. Puesta en situación de tareas a llevar a cabo
+6. Ruegos y preguntas
+7. Fijar la próxima reunión
 
 
 
@@ -234,7 +235,13 @@ Hecho esto, hacemos una distribución de horas a cada fase de cada iteración, y
 ![Captura de pantalla 2024-10-17 012422](https://github.com/user-attachments/assets/fcb2b980-cc37-4b55-ac19-aec7ca2c513b)
 
 
-### 4. Puesta en situación de tareas a llevar a cabo
+### 4. Sobre GitHub
+Las dudas que nos surgían inicialmente como grupo con la utilización de GitHub han sido resueltas en gran medida, puesto que Lucía, en calidad de experta en GitHub, ha confeccionado un tutorial en PDF de los aspectos básicos de su configuración, que nos servirá de referencia para utilizarlo en el futuro.
+
+[Tutorial GitHub.pdf](https://github.com/user-attachments/files/17404726/Tutorial.GitHub.pdf)
+
+
+### 5. Puesta en situación de tareas a llevar a cabo
 
 Una vez hemos terminado esta planificación, acordamos una serie de tareas que debemos llevar a cabo de cara a la celebración de la próxima reunión:
 
@@ -246,7 +253,7 @@ Una vez hemos terminado esta planificación, acordamos una serie de tareas que d
 
   
 
-### 5. Ruegos y preguntas
+### 6. Ruegos y preguntas
 
 Durante la celebración de esta reunión y la planificación del proyecto nos han surgido las siguientes cuestiones:
 
@@ -257,6 +264,6 @@ Durante la celebración de esta reunión y la planificación del proyecto nos ha
 
   
 
-### 6. Fijar la próxima reunión
+### 7. Fijar la próxima reunión
 
   Acordamos celebrar la próxima reunión de control el próximo martes 22/10, a las 18:00.
