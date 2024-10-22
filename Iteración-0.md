@@ -290,9 +290,9 @@ Este caso de uso se destina a la funcionalidad del requisito RF16, ya que consul
   Los usuarios de metadatos pueden consultar los metadatos disponibles para su trabajo, respetando las restricciones de acceso.
 
 
-### Diagrama de casos de uso en Visual Paradigm
+### Diagrama de casos de uso
 
-Llevamos a cabo un diagrama de los casos de uso extraídos para visualizar gráficamente las relaciones entre los CDU y los distintos tipos de usuario: [Descargar PDF](https://github.com/user-attachments/files/17479617/Diagrama.de.Casos.de.Uso.22_10.pdf)
+Llevamos a cabo un diagrama de los casos de uso extraídos mediante la herramienta Visual Paradigm para visualizar gráficamente las relaciones entre los CDU y los distintos tipos de usuario: [Descargar PDF](https://github.com/user-attachments/files/17479617/Diagrama.de.Casos.de.Uso.22_10.pdf)
 
 ![CDUISOII](https://github.com/user-attachments/assets/84b12c90-008d-44ec-9101-81b77ebc929e)
 
