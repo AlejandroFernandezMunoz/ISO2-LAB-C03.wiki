@@ -291,9 +291,10 @@ Este caso de uso se destina a la funcionalidad del requisito RF16, ya que consul
 
 
 ### Diagrama de casos de uso en Visual Paradigm
-Llevamos a cabo un diagrama de los casos de uso extraídos para visualizar gráficamente las relaciones entre los CDU y los distintos tipos de usuario:
+
+Llevamos a cabo un diagrama de los casos de uso extraídos para visualizar gráficamente las relaciones entre los CDU y los distintos tipos de usuario: [Descargar PDF](https://github.com/user-attachments/files/17479617/Diagrama.de.Casos.de.Uso.22_10.pdf)
+
 ![CDUISOII](https://github.com/user-attachments/assets/84b12c90-008d-44ec-9101-81b77ebc929e)
-[Descargar PDF](https://github.com/user-attachments/files/17479617/Diagrama.de.Casos.de.Uso.22_10.pdf)
 
 ## 8. Detalles del proyecto
 
