@@ -229,10 +229,10 @@ Con esto, obtenemos:
 | **CDU8** | Realizar evaluaciones y mediciones de calidad    | 3         |
 | **CDU9** | Consultar y usar metadatos                       | 3         |
 
-Hecho esto, hacemos una distribución de horas a cada fase de cada iteración, y finalmente rellenamos la [tabla](https://pruebasaluuclm-my.sharepoint.com/:x:/g/personal/alejandro_fdez3_alu_uclm_es/ES-ZhgLuq0BLrI3MF1Wi33kBgojH0JsBeHnxK0OSDoZCZg?e=0LJ14q) que hicimos en la reunión 1, obteniendo así un presupuesto total de 49870€, que calculamos terminará el 29/01.
+Hecho esto, hacemos una distribución de horas a cada fase de cada iteración, y finalmente rellenamos la [tabla](https://pruebasaluuclm-my.sharepoint.com/:x:/g/personal/alejandro_fdez3_alu_uclm_es/ES-ZhgLuq0BLrI3MF1Wi33kBgojH0JsBeHnxK0OSDoZCZg?e=0LJ14q) que hicimos en la reunión 1, obteniendo así un presupuesto total de 74730€, que calculamos terminará el 24/03/2025.
 
+![image-20241022190644740](https://github.com/user-attachments/assets/49db9d06-5e09-4b71-8dfb-e85811d2f9ac)
 
-![Captura de pantalla 2024-10-17 012422](https://github.com/user-attachments/assets/fcb2b980-cc37-4b55-ac19-aec7ca2c513b)
 
 
 ### 4. Sobre GitHub
@@ -267,3 +267,89 @@ Durante la celebración de esta reunión y la planificación del proyecto nos ha
 ### 7. Fijar la próxima reunión
 
   Acordamos celebrar la próxima reunión de control el próximo martes 22/10, a las 18:00.
+
+
+
+------
+
+
+
+# Reunión 3 - 22/11/2024
+
+## Asistentes
+
+- Arturo Avilés Morillas
+- Jesús Calleja Soto
+- Alejandro Fernández Muñoz
+- María Belén Gallego-Casilda Sánchez
+- Lucía García Sánchez
+- Elías González Valdepeñas
+
+
+
+## Orden del día
+
+1. Revisar avance de las tareas asignadas
+2. Puesta en situación de tareas a llevar a cabo
+3. Ruegos y preguntas
+4. Fijar la próxima reunión
+
+
+
+### 1. Revisar avance de las tareas asignadas
+
+Llevamos a cabo una puesta en común de las tareas que nos comprometimos a llevar a cabo en la pasada reunión.
+
+- **T1 - ALEJANDRO:** Se ajustan las horas asignadas a cada una de las fases, obteniendo finalmente un presupuesto final del proyecto de unos 49870€, con finalización el 29/01/2025 con la siguiente tabla:
+
+  ![Captura de pantalla 2024-10-17 012422](https://github.com/user-attachments/assets/fcb2b980-cc37-4b55-ac19-aec7ca2c513b)
+
+  Los cambios se han reflejado correspondientemente en el [excel](https://pruebasaluuclm-my.sharepoint.com/:x:/g/personal/alejandro_fdez3_alu_uclm_es/ES-ZhgLuq0BLrI3MF1Wi33kBgojH0JsBeHnxK0OSDoZCZg?e=0LJ14q) compartido en este proyecto y en la página de la wiki de la [Iteración 0](https://github.com/AlejandroFernandezMunoz/ISO2-LAB-C03/wiki/%232-Iteraci%C3%B3n-0). Sigue estando algo distanciado de la fecha real de entrega de este proyecto, no obstante, decidimos mantenerla de momento a la espera de obtener retroactivlidad en la [resolución del issue abierto en la reunión pasada correspondiente a este aspecto](https://github.com/AlejandroFernandezMunoz/ISO2-LAB-C03/issues/4).
+
+  
+
+- **T2 - LUCÍA:** Se confecciona un calendario para visualizar gráficamente como se distribuyen los días teniendo en cuenta los fines de semana y festivos, incorporando los últimos cambios de fechas establecidos en la resolución de **T1**, que se puede encontrar en su [excel](https://pruebasaluuclm-my.sharepoint.com/:x:/g/personal/alejandro_fdez3_alu_uclm_es/Ea4V96dGMpdMpujh7cIpLwUB6-m5KdrqM5lz3FknlcRgsg?e=nV3ud7) y en la página de la wiki de la [Iteración 0](https://github.com/AlejandroFernandezMunoz/ISO2-LAB-C03/wiki/%232-Iteraci%C3%B3n-0):
+
+![image-20241022194009383](https://github.com/user-attachments/assets/4809ca99-0c26-4d6c-931f-07ff938c6685)
+
+  Lógicamente, el calendario está sujeto a los plazos fijados por **T1**, por lo que es probable que pueda sufrir cambios en el futuro.
+
+
+
+- **T3 - ELÍAS/JESÚS:** Se confecciona un [diagrama de casos de uso general](https://github.com/user-attachments/files/17479576/Diagrama.de.Casos.de.Uso.22_10.pdf) en el que se representa la relación de los casos de uso con los usuarios implicados en cada uno, para ver tener una visión más amplia del proyecto:
+
+  ![CDUISOII](https://github.com/user-attachments/assets/84b12c90-008d-44ec-9101-81b77ebc929e)
+  
+  Durante su confección, surge la duda de si sería necesario hacer un diagrama de casos de uso por CDU presente en el mapeado de casos de uso hecho en la anterior reunión, que se incluirá como issue. Se añade a la página de la wiki de la [Iteración 0](https://github.com/AlejandroFernandezMunoz/ISO2-LAB-C03/wiki/%232-Iteraci%C3%B3n-0).
+  
+  
+  
+- **T4 - BELÉN:** Se lleva a cabo una lista donde se sugieren una serie de posibles requisitos funcionales que podrían ser añadidos a cada uno de los casos de uso mapeados. [(Descargar PDF)](https://github.com/user-attachments/files/17480410/LISTA.DE.RECURSOS.FUNCIONALES.ADICIONALES.PARA.CADA.CASO.DE.USO.pdf)
+
+
+
+- **T5 - ARTURO:** Se establece que, gracias a los conocimientos obtenidos sobre el funcionamiento de GitHub, el método para reportar dudas e incidencias será mediante la utilización de la pestaña **issues** de GitHub, por tanto, se añade la lista de requisitos funcionales realizada en **T4** al [issue creado en la reunión anterior para este tema](https://github.com/AlejandroFernandezMunoz/ISO2-LAB-C03/issues/3), que se revisará en el próximo control de proyectos.
+
+  
+
+### 2. Puesta en situación de tareas a llevar a cabo
+
+Acordamos que, en la siguiente reunión, si el feedback que recibimos acerca de la adición de RF adicionales es positivo, debatiremos si es conveniente añadirlos o si conviene por el contrario dejarlos para posibles ampliaciones que hagamos de esta aplicación en el futuro, así como para otras funciones importantes relacionadas con el mantenimiento de la aplicación a largo plazo. 
+
+También corregiremos lo que sea oportuno de la resolución de los issues encontrados.
+
+
+
+### 3. Ruegos y preguntas
+
+Durante la celebración de esta reunión y la planificación del proyecto nos han surgido las siguientes cuestiones:
+
+- [¿Se prefiere tener un diagrama de casos de uso global o varios más individualizados?](https://github.com/AlejandroFernandezMunoz/ISO2-LAB-C03/issues/6)
+
+
+
+### 4. Fijar la próxima reunión
+
+Acordamos celebrar la próxima reunión de control el próximo martes 29/10, a las 18:00.
+
+
