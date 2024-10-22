@@ -1,4 +1,4 @@
-# Wiki - Página principal
+# Wiki
 
 Bienvenido a la página principal de la wiki del proyecto para la asignatura **Ingeniería del Software 2**. Aquí encontrarás información de carácter general sobre los aspectos que envuelven el desarrollo del proyecto.
 
