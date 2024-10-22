@@ -29,4 +29,5 @@ Tutorial de GitHub: [Tutorial GitHub.pdf](https://github.com/user-attachments/fi
 
 Tabla de planificación: [ITERACION_0.xlsm](https://pruebasaluuclm-my.sharepoint.com/:x:/g/personal/alejandro_fdez3_alu_uclm_es/ES-ZhgLuq0BLrI3MF1Wi33kBgojH0JsBeHnxK0OSDoZCZg?e=0LJ14q)
 
-Diagrama de casos de uso: ![CDUISOII](https://github.com/user-attachments/assets/a263d741-6eb7-48f1-89d1-b07c4ab81cb8)
+Diagrama de casos de uso: [Diagrama de Casos de Uso 22_10.pdf](https://github.com/user-attachments/files/17479576/Diagrama.de.Casos.de.Uso.22_10.pdf)
+
