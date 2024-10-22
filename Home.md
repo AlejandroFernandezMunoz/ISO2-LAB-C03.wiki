@@ -26,6 +26,8 @@ Durante el desarrollo del proyecto, se utilizan las siguientes herramientas:
 - **Maven 3.9.9**
 
 ## Útiles
+Colección de archivos y descargables utilizados en el proyecto:
+
 Tutorial de GitHub: [Tutorial GitHub.pdf](https://github.com/user-attachments/files/17404726/Tutorial.GitHub.pdf)
 
 Tabla de planificación: [ITERACION_0.xlsm](https://pruebasaluuclm-my.sharepoint.com/:x:/g/personal/alejandro_fdez3_alu_uclm_es/ES-ZhgLuq0BLrI3MF1Wi33kBgojH0JsBeHnxK0OSDoZCZg?e=0LJ14q)
