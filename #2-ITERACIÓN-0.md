@@ -406,3 +406,10 @@ Haciendo los cálculos en la [tabla](https://pruebasaluuclm-my.sharepoint.com/:x
 ![image](https://github.com/user-attachments/assets/ad207f22-eda0-4143-9968-50966e6f6e9e)
 
 Obtenemos que el presupuesto final del proyecto rondará aproximadamente 49870€, que eventualmente sería terminado el 29/01.
+
+## 10. Calendario
+
+Para tener una visión más clara de como se distribuyen los fines de semana y festivos en el desarrollo de cada una de las fases del proyecto, desarrollamos el siguiente calendario:
+
+![image-20241022194009383](https://github.com/user-attachments/assets/c83101ea-f250-4a6b-bcdc-80ef3ea0783b)
+
