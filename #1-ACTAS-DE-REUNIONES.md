@@ -1,8 +1,8 @@
 # ÍNDICE
-- [Reunión 0 - 09/10/2024](#reunión-0---09102024)
-- [Reunión 1 - 11/10/2024](#reunión-1---11102024)
-- [Reunión 2 - 16/10/2024](#reunión-2---16102024)
-- [Reunión 3 - 22/10/2024](#reunión-3---22102024)
+- [Reunión 0 - 09/10/2024](#reunión-0---09102024-)
+- [Reunión 1 - 11/10/2024](#reunión-1---11102024-)
+- [Reunión 2 - 16/10/2024](#reunión-2---16102024-)
+- [Reunión 3 - 22/10/2024](#reunión-3---22102024-)
 
 # Reunión 0 - 09/10/2024 [(^)](https://github.com/AlejandroFernandezMunoz/ISO2-LAB-C03/wiki/%231-ACTAS-DE-REUNIONES)
 
