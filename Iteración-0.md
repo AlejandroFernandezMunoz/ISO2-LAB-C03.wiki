@@ -289,6 +289,9 @@ Este caso de uso se destina a la funcionalidad del requisito RF16, ya que consul
 - **Descripción:** 
   Los usuarios de metadatos pueden consultar los metadatos disponibles para su trabajo, respetando las restricciones de acceso.
 
+
+##Diagrama de casos de uso en visual paradigm
+
 ![Diagrama de casos de uso en visual paradigm](https://github.com/AlejandroFernandezMunoz/ISO2-LAB-C03/blob/main/CDUISOII.jpg)
 
 ## 8. Detalles del proyecto
