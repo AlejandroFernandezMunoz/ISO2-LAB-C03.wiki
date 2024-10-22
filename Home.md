@@ -8,7 +8,8 @@ El contenido de la wiki de este proyecto se organiza de la siguiente manera:
 
 - **Actas:** Es el diario de sesiones donde se recoge la evolución semanal del proyecto. Se anotarán todas ellas en la siguiente página: [ACTAS](https://github.com/AlejandroFernandezMunoz/ISO2-LAB-C03/wiki/Actas)
 
-- **Iteraciones:** Se recoge el desarrollo de cada uno de los casos de uso. Se destina una página a cada una.
+- **Iteraciones:** Se recoge el desarrollo de cada uno de los casos de uso en las siguientes páginas:
+  - Iteración 0 [(ver página)](https://github.com/AlejandroFernandezMunoz/ISO2-LAB-C03/wiki/Iteraci%C3%B3n-0)
 
 ## Enunciado del Proyecto
 
