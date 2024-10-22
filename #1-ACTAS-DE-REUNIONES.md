@@ -311,11 +311,11 @@ Llevamos a cabo una puesta en común de las tareas que nos comprometimos a lleva
 
   ![Captura de pantalla 2024-10-17 012422](https://github.com/user-attachments/assets/fcb2b980-cc37-4b55-ac19-aec7ca2c513b)
 
-  Los cambios se han reflejado correspondientemente en el [excel](https://pruebasaluuclm-my.sharepoint.com/:x:/g/personal/alejandro_fdez3_alu_uclm_es/ES-ZhgLuq0BLrI3MF1Wi33kBgojH0JsBeHnxK0OSDoZCZg?e=0LJ14q) compartido en este proyecto y en la página de la wiki de la [Iteración 0](https://github.com/AlejandroFernandezMunoz/ISO2-LAB-C03/wiki/%232-Iteraci%C3%B3n-0). Sigue estando algo distanciado de la fecha real de entrega de este proyecto, no obstante, decidimos mantenerla de momento a la espera de obtener retroactivlidad en la [resolución del issue abierto en la reunión pasada correspondiente a este aspecto](https://github.com/AlejandroFernandezMunoz/ISO2-LAB-C03/issues/4).
+  Los cambios se han reflejado correspondientemente en el [excel](https://pruebasaluuclm-my.sharepoint.com/:x:/g/personal/alejandro_fdez3_alu_uclm_es/ES-ZhgLuq0BLrI3MF1Wi33kBgojH0JsBeHnxK0OSDoZCZg?e=0LJ14q) compartido en este proyecto y en la página de la wiki de la [Iteración 0](https://github.com/AlejandroFernandezMunoz/ISO2-LAB-C03/wiki/%232-ITERACI%C3%93N-0). Sigue estando algo distanciado de la fecha real de entrega de este proyecto, no obstante, decidimos mantenerla de momento a la espera de obtener retroactividad en la [resolución del issue abierto en la reunión pasada correspondiente a este aspecto](https://github.com/AlejandroFernandezMunoz/ISO2-LAB-C03/issues/4).
 
   
 
-- **T2 - LUCÍA:** Se confecciona un calendario para visualizar gráficamente como se distribuyen los días teniendo en cuenta los fines de semana y festivos, incorporando los últimos cambios de fechas establecidos en la resolución de **T1**, que se puede encontrar en su [excel](https://pruebasaluuclm-my.sharepoint.com/:x:/g/personal/alejandro_fdez3_alu_uclm_es/Ea4V96dGMpdMpujh7cIpLwUB6-m5KdrqM5lz3FknlcRgsg?e=nV3ud7) y en la página de la wiki de la [Iteración 0](https://github.com/AlejandroFernandezMunoz/ISO2-LAB-C03/wiki/%232-Iteraci%C3%B3n-0):
+- **T2 - LUCÍA:** Se confecciona un calendario para visualizar gráficamente como se distribuyen los días teniendo en cuenta los fines de semana y festivos, incorporando los últimos cambios de fechas establecidos en la resolución de **T1**, que se puede encontrar en su [excel](https://pruebasaluuclm-my.sharepoint.com/:x:/g/personal/alejandro_fdez3_alu_uclm_es/Ea4V96dGMpdMpujh7cIpLwUB6-m5KdrqM5lz3FknlcRgsg?e=nV3ud7) y en la página de la wiki de la [Iteración 0](https://github.com/AlejandroFernandezMunoz/ISO2-LAB-C03/wiki/%232-ITERACI%C3%93N-0):
 
 ![image-20241022194009383](https://github.com/user-attachments/assets/4809ca99-0c26-4d6c-931f-07ff938c6685)
 
@@ -327,7 +327,7 @@ Llevamos a cabo una puesta en común de las tareas que nos comprometimos a lleva
 
   ![CDUISOII](https://github.com/user-attachments/assets/84b12c90-008d-44ec-9101-81b77ebc929e)
   
-  Durante su confección, surge la duda de si sería necesario hacer un diagrama de casos de uso por CDU presente en el mapeado de casos de uso hecho en la anterior reunión, que se incluirá como issue. Se añade a la página de la wiki de la [Iteración 0](https://github.com/AlejandroFernandezMunoz/ISO2-LAB-C03/wiki/%232-Iteraci%C3%B3n-0).
+  Durante su confección, surge la duda de si sería necesario hacer un diagrama de casos de uso por CDU presente en el mapeado de casos de uso hecho en la anterior reunión, que se incluirá como issue. Se añade a la página de la wiki de la [Iteración 0](https://github.com/AlejandroFernandezMunoz/ISO2-LAB-C03/wiki/%232-ITERACI%C3%93N-0).
   
   
   
