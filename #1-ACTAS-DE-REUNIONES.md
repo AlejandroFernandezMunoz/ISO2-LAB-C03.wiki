@@ -2,7 +2,7 @@
 - [Reunión 0 - 09/10/2024](#reunión-0---09102024)
 - [Reunión 1 - 11/10/2024](#reunión-1---11102024)
 - [Reunión 2 - 16/10/2024](#reunión-2---16102024)
-- [Reunión 3 - 22/11/2024](#reunión-3---22112024)
+- [Reunión 3 - 22/10/2024](#reunión-3---22102024)
 
 # Reunión 0 - 09/10/2024
 
@@ -280,7 +280,7 @@ Durante la celebración de esta reunión y la planificación del proyecto nos ha
 
 
 
-# Reunión 3 - 22/11/2024
+# Reunión 3 - 22/10/2024
 
 ## Asistentes
 
