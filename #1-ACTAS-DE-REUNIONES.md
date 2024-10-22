@@ -64,7 +64,7 @@ No se encuentran en esta primera reunión ruegos o preguntas.
 
 ### 4. Fijar la próxima reunión
 
-Acordamos celebrar la próxima reunión de control el próximo 16/10 a las 16:00.
+Acordamos celebrar la próxima reunión de control el [próximo 16/10 a las 16:00](https://calendar.google.com/calendar/render?action=TEMPLATE&text=Reunión+de+Proyecto+2&dates=20241016T160000Z/20241016T170000Z&details=Discusión+sobre+el+proyecto+2&location=Microsoft+Teams).
 
 
 
@@ -272,7 +272,7 @@ Durante la celebración de esta reunión y la planificación del proyecto nos ha
 
 ### 7. Fijar la próxima reunión
 
-  Acordamos celebrar la próxima reunión de control el próximo martes 22/10, a las 18:00.
+  Acordamos celebrar la próxima reunión de control el [próximo martes 22/10, a las 18:00](https://calendar.google.com/calendar/render?action=TEMPLATE&text=Reunión+de+Proyecto+3&dates=20241022T180000Z/20241022T190000Z&details=Discusión+sobre+el+proyecto+3&location=Microsoft+Teams).
 
 
 
@@ -356,6 +356,6 @@ Durante la celebración de esta reunión y la planificación del proyecto nos ha
 
 ### 4. Fijar la próxima reunión
 
-Acordamos celebrar la próxima reunión de control el próximo martes 29/10, a las 18:00.
+Acordamos celebrar la próxima reunión de control el [próximo martes 29/10, a las 18:00](https://calendar.google.com/calendar/render?action=TEMPLATE&text=Reunión+de+Proyecto+4&dates=20241029T180000Z/20241029T190000Z&details=Discusión+sobre+el+proyecto+4&location=Microsoft+Teams).
 
 
