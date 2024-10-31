@@ -357,7 +357,8 @@ Durante la celebración de esta reunión y la planificación del proyecto nos ha
 
 ### 4. Fijar la próxima reunión
 
-Acordamos celebrar la próxima reunión de control el próximo martes 29/10, a las 18:00. [(añadir a Google Calendar)](https://calendar.google.com/calendar/render?action=TEMPLATE&text=Reunión+de+Proyecto+4&dates=20241029T170000Z/20241029T180000Z&details=Discusión+sobre+el+proyecto+4&location=Microsoft+Teams)
+Acordamos celebrar la próxima reunión de control el próximo sábado 02/11, a las 18:00. [(añadir a Google Calendar)](https://calendar.google.com/calendar/render?action=TEMPLATE&text=Reunión+de+Proyecto+4&dates=20241102T170000Z/20241102T180000Z&details=Discusión+sobre+el+proyecto+4&location=Microsoft+Teams)
+
 
 
 
