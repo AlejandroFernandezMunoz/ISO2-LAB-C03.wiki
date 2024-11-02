@@ -3,6 +3,7 @@
 - [Reunión 1 - 11/10/2024](#reunión-1---11102024-)
 - [Reunión 2 - 16/10/2024](#reunión-2---16102024-)
 - [Reunión 3 - 22/10/2024](#reunión-3---22102024-)
+- [Reunión 4 - 02/11/2024](#reunión-4---02112024-)
 
 # Reunión 0 - 09/10/2024 [(^)](#índice)
 
@@ -380,11 +381,11 @@ Acordamos celebrar la próxima reunión de control el próximo sábado 02/11, a 
 
 ## Orden del día
 
-1. **Analizar el feedback y cerrar issues**
-2. **Puesta en situación de tareas a llevar a cabo**
-3. **Repartir las tareas**
-4. **Ruegos y preguntas**
-5. **Fijar la próxima reunión**
+1. [Analizar el feedback y cerrar issues](#1-analizar-el-feedback-y-cerrar-issues)
+2. [Puesta en situación de tareas a llevar a cabo](#2-puesta-en-situación-de-tareas-a-llevar-a-cabo-3)
+3. [Repartir las tareas](#3-repartir-las-tareas)
+4. [Ruegos y preguntas](#4-ruegos-y-preguntas)
+5. [Fijar la próxima reunión](#5-fijar-la-próxima-reunión)
 
 
 
