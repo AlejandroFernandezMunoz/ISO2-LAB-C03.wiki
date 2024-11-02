@@ -357,8 +357,129 @@ Durante la celebración de esta reunión y la planificación del proyecto nos ha
 
 ### 4. Fijar la próxima reunión
 
-Acordamos celebrar la próxima reunión de control el próximo sábado 02/11, a las 18:00. [(añadir a Google Calendar)](https://calendar.google.com/calendar/render?action=TEMPLATE&text=Reunión+de+Proyecto+4&dates=20241102T170000Z/20241102T180000Z&details=Discusión+sobre+el+proyecto+4&location=Microsoft+Teams)
+Acordamos celebrar la próxima reunión de control el próximo sábado 02/11, a las 11:30. [(añadir a Google Calendar)](https://calendar.google.com/calendar/render?action=TEMPLATE&text=Reunión+de+Proyecto+4&dates=20241102T103000Z/20241102T113000Z&details=Discusión+sobre+el+proyecto+4&location=Microsoft+Teams)
 
 
 
+------
 
+
+
+# Reunión 4 - 02/11/2024 [(^)](#índice)
+
+## Asistentes
+
+- Arturo Avilés Morillas
+- Jesús Callejas Soto
+- Alejandro Fernández Muñoz
+- María Belén Gallego-Casilda Sánchez
+- Lucía García Sánchez
+- Elías González Valdepeñas
+
+
+
+## Orden del día
+
+1. **Analizar el feedback y cerrar issues**
+2. **Puesta en situación de tareas a llevar a cabo**
+3. **Repartir las tareas**
+4. **Ruegos y preguntas**
+5. **Fijar la próxima reunión**
+
+
+
+### 1. Analizar el feedback y cerrar issues
+
+En el pasado control de proyectos, nos fueron sugeridas varias medidas que podíamos llevar a cabo para mejorar la práctica:
+
+- **FB1 - Ajustar el deadline del proyecto** 
+
+  Se debería ajustar que la fecha de entrega de este proyecto fuera la fecha real de entrega de esta práctica, es decir, que esta fuera el 16/12/2024, y cuadrarlo en el excel llevado a cabo. **Resuelve y cierra el issue creado para este tema:** 
+
+  - [**¿Es necesario que la fecha de finalización del proyecto cuadre con la fecha real de entrega de la práctica en el laboratorio? #4**](https://github.com/AlejandroFernandezMunoz/ISO2-LAB-C03/issues/4)
+
+  ---
+
+- **FB2 - Diagrama CDU individualizado y delimitado** 
+
+  Se debería hacer un diagrama de casos de uso por CDU presente, individualizado, en vez de uno global. Además, cada uno de los casos de uso debe estar delimitado por un recuadro para identificarlos fácilmente. 
+  **Resuelve y cierra el issue creado para este tema:** 
+
+  - **[¿Se prefiere tener un diagrama de casos de uso global o varios más individualizados? #6](https://github.com/AlejandroFernandezMunoz/ISO2-LAB-C03/issues/6)**
+
+  ---
+
+- **FB3 - Ajustar casos de uso** 
+
+  Se nos recomienda tanto por parte del profesor de teoría como del profesor de prácticas ajustar los casos de uso existentes. Nos sugieren los siguientes puntos:
+
+  - **Evitar el uso de palabras ambigüas como "gestión"** para titular casos de uso.
+
+    ---
+
+  - **Evaluar la posibilidad de clasificar los requisitos en casos de uso del cliente y del servidor** para después agrupar los que tengan relación en común mediante grupos funcionales, aunque esto suponga añadir más requisitos de los presentes.
+    **Añade nueva información para el issue creado sobre este tema:**
+
+    - **[¿Es necesario añadir una serie de requisitos funcionales adicionales a los CDUs existentes? #3](https://github.com/AlejandroFernandezMunoz/ISO2-LAB-C03/issues/3)**
+
+    ---
+
+  - **Establecer el número de iteraciones en 6 ó 7:** Lo ideal es que haya una iteracción por miembro del equipo, y por tanto, un grupo funcional por miembro. Se recomienda reducir el número de 9 CDUs a 6 o 7.
+    **Resuelve y cierra los issues creados para este tema:** 
+
+    - **[¿Es necesario que haya un número determinado de CDUs por cada integrante del grupo? #2](https://github.com/AlejandroFernandezMunoz/ISO2-LAB-C03/issues/2)**
+    - **[¿Es óptimo el número de casos de uso extraído o debería ser mayor/menor? #5](https://github.com/AlejandroFernandezMunoz/ISO2-LAB-C03/issues/5)**
+
+  ---
+
+- **FB4 - Ajustar tiempos por versiones:** Se recomienda, una vez se tenga el ajuste de casos de uso definitivo, cuadrar un calendario de versiones por iteración para dar comienzo a la iteración 1.
+
+
+
+### 2. Puesta en situación de tareas a llevar a cabo
+
+Para corregir los defectos encontrados, establecemos que lo primordial es **ajustar los casos de uso, que corresponde al feedback FB3**, para poder después corregir el resto de puntos.
+
+
+
+Con ese fin, debatimos las posibles maneras de solucionar este tema, y acordamos que la mejor manera de resolverlo es dividiéndonos en grupos de 2, formados por:
+
+| Grupos      | Componentes                                                  |
+| ----------- | ------------------------------------------------------------ |
+| **Grupo 1** | *Alejandro Fernández Muñoz*, *Lucía García Sánchez*          |
+| **Grupo 2** | *Jesús Callejas Soto*, *Elías González Valdepeñas*           |
+| **Grupo 3** | *Arturo Avilés Morillas*, *María Belén Gallego-Casilda Sánchez* |
+
+Cada uno de estos grupos se encargará de analizar los requisitos funcionales individualmente y de **hacer un mapeo de casos de uso por grupo, teniendo en cuenta las recomendaciones dadas por el feedback FB3**. 
+
+
+
+Hecho esto, la intención sería ponerlos en común a lo largo de la próxima semana y decidir cuál sería la mejor solución de las 3 desarrolladas. Y hecho esto, ponerse a trabajar en las siguientes tareas:
+
+- **T1 - Tarea 1:** Ajustar el deadline del proyecto, que corresponde al FB1.
+- **T2 - Tarea 2:** Llevar a cabo el diagrama CDU individualizado y delimitado, que corresponde al FB2.
+- **T3 - Tarea 3:** Cerrar y actualizar el estado de la vista issues, para que esta pestaña se corresponda con el estado actual de los problemas resueltos por el feedback recibido, que se analiza en el punto anterior.
+- **T4 - Tarea 4:** Ajustar tiempos por versiones, que corresponde al FB4, fundamentando así los pilares para comenzar la iteración 1.
+
+
+
+### 3. Repartir las tareas
+
+Se decide repartir las tareas de la siguiente manera entre los miembros del grupo:
+
+- **ALEJANDRO:** Ajustar casos de uso en el marco del grupo 1 y la tarea 1.
+- **LUCÍA:** Ajustar casos de uso en el marco del grupo 1 y la tarea 3.
+- **ELÍAS/JESÚS:** Ajustar casos de uso en el marco del grupo 2 y la tarea 2.
+- **ARTURO/BELÉN:** Ajustar casos de uso en el marco del grupo 3 y la tarea 4.
+
+
+
+### 4. Ruegos y preguntas
+
+No se encuentran ruegos y preguntas durante esta reunión, se añadirán en la siguiente cuando pongamos en común las tareas realizadas.
+
+
+
+### 5. Fijar la próxima reunión
+
+Acordamos celebrar la próxima reunión de control el próximo jueves 7/11, a las 18:00. [(añadir a Google Calendar)](https://calendar.google.com/calendar/render?action=TEMPLATE&text=Reunión+de+Proyecto+5&dates=20241107T170000Z/20241107T180000Z&details=Discusión+sobre+el+proyecto+5&location=Microsoft+Teams)
