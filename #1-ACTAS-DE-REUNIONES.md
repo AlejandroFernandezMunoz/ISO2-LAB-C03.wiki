@@ -1,4 +1,5 @@
 # ÍNDICE
+
 - [Reunión 0 - 09/10/2024](#reunión-0---09102024-)
 - [Reunión 1 - 11/10/2024](#reunión-1---11102024-)
 - [Reunión 2 - 16/10/2024](#reunión-2---16102024-)
@@ -78,8 +79,11 @@ Acordamos celebrar la próxima reunión de control el próximo 16/10 a las 16:00
 ## Asistentes
 
 - Jesús Calleja Soto
+
 - Alejandro Fernández Muñoz
+
 - María Belén Gallego-Casilda Sánchez
+
 - Lucía García Sánchez
 
   
@@ -243,6 +247,7 @@ Hecho esto, hacemos una distribución de horas a cada fase de cada iteración, y
 
 
 ### 4. Sobre GitHub
+
 Las dudas que nos surgían inicialmente como grupo con la utilización de GitHub han sido resueltas en gran medida, puesto que Lucía, en calidad de experta en GitHub, ha confeccionado un tutorial en PDF de los aspectos básicos de su configuración, que nos servirá de referencia para utilizarlo en el futuro.
 
 [Tutorial GitHub.pdf](https://github.com/user-attachments/files/17404726/Tutorial.GitHub.pdf)
@@ -253,9 +258,13 @@ Las dudas que nos surgían inicialmente como grupo con la utilización de GitHub
 Una vez hemos terminado esta planificación, acordamos una serie de tareas que debemos llevar a cabo de cara a la celebración de la próxima reunión:
 
 - **T1 - ALEJANDRO:** Cuadrar la distribución de horas en el Excel para que la fecha de finalización encaje con el 16/12.
+
 - **T2 - LUCÍA:** Tarea dependiente de la finalización de T1. Confeccionar un calendario con los plazos de cada iteración obtenidos con T1. 
+
 - **T3 - ELÍAS/JESÚS:** Confeccionar un diagrama de casos de uso por CDU existente.
+
 - **T4 - BELÉN:** Confeccionar una lista de recursos funcionales adicionales que se podrían añadir a cada caso de uso presente.
+
 - **T5 - ARTURO:** Tarea dependiente de la finalización y del resultado de T4. Ponerse en contacto con los profesores para resolver los ruegos y preguntas establecidos, que se detallan a continuación.
 
   
@@ -265,8 +274,11 @@ Una vez hemos terminado esta planificación, acordamos una serie de tareas que d
 Durante la celebración de esta reunión y la planificación del proyecto nos han surgido las siguientes cuestiones:
 
 - [¿Es óptimo el número de casos de uso extraído o debería ser mayor/menor?](https://github.com/AlejandroFernandezMunoz/ISO2-LAB-C03/issues/5)
+
 - [¿Es necesario que haya un número determinado de CDUs por cada integrante del grupo?](https://github.com/AlejandroFernandezMunoz/ISO2-LAB-C03/issues/2)
+
 - [¿Es necesario añadir una serie de requisitos funcionales adicionales a los CDUs existentes?](https://github.com/AlejandroFernandezMunoz/ISO2-LAB-C03/issues/3)
+
 - [¿Es necesario que la fecha de finalización del proyecto cuadre con la fecha real de entrega de la práctica en el laboratorio?](https://github.com/AlejandroFernandezMunoz/ISO2-LAB-C03/issues/4)
 
   
@@ -327,11 +339,11 @@ Llevamos a cabo una puesta en común de las tareas que nos comprometimos a lleva
 - **T3 - ELÍAS/JESÚS:** Se confecciona un [diagrama de casos de uso general](https://github.com/user-attachments/files/17479576/Diagrama.de.Casos.de.Uso.22_10.pdf) en el que se representa la relación de los casos de uso con los usuarios implicados en cada uno, para ver tener una visión más amplia del proyecto:
 
   ![CDUISOII](https://github.com/user-attachments/assets/84b12c90-008d-44ec-9101-81b77ebc929e)
-  
+
   Durante su confección, surge la duda de si sería necesario hacer un diagrama de casos de uso por CDU presente en el mapeado de casos de uso hecho en la anterior reunión, que se incluirá como issue. Se añade a la página de la wiki de la [Iteración 0](https://github.com/AlejandroFernandezMunoz/ISO2-LAB-C03/wiki/%232-ITERACI%C3%93N-0).
+
   
-  
-  
+
 - **T4 - BELÉN:** Se lleva a cabo una lista donde se sugieren una serie de posibles requisitos funcionales que podrían ser añadidos a cada uno de los casos de uso mapeados. [(Descargar PDF)](https://github.com/user-attachments/files/17480410/LISTA.DE.RECURSOS.FUNCIONALES.ADICIONALES.PARA.CADA.CASO.DE.USO.pdf)
 
 
@@ -445,11 +457,12 @@ Para corregir los defectos encontrados, establecemos que lo primordial es **ajus
 
 Con ese fin, debatimos las posibles maneras de solucionar este tema, y acordamos que la mejor manera de resolverlo es dividiéndonos en grupos de 2, formados por:
 
-| Grupos      | Componentes                                                  |
-| ----------- | ------------------------------------------------------------ |
-| **Grupo 1** | *Alejandro Fernández Muñoz*, *Lucía García Sánchez*          |
-| **Grupo 2** | *Jesús Callejas Soto*, *Elías González Valdepeñas*           |
-| **Grupo 3** | *Arturo Avilés Morillas*, *María Belén Gallego-Casilda Sánchez* |
+| Grupos      | Componentes                                                  | Solución Propuesta                                           |
+| ----------- | ------------------------------------------------------------ | ------------------------------------------------------------ |
+| **Grupo 1** | *Alejandro Fernández Muñoz*, *Lucía García Sánchez*          | [Casos de Uso Modificado1.pdf](https://github.com/user-attachments/files/17658434/Casos.de.Uso.Modificado1.pdf) |
+| **Grupo 2** | *Jesús Callejas Soto*, *Elías González Valdepeñas*           |                                                              |
+| **Grupo 3** | *Arturo Avilés Morillas*, *María Belén Gallego-Casilda Sánchez* |                                                              |
+
 
 Cada uno de estos grupos se encargará de analizar los requisitos funcionales individualmente y de **hacer un mapeo de casos de uso por grupo, teniendo en cuenta las recomendaciones dadas por el feedback FB3**. 
 
@@ -483,4 +496,4 @@ No se encuentran ruegos y preguntas durante esta reunión, se añadirán en la s
 
 ### 5. Fijar la próxima reunión
 
-Acordamos celebrar la próxima reunión de control el próximo jueves 7/11, a las 18:00. [(añadir a Google Calendar)](https://calendar.google.com/calendar/render?action=TEMPLATE&text=Reunión+de+Proyecto+5&dates=20241107T170000Z/20241107T180000Z&details=Discusión+sobre+el+proyecto+5&location=Microsoft+Teams)
+Acordamos celebrar la próxima reunión de control el próximo **sábado 9/11, a las 11:00**. [añadir a Google Calendar](https://calendar.google.com/calendar/render?action=TEMPLATE&text=Reunión+de+Proyecto+5&dates=20241109T100000Z/20241109T110000Z&details=Discusión+sobre+el+proyecto+5&location=Microsoft+Teams)
