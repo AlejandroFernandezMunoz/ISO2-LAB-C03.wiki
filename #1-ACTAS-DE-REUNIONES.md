@@ -5,7 +5,7 @@
 - [Reunión 2 - 16/10/2024](#reunión-2---16102024-)
 - [Reunión 3 - 22/10/2024](#reunión-3---22102024-)
 - [Reunión 4 - 02/11/2024](#reunión-4---02112024-)
-- [Reunión 5 - 09/11/2024](#)
+- [Reunión 5 - 09/11/2024](#reunión-5---09112024-)
 
 # Reunión 0 - 09/10/2024 [(^)](#índice)
 
@@ -507,3 +507,18 @@ Acordamos celebrar la próxima reunión de control el próximo **sábado 9/11, a
 
 # Reunión 5 - 09/11/2024 [(^)](#índice)
 
+## Aproximación 
+
+Tras la supervisión de proyectos que tiene lugar el día 07/11 en el laboratorio, hacemos una primera aproximación que servirá de guía para la reunión que se celebrará el próximo 09/11, donde haremos los siguientes puntos y este orden:
+
+- Revisar opciones de casos de uso confeccionadas. Si no se ha hecho aún, se recomienda tener en cuenta el **número máximo de casos de uso que hemos establecido es 7.** Debemos tener en cuenta que este proyecto está compuesto por 2 sistemas, entonces podríamos establecer un número mayor de requisitos funcionales para que ambos sistemas tengan distintos casos de uso entre sí, lo cuál no quita que deban ser equivalentes para poder hacer grupos funcionales. 
+
+- Hacer relación de componentes del sistema, recordemos que debe haber dos sistemas, uno del cliente y otro del servidor. 
+
+- Hacer la gestión de configuración, versionado de los componentes. Con una tabla, deberemos hacer una relación entre las versiones y los requisitos que abarca. Recordemos que cada componente tiene una serie de versiones. 
+
+- Comenzar la rama master con maven y eclipse, debe haber 2 ramas principales, una por sistema. En cada rama del sistema, debería haber una rama por componente aplicado. 
+
+**NOTA: La documentación no tiene versiones, es sólo el código.** 
+
+Se recomienda tenerlo en cuenta para la siguiente reunión y prepararlo antes. 
