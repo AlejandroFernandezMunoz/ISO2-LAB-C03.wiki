@@ -512,7 +512,7 @@ Acordamos celebrar la próxima reunión de control el próximo **sábado 9/11, a
 
 Tras la supervisión de proyectos que tiene lugar el día 07/11 en el laboratorio, hacemos una primera aproximación que servirá de guía para la reunión que se celebrará el próximo 09/11, donde haremos los siguientes puntos y este orden:
 
-- Revisar opciones de casos de uso confeccionadas. Si no se ha hecho aún, se recomienda tener en cuenta el **número máximo de casos de uso que hemos establecido es 6-7.** Debemos tener en cuenta que este proyecto está compuesto por 2 sistemas, entonces podríamos establecer un número mayor de requisitos funcionales para que ambos sistemas tengan distintos casos de uso entre sí, lo cuál no quita que deban ser equivalentes para poder hacer grupos funcionales. 
+- Revisar opciones de casos de uso confeccionados. Si no se ha hecho aún, se recomienda tener en cuenta el **número máximo de casos de uso que hemos establecido es 6-7.** Debemos tener en cuenta que este proyecto está compuesto por 2 sistemas, entonces podríamos establecer un número mayor de requisitos funcionales para que ambos sistemas tengan distintos casos de uso entre sí, lo cuál no quita que deban ser equivalentes para poder hacer grupos funcionales. 
 
 - Hacer relación de componentes del sistema, recordemos que debe haber dos sistemas, uno del cliente y otro del servidor. 
 
