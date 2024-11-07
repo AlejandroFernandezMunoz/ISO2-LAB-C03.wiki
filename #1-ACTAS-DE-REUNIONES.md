@@ -518,7 +518,7 @@ Tras la supervisión de proyectos que tiene lugar el día 07/11 en el laboratori
 
 - Hacer la gestión de configuración, versionado de los componentes. Con una tabla, deberemos hacer una relación entre las versiones y los requisitos que abarca. Recordemos que cada componente tiene una serie de versiones. 
 
-- Comenzar la rama master con maven y eclipse, debe haber 2 ramas principales, una por sistema. En cada rama del sistema, debería haber una rama por componente aplicado. 
+- Comenzar la rama master con maven y eclipse, debe haber 2 ramas principales, una por sistema. En cada rama del sistema, debería haber una rama por componente aplicado. Como es lógico, se debe tener un código para las ramas. Entonces, lo ideal es hacerse diagramas de clases en Visual Paradigm junto a los diagramas de casos de uso que se alineen con los nombres de los módulos creados en Maven. 
 
 **NOTA: La documentación no tiene versiones, es sólo el código.** 
 
