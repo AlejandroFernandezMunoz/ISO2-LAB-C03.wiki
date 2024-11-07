@@ -462,7 +462,8 @@ Con ese fin, debatimos las posibles maneras de solucionar este tema, y acordamos
 | ----------- | ------------------------------------------------------------ | ------------------------------------------------------------ |
 | **Grupo 1** | *Alejandro Fernández Muñoz*, *Lucía García Sánchez*          | [Casos de Uso Modificado1.pdf](https://github.com/user-attachments/files/17658434/Casos.de.Uso.Modificado1.pdf) |
 | **Grupo 2** | *Jesús Callejas Soto*, *Elías González Valdepeñas*           | [AJUSTES DE CASOS DE USO GRUPO 2.pdf](https://github.com/user-attachments/files/17660196/AJUSTES.DE.CASOS.DE.USO.GRUPO.2.pdf) |
-| **Grupo 3** | *Arturo Avilés Morillas*, *María Belén Gallego-Casilda Sánchez* |       
+| **Grupo 3** | *Arturo Avilés Morillas*, *María Belén Gallego-Casilda Sánchez* |  [CDU modificado.pdf](https://github.com/user-attachments/files/17660650/CDU.modificado.pdf)
+     
 
 
 Cada uno de estos grupos se encargará de analizar los requisitos funcionales individualmente y de **hacer un mapeo de casos de uso por grupo, teniendo en cuenta las recomendaciones dadas por el feedback FB3**. 
