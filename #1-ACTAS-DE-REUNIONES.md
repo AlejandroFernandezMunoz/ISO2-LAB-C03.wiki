@@ -5,6 +5,7 @@
 - [Reunión 2 - 16/10/2024](#reunión-2---16102024-)
 - [Reunión 3 - 22/10/2024](#reunión-3---22102024-)
 - [Reunión 4 - 02/11/2024](#reunión-4---02112024-)
+- [Reunión 5 - 09/11/2024](#)
 
 # Reunión 0 - 09/10/2024 [(^)](#índice)
 
@@ -497,3 +498,12 @@ No se encuentran ruegos y preguntas durante esta reunión, se añadirán en la s
 ### 5. Fijar la próxima reunión
 
 Acordamos celebrar la próxima reunión de control el próximo **sábado 9/11, a las 11:00**. [añadir a Google Calendar](https://calendar.google.com/calendar/render?action=TEMPLATE&text=Reunión+de+Proyecto+5&dates=20241109T100000Z/20241109T110000Z&details=Discusión+sobre+el+proyecto+5&location=Microsoft+Teams)
+
+
+
+------
+
+
+
+# Reunión 5 - 09/11/2024 [(^)](#índice)
+
