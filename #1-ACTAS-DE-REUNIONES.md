@@ -460,8 +460,7 @@ Con ese fin, debatimos las posibles maneras de solucionar este tema, y acordamos
 | Grupos      | Componentes                                                  | Solución Propuesta                                           |
 | ----------- | ------------------------------------------------------------ | ------------------------------------------------------------ |
 | **Grupo 1** | *Alejandro Fernández Muñoz*, *Lucía García Sánchez*          | [Casos de Uso Modificado1.pdf](https://github.com/user-attachments/files/17658434/Casos.de.Uso.Modificado1.pdf) |
-| **Grupo 2** | *Jesús Callejas Soto*, *Elías González Valdepeñas*           |      
-[AJUSTES DE CASOS DE USO GRUPO 2.pdf](https://github.com/user-attachments/files/17660196/AJUSTES.DE.CASOS.DE.USO.GRUPO.2.pdf)
+| **Grupo 2** | *Jesús Callejas Soto*, *Elías González Valdepeñas*           |      [AJUSTES DE CASOS DE USO GRUPO 2.pdf](https://github.com/user-attachments/files/17660196/AJUSTES.DE.CASOS.DE.USO.GRUPO.2.pdf)
                                                         |
 | **Grupo 3** | *Arturo Avilés Morillas*, *María Belén Gallego-Casilda Sánchez* |                                                              |
 
