@@ -34,382 +34,251 @@ Desplegar una herramienta específica para guardar todos los metadatos necesario
 
 El sistema debe, de forma general, llevar a cabo las siguientes funcionalidades:
 
-| F       | **Nombre**                          | **Descripción**                                              |
-| ------- | ----------------------------------- | ------------------------------------------------------------ |
-| **F1**  | **Mapa de Activos de Datos**        | Crear un mapa que muestre dónde se almacenan los datos y cómo están conectados los repositorios. |
-| **F2**  | **Procesos de Negocio**             | Documentar en qué procesos se usan los datos y cómo afectan a las operaciones. |
-| **F3**  | **Requisitos de Datos**             | Identificar los datos necesarios para cada proceso de negocio y describirlos junto a sus fuentes. |
-| **F4**  | **Asignación de Responsabilidades** | Especificar quiénes son los responsables de gestionar y usar los datos en los proyectos. |
-| **F5**  | **Clasificación de Datos**          | Clasificar los datos en categorías como confidenciales o no confidenciales. |
-| **F6**  | **Dominios de Datos**               | Agrupar los datos en grandes áreas como RRHH o Contabilidad. |
-| **F7**  | **Permisos de Acceso**              | Gestionar quién puede acceder a los datos, facilitando la comunicación entre propietarios y usuarios. |
-| **F8**  | **Creación de Metadatos**           | Generar metadatos de negocio, técnicos y operativos para documentar los datos. |
-| **F9**  | **Solicitudes y Alertas**           | Implementar un sistema de solicitudes y alertas para gestionar el acceso a los datos. |
-| **F10** | **Conexiones a Repositorios**       | Gestionar las conexiones a bases de datos mediante conectores como JDBC u ODBC. |
-| **F11** | **Descripción de Datos**            | Documentar los datos en niveles conceptual, lógico y físico. |
-| **F12** | **Ciclo de Vida del Dato y Linaje** | Describir el ciclo de vida del dato, rastreando su creación y flujo en los sistemas. |
+| **Nombre**                          | **Descripción**                                              |
+| ----------------------------------- | ------------------------------------------------------------ |
+| **Mapa de Activos de Datos**        | Crear un mapa que muestre dónde se almacenan los datos y cómo están conectados los repositorios. |
+| **Procesos de Negocio**             | Documentar en qué procesos se usan los datos y cómo afectan a las operaciones. |
+| **Requisitos de Datos**             | Identificar los datos necesarios para cada proceso de negocio y describirlos junto a sus fuentes. |
+| **Asignación de Responsabilidades** | Especificar quiénes son los responsables de gestionar y usar los datos en los proyectos. |
+| **Clasificación de Datos**          | Clasificar los datos en categorías como confidenciales o no confidenciales. |
+| **Dominios de Datos**               | Agrupar los datos en grandes áreas como RRHH o Contabilidad. |
+| **Permisos de Acceso**              | Gestionar quién puede acceder a los datos, facilitando la comunicación entre propietarios y usuarios. |
+| **Creación de Metadatos**           | Generar metadatos de negocio, técnicos y operativos para documentar los datos. |
+| **Solicitudes y Alertas**           | Implementar un sistema de solicitudes y alertas para gestionar el acceso a los datos. |
+| **Conexiones a Repositorios**       | Gestionar las conexiones a bases de datos mediante conectores como JDBC u ODBC. |
+| **Descripción de Datos**            | Documentar los datos en niveles conceptual, lógico y físico. |
+| **Ciclo de Vida del Dato y Linaje** | Describir el ciclo de vida del dato, rastreando su creación y flujo en los sistemas. |
 
 
 
 ## 4. Tipos de Usuario
 
-| U      | Nombre                           | Descripción                                                  |
+| ID     | Nombre                           | Descripción                                                  |
 | ------ | -------------------------------- | ------------------------------------------------------------ |
-| **U1** | **Propietario de los Datos**     | Son responsables de que los datos estén siempre actualizados, deciden qué se aprueba y qué no, y gestionan los proyectos. |
-| **U2** | **Implicados en los Datos**      | Colaboran en los proyectos de datos, proponiendo datos y metadatos, y ayudan en el proceso de aprobación. |
-| **U3** | **Gestores de Seguridad**        | Controlan quién puede acceder a los datos y metadatos, siguiendo las políticas de seguridad de la organización. |
-| **U4** | **Gestores de Calidad de Datos** | Se encargan de medir y evaluar la calidad de los datos y generar informes sobre estos. |
-| **U5** | **Usuarios de Metadatos**        | Pueden ver y usar los metadatos permitidos para hacer su trabajo, como desarrollar aplicaciones o realizar análisis. |
-
-Y por tipo de usuario, se encuentran una serie de requisitos funcionales, que se describen a continuación:
-
-
-
-## 5. Requisitos Funcionales (RF)
-
-Se muestran los requisitos funcionales dependiendo del usuario:
-
-### U1 - Propietario de los Datos
-
-| RF      | **Nombre**                               | **Descripción**                                              |
-| ------- | ---------------------------------------- | ------------------------------------------------------------ |
-| **RF1** | **Configurar proyectos**                 | Pueden crear proyectos para organizar los datos de la empresa. |
-| **RF2** | **Incorporar colaboradores**             | Pueden añadir personas a los proyectos, definiendo quién puede participar y qué nivel de acceso tienen. |
-| **RF3** | **Clasificar y categorizar datos**       | Son responsables de organizar los datos en categorías (por ejemplo, confidencial o público). |
-| **RF4** | **Seleccionar orígenes de datos**        | Deciden de dónde provienen los datos para los proyectos.     |
-| **RF5** | **Aprobar o rechazar flujos de trabajo** | Revisan las propuestas de otros colaboradores y deciden si se aceptan o no. |
-| **RF6** | **Asignar tareas**                       | Pueden asignar tareas a otros participantes a través de un sistema de tickets. |
-| **RF7** | **Finalizar proyectos**                  | Dar por terminado un proyecto cuando todas las tareas se han completado. |
+| **PD** | **Propietario de los Datos**     | Son responsables de que los datos estén siempre actualizados, deciden qué se aprueba y qué no, y gestionan los proyectos. |
+| **ID** | **Implicados en los Datos**      | Colaboran en los proyectos de datos, proponiendo datos y metadatos, y ayudan en el proceso de aprobación. |
+| **GS** | **Gestores de Seguridad**        | Controlan quién puede acceder a los datos y metadatos, siguiendo las políticas de seguridad de la organización. |
+| **GC** | **Gestores de Calidad de Datos** | Se encargan de medir y evaluar la calidad de los datos y generar informes sobre estos. |
+| **UM** | **Usuarios de Metadatos**        | Pueden ver y usar los metadatos permitidos para hacer su trabajo, como desarrollar aplicaciones o realizar análisis. |
+| **S**  | **Servidor**                     | Procesa, valida, y almacena los datos y las acciones solicitadas por los usuarios, asegurando el cumplimiento de políticas de seguridad y manteniendo la integridad del sistema. |
 
 
 
-### U2 - Implicados en los Datos
+## 5. Requisitos no Funcionales (RNF)
 
-| RF       | **Nombre**                                 | **Descripción**                                              |
-| -------- | ------------------------------------------ | ------------------------------------------------------------ |
-| **RF8**  | **Proponer datos para el mapa de datos**   | Pueden sugerir qué datos se deben agregar al mapa de datos de la empresa. |
-| **RF9**  | **Proponer metadatos**                     | Pueden proponer descripciones (metadatos) para los datos, ayudando a organizarlos mejor. |
-| **RF10** | **Descubrir datos en los repositorios**    | Tienen la capacidad de explorar los repositorios de la empresa para encontrar nuevos datos útiles. |
-| **RF11** | **Solicitar informes de calidad de datos** | Pueden pedir informes para evaluar la calidad de los datos disponibles. |
-
-
-
-### U3 - Gestores de Seguridad
-
-| RF       | **Nombre**                         | **Descripción**                                              |
-| -------- | ---------------------------------- | ------------------------------------------------------------ |
-| **RF12** | **Administrar permisos de acceso** | Se encargan de definir qué usuarios pueden acceder a qué datos y metadatos, siguiendo las políticas de seguridad. |
+| Nombre                             | Descripción                                                  |
+| ---------------------------------- | ------------------------------------------------------------ |
+| **Multidispositivo**               | Se debe poder usar la aplicación en diferentes dispositivos (móvil, escritorio, web). |
+| **Arquitectura Cliente/Servidor**  | Se debe seguir un formato cliente/servidor para soportar múltiples usuarios y dispositivos. |
+| **Mantenibilidad y Escalabilidad** | Debe ser fácil de mantener y de escalar para futuros clientes y usos. |
 
 
 
-### U4 - Gestores de Calidad de Datos
+## 6. Requisitos Funcionales (RF)
 
-| RF       | **Nombre**                                  | **Descripción**                                              |
-| -------- | ------------------------------------------- | ------------------------------------------------------------ |
-| **RF13** | **Realizar mediciones de calidad de datos** | Ejecutan evaluaciones para medir qué tan buenos o útiles son los datos. |
-| **RF14** | **Realizar evaluaciones de calidad**        | Revisan los datos para comprobar si cumplen con los estándares de calidad establecidos. |
-| **RF15** | **Generar informes de calidad de datos**    | Crean reportes que muestran los resultados de las evaluaciones de calidad de los datos. |
+Dado que como requisito no funcional se establece que utilicemos arquitectura cliente/servidor, hemos desglosado cada requisito funcional en dos partes, la parte que sería de uso exclusivo del cliente/usuario, y la parte que sería de uso exclusivo del servidor.
 
+De esta forma, extraemos los siguientes requisitos, separados por cliente y servidor:
 
+### Cliente
 
-### U5 -Usuarios de Metadatos
+| **ID**    | **Nombre**                                 | **Usuario** | **Descripción**                                              |
+| --------- | ------------------------------------------ | ----------- | ------------------------------------------------------------ |
+| **RFC1**  | **Configurar proyectos**                   | PD          | El usuario crea proyectos para organizar los datos de la empresa. |
+| **RFC2**  | **Incorporar colaboradores**               | PD          | El usuario añade colaboradores a los proyectos, definiendo niveles de acceso. |
+| **RFC3**  | **Clasificar y categorizar datos**         | PD          | El usuario clasifica y organiza los datos en categorías.     |
+| **RFC4**  | **Seleccionar orígenes de datos**          | PD          | El usuario selecciona orígenes de datos para los proyectos.  |
+| **RFC5**  | **Aprobar o rechazar flujos de trabajo**   | PD          | El usuario aprueba o rechaza propuestas de otros colaboradores. |
+| **RFC6**  | **Asignar tareas**                         | PD          | El usuario asigna tareas a colaboradores mediante un sistema de tickets. |
+| **RFC7**  | **Finalizar proyectos**                    | PD          | El usuario da por terminado un proyecto cuando todas las tareas se han completado. |
+| **RFC8**  | **Proponer datos para el mapa**            | ID          | El usuario sugiere datos nuevos para el mapa de datos de la empresa. |
+| **RFC9**  | **Proponer metadatos**                     | ID          | El usuario propone descripciones para los datos.             |
+| **RFC10** | **Descubrir datos en los repositorios**    | ID          | El usuario explora los repositorios para encontrar datos útiles. |
+| **RFC11** | **Solicitar informes de calidad de datos** | ID          | El usuario solicita informes sobre la calidad de los datos.  |
+| **RFC12** | **Administrar permisos de acceso**         | GS          | El usuario define quién puede acceder a los datos según políticas de seguridad. |
+| **RFC13** | **Realizar mediciones de calidad**         | GC          | El usuario ejecuta evaluaciones de calidad de los datos.     |
+| **RFC14** | **Realizar evaluaciones de calidad**       | GC          | El usuario verifica si los datos cumplen con los estándares de calidad. |
+| **RFC15** | **Generar informes de calidad**            | GC          | El usuario genera reportes con los resultados de las evaluaciones de calidad. |
+| **RFC16** | **Acceder a los metadatos**                | UM          | El usuario consulta los metadatos y la información sobre la trazabilidad de los datos. |
 
-| RF       | **Nombre**                  | **Descripción**                                              |
-| -------- | --------------------------- | ------------------------------------------------------------ |
-| **RF16** | **Acceder a los metadatos** | Pueden consultar y utilizar los metadatos disponibles para su trabajo, siguiendo las restricciones de seguridad. |
+### Servidor
 
-
-
-## 6. Requisitos no Funcionales (RNF)
-
-| RNF      | Nombre                             | Descripción                                                  |
-| -------- | ---------------------------------- | ------------------------------------------------------------ |
-| **RNF1** | **Multidispositivo**               | Se debe poder usar la aplicación en diferentes dispositivos (móvil, escritorio, web). |
-| **RNF2** | **Arquitectura Cliente/Servidor**  | Se debe seguir un formato cliente/servidor para soportar múltiples usuarios y dispositivos. |
-| **RNF3** | **Mantenibilidad y Escalabilidad** | Debe ser fácil de mantener y de escalar para futuros clientes y usos. |
+| **ID**    | **Nombre**                                               | **Descripción**                                              |
+| --------- | -------------------------------------------------------- | ------------------------------------------------------------ |
+| **RFS1**  | **Procesar configuración de proyectos**                  | El servidor procesa y registra los proyectos creados, gestionando la información para su almacenamiento seguro. |
+| **RFS2**  | **Gestionar permisos de colaboradores**                  | El servidor valida y almacena los colaboradores y sus permisos asociados a cada proyecto. |
+| **RFS3**  | **Validar clasificación de datos**                       | El servidor valida y guarda las clasificaciones de datos según las políticas de seguridad. |
+| **RFS4**  | **Conectar a orígenes de datos**                         | El servidor valida y conecta de manera segura a los orígenes de datos seleccionados. |
+| **RFS5**  | **Confirmar aprobación o rechazo**                       | El servidor procesa y guarda los resultados de aprobación o rechazo. |
+| **RFS6**  | **Enviar y actualizar tareas**                           | El servidor recibe las asignaciones de tareas y distribuye a los colaboradores asignados. |
+| **RFS7**  | **Confirmar cierre de proyectos**                        | El servidor valida y registra el estado de finalización del proyecto. |
+| **RFS8**  | **Validar y registrar datos propuestos**                 | El servidor valida y almacena los datos propuestos en el sistema. |
+| **RFS9**  | **Registrar metadatos propuestos**                       | El servidor valida y guarda los metadatos en el sistema.     |
+| **RFS10** | **Procesar descubrimiento de datos en los repositorios** | El servidor ejecuta la búsqueda en los repositorios y devuelve los resultados. |
+| **RFS11** | **Procesar solicitud de informe de calidad**             | El servidor procesa y almacena la solicitud hecha para obtener un informe de calidad. |
+| **RFS12** | **Controlar y aplicar permisos de acceso**               | El servidor valida y aplica los permisos de acceso según las políticas de la organización. |
+| **RFS13** | **Procesar mediciones de calidad**                       | El servidor registra y procesa las evaluaciones de calidad solicitadas. |
+| **RFS14** | **Procesar evaluación de calidad**                       | El servidor valida y guarda los resultados de las evaluaciones de calidad realizadas. |
+| **RFS15** | **Almacenar informes de calidad**                        | El servidor almacena los informes generados y permite el acceso autorizado. |
+| **RFS16** | **Proveer acceso a los metadatos**                       | El servidor permite el acceso a los metadatos, y registra y mantine actualizada la trazabilidad de los datos. |
 
 
 
 ## 7. Casos de Uso (CDU)
 
-Transformando los requisitos funcionales extraídos, determinamos los siguientes casos de uso:
+Transformando los requisitos funcionales extraídos, determinamos los siguientes casos de uso del cliente y del servidor:
 
-### CDU1: Configurar y gestionar proyectos de datos
+### Cliente
 
-En este caso de uso, agrupamos la funcionalidad de los requisitos RF1, RF2, RF4, RF6 y RF7, puesto que todos ellos están relacionados con la creación y gestión de proyectos, desde su configuración inicial hasta su finalización. 
+| **ID**        | **Nombre**                                | **Descripción**                                              | Requisitos Funcionales                                       |
+| ------------- | ----------------------------------------- | ------------------------------------------------------------ | ------------------------------------------------------------ |
+| **CDU.PD.01** | **Configurar y organizar proyectos**      | Son RF que tienen en común la adición de parámetros del proyecto, su configuración, sus colaboradores, las categorías de los datos, o el origen de los datos. | - **RFC1:** Configurar proyectos<br/>- **RFC2:** Incorporar colaboradores<br/>- **RFC3:** Clasificar y categorizar datos<br/>- **RFC4:** Seleccionar orígenes de datos |
+| **CDU.PD.02** | **Control de trabajo y tareas**           | Son RF que tienen en común el control del trabajo y de las tareas, pudiendo aprobar o rechazar las propuestas de los colaboradores, asignar tareas a un colaborador o finalizar proyectos. | - **RFC5:** Aprobar o rechazar flujos de trabajo<br />- **RFC6:** Asignar tareas<br/>- **RFC7:** Finalizar proyectos |
+| **CDU.ID.01** | **Proponer datos y metadatos**            | Son RF en los que se sugieren nuevos datos y metadatos para el mapa de datos. | - **RFC8:** Proponer datos para el mapa<br/>- **RFC9:** Proponer metadatos |
+| **CDU.ID.02** | **Obtener información para análisis**     | Son RF que tienen en común que están enfocados a obtener información para hacer un análisis, uno mediante la consulta de repositorios y otro mediante la solicitud de informes de calidad. | - **RFC10:** Descubrir datos en los repositorios<br/>- **RFC11:** Solicitar informes de calidad de datos |
+| **CDU.GS.01** | **Gestionar permisos de acceso**          | Definir los permisos de acceso a datos y metadatos.          | - **RFC12:** Administrar permisos de acceso                  |
+| **CDU.GC.01** | **Evaluar y generar informes de calidad** | Son RF que brindan las herramientas de trabajo a los gestores de calidad para generar los informes de calidad que solicitan los implicados en los datos. De esta manera, se puede medir y evaluar la calidad para generar informes de calidad. | - **RFC13:** Realizar mediciones de calidad<br/>- **RFC14:** Realizar evaluaciones de calidad<br/>- **RFC15:** Generar informes de calidad |
+| **CDU.UM.01** | **Acceder a los metadatos**               | Permitir a los usuarios (UM) consultar los metadatos y la información sobre la trazabilidad de los datos. | - **RFC16:** Acceder a los metadatos                         |
 
-- **Usuario:** Propietario de los Datos (U1)
+### Servidor
 
-- **Requisitos Funcionales implicados:**
+| **ID**       | **Nombre**                                            | **Descripción**                                              | Requisitos Funcionales                                       |
+| ------------ | ----------------------------------------------------- | ------------------------------------------------------------ | ------------------------------------------------------------ |
+| **CDU.S.01** | **Procesar y almacenar proyectos**                    | Son RF que tienen en común el procesado, registro y almacenamiento de los distintos parámetros de los proyectos en el servidor. | - **RFS1:** Procesar configuración de proyectos<br/>- **RFS2:** Gestionar permisos de colaboradores<br/>- **RFS3:** Validar clasificación de datos<br/>- **RFS4:** Conectar a orígenes de datos |
+| **CDU.S.02** | **Procesar estado de trabajos y tareas**              | Procesar el estado de los trabajos (confirmación o rechazo de propuestas) y tareas asignadas por el PD (propietario de datos) a los distintos colaboradores, así como actualizar el estado el proyecto en el servidor. | - **RFS5:** Confirmar aprobación o rechazo<br/>**RFS6:** Enviar y actualizar tareas<br/>- **RFS7:** Confirmar cierre de proyectos |
+| **CDU.S.03** | **Validar y registrar datos y metadatos**             | Validar y resgistrar los datos y metadatos propuestos por el ID (implicado en los datos) en el servidor. | - **RFS8:** Validar y registrar datos propuestos<br/>- **RFS9:** Registrar metadatos propuestos |
+| **CDU.S.04** | **Procesar y proporcionar información para análisis** | Procesa la información dada por el ID (implicado en los datos) para proporcionarle información que le servirá para analizar nuevos repositorios o bien guardará la solicitud de informes de calidad. | - **RFS10:** Procesar descubrimiento de datos en los repositorios<br/>- **RFS11:** Procesar solicitud de informe de calidad |
+| **CDU.S.05** | **Controlar el acceso**                               | Validar y aplicar los permisos de acceso establecidos por el GS (gestor de seguridad) al servidor para evitar o permitir el acceso dependiendo de quién se trate. | - **RF12:** Controlar y aplicar permisos de acceso           |
+| **CDU.S.06** | **Generar mediciones de calidad**                     | Procesar las evaluaciones y mediciones de calidad realizadas por los gestores de calidad en el servidor, así como los informes de calidad resultantes, que serán entregados a los interesados en los datos. | - **RFS13:** Procesar mediciones de calidad<br/>- **RFS14:** Procesar evaluación de calidad<br/>- **RFS15:** Almacenar informes de calidad |
+| **CDU.S.07** | **Proveer acceso a los metadatos**                    | Proveer acceso a los usuarios (UM) a los metadatos guardados en el servidor, así como registrar y mantener actualizada la trazabilidad de los datos. | - **RFS16:** Proveer acceso a los metadatos                  |
 
-  | RF      | **Nombre**                     |
-  | ------- | ------------------------------ |
-  | **RF1** | Configurar proyectos           |
-  | **RF2** | Incorporar colaboradores       |
-  | **RF4** | Seleccionar orígenes de datos  |
-  | **RF6** | Asignar tareas a participantes |
-  | **RF7** | Finalizar proyectos            |
 
-- **Descripción:**
-  El propietario de los datos puede crear y gestionar proyectos de datos, y eso incluye configurar nuevos proyectos, seleccionar colaboradores, definir los orígenes de datos, asignar tareas a los participantes y finalizar proyectos cuando se completen todas las tareas.
 
-  
+## 8. Diagramas de casos de uso
 
-### CDU2: Clasificar y organizar datos
+Para representar gráficamente los casos de uso encontrados, utilizamos la herramienta Visual Paradigm para confeccionar los siguientes diagramas de casos de uso:
 
-Este caso de uso se destina a la funcionalidad del requisito RF3, ya que clasificar y organizar los datos es una acción específica que se realiza dentro de la gestión de proyectos.
+### Propietario de los Datos (PD)
 
-- **Usuario:** Propietario de los Datos (U1)
+![image](https://github.com/user-attachments/assets/c56c0d2c-d620-4e8c-b99f-065ec23d30bc)
 
-- **Requisito Funcional implicado:**
+### Implicados en los Datos (ID)
 
-  | RF      | **Nombre**                     |
-  | ------- | ------------------------------ |
-  | **RF3** | Clasificar y categorizar datos |
+![image](https://github.com/user-attachments/assets/8db54495-5ecc-4521-b832-0319924984dd)
 
-- **Descripción:** 
-  El propietario de los datos organiza y clasifica los datos dentro de un proyecto en categorías como confidenciales o no confidenciales.
+### Gestores de Seguridad (GS)
 
+![image](https://github.com/user-attachments/assets/4a0ee03e-aedd-465c-b706-8ef21ae1d6fe)
 
+### Gestores de Calidad de datos (GC)
 
-### CDU3: Aprobar o rechazar flujos de trabajo
+![image](https://github.com/user-attachments/assets/c816bf0d-0045-43b4-a6a4-e352231f305e)
 
-Este caso de uso se destina a la funcionalidad del requisito RF5, ya que la aprobación de flujos es una tarea independiente dentro del ciclo de vida del proyecto y tiene su propio proceso de decisión.
+### Usuarios de Metadatos (UM)
 
-- **Usuario:** Propietario de los Datos (U1)
+![image](https://github.com/user-attachments/assets/3561b932-f11f-41f4-b13b-11af215b9577)
 
-- **Requisito Funcional implicado:**
+### Servidor (S)
 
-  | RF      | **Nombre**                           |
-  | ------- | ------------------------------------ |
-  | **RF5** | Aprobar o rechazar flujos de trabajo |
+![image](https://github.com/user-attachments/assets/c57213f2-4cb6-49e0-a672-5a82b683022e)
 
-- **Descripción:** 
-  El propietario de los datos puede revisar y aprobar o rechazar las propuestas de otros colaboradores.
+## 9. Grupos funcionales
 
+Para trabajar de forma más eficiente y rápida, utilizaremos la técnica de los grupos funcionales, que consiste en unir los CDU del cliente y del servidor que se corresponden entre sí. Cada uno de los grupos funcionales, se desarrollarán en una iteración distinta. De esta forma, obtenemos los siguientes:
 
+| Grupo Funcional | Iteración | Casos de uso                      | Nombre                                                       |
+| --------------- | --------- | --------------------------------- | ------------------------------------------------------------ |
+| **G1**          | it1       | CDU.PD.01<br />----<br />CDU.S.01 | Configurar y organizar proyectos<br />----<br />Procesar y almacenar proyectos |
+| **G2**          | it2       | CDU.PD.02<br />----<br />CDU.S.02 | Control de trabajo y tareas<br />----<br />Procesar estado de trabajos y tareas |
+| **G3**          | it3       | CDU.ID.01<br />----<br />CDU.S.03 | Proponer datos y metadatos<br />----<br />Validar y registrar datos y metadatos |
+| **G4**          | it4       | CDU.ID.02<br />----<br />CDU.S.04 | Obtener información para análisis<br />----<br />Procesar y proporcionar información para análisis |
+| **G5**          | it5       | CDU.GS.01<br />----<br />CDU.S.05 | Gestionar permisos de acceso<br />----<br />Controlar el acceso |
+| **G6**          | it6       | CDU.GC.01<br />----<br />CDU.S.06 | Evaluar y generar de informes de calidad<br />----<br />Generar mediciones de calidad |
+| **G7**          | it7       | CDU.UM.01<br />----<br />CDU.S.07 | Acceder a los metadatos<br />----<br />Proveer acceso a los metadatos |
 
-### CDU4: Proponer y gestionar datos para el mapa
 
-En este caso de uso, agrupamos la funcionalidad de los requisitos RF8 y RF9, puesto que proponer datos y metadatos son actividades relacionadas con la incorporación de información al mapa de datos.
 
-- **Usuario:** Implicados en los Datos (U2)
-
-- **Requisitos Funcionales implicados:**
-
-  | RF      | **Nombre**                           |
-  | ------- | ------------------------------------ |
-  | **RF8** | Proponer datos para el mapa de datos |
-  | **RF9** | Proponer metadatos                   |
-
-- **Descripción:**
-  Los implicados en los datos pueden sugerir qué datos y metadatos se deben añadir al mapa de datos.
-
-
-
-### CDU5: Explorar y descubrir datos en repositorios
-
-Este caso de uso se destina a la funcionalidad del requisito RF10, ya que la exploración de datos en los repositorios es un proceso autónomo relacionado con la búsqueda y descubrimiento de datos.
-
-- **Usuario:** Implicados en los Datos (U2)
-
-- **Requisito Funcional implicado:**
-
-  | RF       | **Nombre**                          |
-  | -------- | ----------------------------------- |
-  | **RF10** | Descubrir datos en los repositorios |
-
-- **Descripción:** 
-  Los implicados en los datos pueden buscar nuevos útiles en los repositorios de la empresa.
-
-
-
-### CDU6: Solicitar y generar informes de calidad de datos
-
-En este caso de uso, agrupamos la funcionalidad de los requisitos RF11 y RF15, puesto que ambos están centrados en la evaluación y generación de informes de calidad, creando un flujo natural.
-
-- **Usuarios:** Implicados en los Datos (U2), Gestores de Calidad de Datos (U4)
-
-- **Requisitos Funcionales implicados:**
-
-  | RF       | **Nombre**                             |
-  | -------- | -------------------------------------- |
-  | **RF11** | Solicitar informes de calidad de datos |
-  | **RF15** | Generar informes de calidad de datos   |
-
-- **Descripción:** 
-  Los implicados en los datos pueden solicitar informes de calidad que generan los gestores de calidad de datos.
-
-
-
-### CDU7: Administrar permisos de acceso
-
-Este caso de uso se destina a la funcionalidad del requisito RF12, ya que gestionar los permisos de acceso es una actividad específica de seguridad y control de usuarios.
-
-- **Usuario:** Gestores de Seguridad (U3)
-
-- **Requisito Funcional implicado:**
-
-  | RF       | **Nombre**                     |
-  | -------- | ------------------------------ |
-  | **RF12** | Administrar permisos de acceso |
-
-- **Descripción:** 
-  Los gestores de seguridad gestionan los permisos de acceso a los datos y metadatos, definiendo quién puede ver o modificar cada tipo de dato.
-
-### CDU8: Realizar evaluaciones y mediciones de calidad
-
-En este caso de uso, agrupamos la funcionalidad de los requisitos RF13 y RF14, puesto que ambos están relacionados con medir la calidad de los datos.
-
-- **Usuarios:** Gestores de Calidad de Datos (U4)
-
-- **Requisitos Funcionales implicados:**
-
-  | RF       | **Nombre**                              |
-  | -------- | --------------------------------------- |
-  | **RF13** | Realizar mediciones de calidad de datos |
-  | **RF14** | Realizar evaluaciones de calidad        |
-
-- **Descripción:** Los gestores de calidad miden y evalúan la calidad de los datos para asegurar que cumplen con los estándares de la organización.
-
-
-
-### CDU9: Consultar y usar metadatos
-
-Este caso de uso se destina a la funcionalidad del requisito RF16, ya que consultar metadatos es una acción sencilla que cubre una tarea específica.
-
-- **Usuario:** Usuarios de Metadatos (U5)
-
-- **Requisito Funcional implicado:**
-
-  | RF       | **Nombre**              |
-  | -------- | ----------------------- |
-  | **RF16** | Acceder a los metadatos |
-
-- **Descripción:** 
-  Los usuarios de metadatos pueden consultar los metadatos disponibles para su trabajo, respetando las restricciones de acceso.
-
-
-### Diagrama de casos de uso
-
-Llevamos a cabo un diagrama de los casos de uso extraídos mediante la herramienta Visual Paradigm para visualizar gráficamente las relaciones entre los CDU y los distintos tipos de usuario: [Descargar PDF](https://github.com/user-attachments/files/17479617/Diagrama.de.Casos.de.Uso.22_10.pdf)
-
-![CDUISOII](https://github.com/user-attachments/assets/84b12c90-008d-44ec-9101-81b77ebc929e)
-
-## 8. Detalles del proyecto
-
-### Metodología de desarrollo
-
-El proyecto se desarrollará mediante la metodología de desarrollo conocida como Proceso Unificado de Desarrollo (PUD). Por tanto, todo el trabajo que rodea este proyecto se dividirá en 4 fases globales:
-
-- **Inicio - Iteración Inicial**
-- **Elaboración**
-- **Construcción**
-- **Transición - Iteración Final**
-
-Las horas trabajadas durante este proyecto en las fases de Elaboración y Construcción dependerán de la distribución de horas que indicaremos posteriormente. Las horas trabajadas en las fases de Inicio y Transición están fijados de antemano con el siguiente precio y duración: 
-
-| Iteración         | Duración              | Tiempo |
-| ----------------- | --------------------- | ------ |
-| Iteración Inicial | 1 semana (40 horas)   | 1000 € |
-| Iteración Final   | 3 semanas (120 horas) | 2000 € |
-
-Este proyecto avanzará de forma iterativa-incremental, es decir, mediante un número determinado de iteracciones que corresponde al número de casos de uso que se hayan encontrado.
-
-En cada iteración, para poder dar lugar a la correcta ejecución de un caso de uso, el caso de uso pasará por las fases RADIP, es decir:
-
-- **Requisitos**
-
-- **Análisis**
-
-- **Desarrollo**
-
-- **Implementación**
-
-- **Pruebas**
-
-  
-
-### Equipo
-
-El equipo está compuesto por los siguientes recursos, con distintas especialidades, que cobra un precio distinto dependiendo de su especialidad:
-
-![image-20241016230146607](https://github.com/user-attachments/assets/afcba5bc-ae7a-4886-9d3f-64e00e50c6ba)
-
-
-### Estimación de trabajo
-
-Para determinar un presupuesto final, primero debemos clasificar los casos de uso que se van a desarrollar por prioridades:
-
-#### Asignación de prioridades
+## 10. Asignación de prioridades
 
 Establecemos 3 niveles de prioridad según la importancia que tiene llevar a cabo cada caso de uso:
 
-- **Prioridad 1:** Aquellos CDU que resultan fundamentales para la arquitectura del sistema, son:
+- **Prioridad 1:** Aquellos CDU que resultan fundamentales para la arquitectura del sistema.
+- **Prioridad 2:** Casos de uso que son importantes, pero dependen de los casos de uso de prioridad 1.
+- **Prioridad 3:** Casos de uso más específicos y menos críticos para el sistema.
 
-  | CDU  | Nombre                                           |
-  | ---- | ------------------------------------------------ |
-  | CDU1 | Configurar y Gestionar Proyectos de Datos        |
-  | CDU4 | Proponer y Gestionar Datos para el Mapa          |
-  | CDU6 | Solicitar y Generar Informes de Calidad de Datos |
-
-  
-
-- **Prioridad 2:** Casos de uso que son importantes, pero dependen de los casos de uso de prioridad 1, son:
-
-  | CDU  | Nombre                                     |
-  | ---- | ------------------------------------------ |
-  | CDU2 | Clasificar y Organizar Datos               |
-  | CDU5 | Explorar y Descubrir Datos en Repositorios |
-  | CDU7 | Administrar Permisos de Acceso             |
+| Grupo Funcional | Prioridad |
+| --------------- | --------- |
+| **G1**          | 1         |
+| **G2**          | 1         |
+| **G3**          | 2         |
+| **G4**          | 2         |
+| **G5**          | 1         |
+| **G6**          | 3         |
+| **G7**          | 3         |
 
 
 
-- **Prioridad 3:** Casos de uso más específicos y menos críticos para el sistema, son:
+## 11. Estimación de trabajo
 
-  | CDU  | Nombre                                        |
-  | ---- | --------------------------------------------- |
-  | CDU3 | Aprobar o Rechazar Flujos de Trabajo          |
-  | CDU8 | Realizar Evaluaciones y Mediciones de Calidad |
-  | CDU9 | Consultar y Usar Metadatos                    |
+### Días por iteración
+
+Para poder planificar adecuadamente los tiempo empleados en cada iteración, establecemos que para poder acabar el proyecto en la fecha límite establecida, el 16/12/2024, se deben destinar en cada iteración los siguientes días:
+
+| Iteración | Días destinados |
+| --------- | --------------- |
+| it0       | 5 días          |
+| it1       | 5 días          |
+| it2       | 5 días          |
+| it3       | 5 días          |
+| it4       | 5 días          |
+| it5       | 5 días          |
+| it6       | 4 días          |
+| it7       | 4 días          |
+| itf       | 15 días         |
 
 
 
-#### Asignación de horas
+### Calendario
 
-Para asignar las horas que de forma específica dedicamos a cada fase de cada iteración, hacemos una estimación fijándonos en la prioridad y la complejidad de cada caso de uso. 
+Empezando el 1 de octubre y respetando los días festivos, obtenemos la siguiente configuración de días sobre un calendario: 
 
-Los CDU más importantes, de prioridad 1, tienen una mayor cantidad de horas otorgadas en las fases RAPID, sobre todo en implementación, dado que son fundamentales para el sistema, y requiere un trabajo exhaustivo. 
+| ![image](https://github.com/user-attachments/assets/fdaf1bc0-2fb3-47ad-a83d-811e4deb54af) | ![image](https://github.com/user-attachments/assets/bddf45dd-20cf-4490-95fb-ca751d7f3e13) |
+| ------------------------------------------------------------ | ------------------------------------------------------------ |
+| ![image](https://github.com/user-attachments/assets/17ae5038-01d6-450e-aedb-54fd506c560b) |                                                              |
 
-También nos fijamos en su complejidad técnica. Al utilizarse una arquitectura cliente-servidor, el servidor requiere más tiempo en diseño e implementación que el cliente.
+Donde los días marcados con un asterisco representan los días en los que se celebraran reuniones de control.
 
 
 
-#### Tablas de Horas
+###  Tabla RADIP
 
-Por tanto, obtenemos estas tablas:
+Para trabajar en este proyecto utilizaremos el Proceso Unificado de Desarrollo (PUD). Las cuatro fases que tiene, inicio, elaboración, construcción y transición, se destinarán respectivamente a trabajar las siguientes iteraciones:
 
-![image](https://github.com/user-attachments/assets/502ea88e-71a2-4683-b919-4c5a3400e982)
+| FASES PUD       | INICIO                         | ELABORACIÓN   | CONSTRUCCIÓN | TRANSICIÓN    |
+| --------------- | ------------------------------ | ------------- | ------------ | ------------- |
+| **Iteraciones** | It0                            | It1 - It5     | It6 - It7    | Itf           |
+| **Resultado**   | Planificación (este documento) | Versión Alpha | Versión Beta | Versión Final |
 
-![image](https://github.com/user-attachments/assets/be46c449-298d-44d8-b309-a27c7d498df0)
+Haciendo ahora el reparto de horas según las fases RADIP, lo repartimos de la siguiente manera por cliente y servidor:
 
-Para trabajar de forma más eficiente y rápida, utilizaremos la técnica de los grupos funcionales, que consiste en unir los CDU del cliente y del servidor que se corresponden entre sí sumando ambas cargas de trabajo en cada fase:
+![image](https://github.com/user-attachments/assets/0f4a8319-cb4e-4dca-ab32-5fc6ca99fe2a)
 
-![image](https://github.com/user-attachments/assets/7f031d1f-640d-46ea-8969-9fd8fe2b991a)
+![image](https://github.com/user-attachments/assets/d2234ce0-2989-4793-b0a2-34af233dd165)
 
-Esta última será la que utilicemos para determinar de forma precisa a continuación el presupuesto final del proyecto.
+Que al utilizar grupos funcionales resulta así:
 
-## 9. Presupuesto del proyecto
+![image](https://github.com/user-attachments/assets/b02a7662-1438-4510-8674-b23438e980e5)
 
-Haciendo los cálculos en la [tabla](https://pruebasaluuclm-my.sharepoint.com/:x:/g/personal/alejandro_fdez3_alu_uclm_es/ES-ZhgLuq0BLrI3MF1Wi33kBgojH0JsBeHnxK0OSDoZCZg?e=0LJ14q):
+Y teniendo en cuenta que dependiendo de la función que desempeñen los recursos de este equipo se cobra un precio distinto:
 
-![image](https://github.com/user-attachments/assets/ad207f22-eda0-4143-9968-50966e6f6e9e)
+![image](https://github.com/user-attachments/assets/7c2acbcc-bb6c-4a76-83eb-be4057a69c6c)
 
-Obtenemos que el presupuesto final del proyecto rondará aproximadamente 49870€, que eventualmente sería terminado el 29/01.
+Obtenemos finalmente la tabla RADIP:
 
-## 10. Calendario
+![image](https://github.com/user-attachments/assets/13b53a0c-58f0-4a3b-bf99-2acc8e01e707)
 
-Para tener una visión más clara de como se distribuyen los fines de semana y festivos en el desarrollo de cada una de las fases del proyecto, desarrollamos el siguiente calendario:
+Donde efectivamente se refleja, gracias a la utilización de fórmulas específicas en excel, que el cálculo está bien hecho al terminar en la fecha indicada, el 16/12/2024. Obtenemos los siguientes parámetros:
 
-![image-20241022194009383](https://github.com/user-attachments/assets/c83101ea-f250-4a6b-bcdc-80ef3ea0783b)
-
+- **Horas totales:** 424 horas
+- **Días totales:** 53 días
+- **Coste total:** **33140 €**
