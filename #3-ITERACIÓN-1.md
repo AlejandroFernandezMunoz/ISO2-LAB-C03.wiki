@@ -100,3 +100,27 @@ Establecemos así las siguientes clases:
 ![image](https://github.com/user-attachments/assets/be8d7db7-a458-40ce-86d8-abc28b02502a)
 
 
+## Implementación
+
+Para llevar a cabo la implementación se ha trabajado con Eclipse y con Maven, y las funcionalidades a llevar a cabo dentro de cada caso de uso se han repartido de la siguiente manera:
+
+| **Grupo de Trabajo** | **Funcionalidades**        | **Responsables**       | **Issue de Trabajo** |
+|-----------------------|---------------------------|-------------------------|--------------------|
+| Grupo de trabajo 1    | RFC1, RFC2, RFS3         | Alejandro y Lucía       | #G1                 |
+| Grupo de trabajo 2    | RFC3, RFC4, RFS4         | Arturo y Belén          | #G2                 |
+| Grupo de trabajo 3    | RFS1, RFS2               | Jesús y Elías           | #G3                 |
+
+
+Donde los números al lado de los grupos son el issue que se crea para cada grupo de trabajo para poder resolver los asuntos que conciernan a esas funcionalidades o problemas, que se cierran una vez se consigue implementar todo con éxito.
+
+Y la manera de trabajar con los casos de uso que corresponden a esta iteración se ha dividido en las siguientes ramas de GitHub:
+
+- [Rama de Features - CDU.PD.01](https://github.com/AlejandroFernandezMunoz/ISO2-LAB-C03/tree/pd/feature/CDU.PD.01)
+- [Rama de Features - CDU.S.01](https://github.com/AlejandroFernandezMunoz/ISO2-LAB-C03/tree/server/feature/CDU.S.01)
+
+Y el resultado obtenido de ambas, una vez terminado, se ha fusionado en la rama de develop:
+
+- [Rama de Develop](https://github.com/AlejandroFernandezMunoz/ISO2-LAB-C03/tree/develop)
+
+## Pruebas
+Realizamos una serie de pruebas con prints y con entradas de teclado de manera tentativa para comprobar si todas las funcionalidades que se pretendía implementar funcionaban como se esperaban, en las que, a falta de seguir avanzando con las siguientes iteraciones, se obtienen buenos resultados. Estas pruebas, según se avance, se harán mediante pruebas formales.
