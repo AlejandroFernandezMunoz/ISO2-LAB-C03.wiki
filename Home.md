@@ -10,6 +10,16 @@ El contenido de la wiki de este proyecto se organiza de la siguiente manera:
 
 - **Iteraciones:** Se recoge el desarrollo de cada uno de los casos de uso en las siguientes páginas:
   - **Iteración 0** [(ver página)](https://github.com/AlejandroFernandezMunoz/ISO2-LAB-C03/wiki/%232-ITERACI%C3%93N-0)
+  - **Iteración 1** [(ver página)](https://github.com/AlejandroFernandezMunoz/ISO2-LAB-C03/wiki/%233-ITERACI%C3%93N-1)
+  - **Iteración 2** [(ver página)](https://github.com/AlejandroFernandezMunoz/ISO2-LAB-C03/wiki/%234-ITERACI%C3%93N-2)
+  - **Iteración 3** [(ver página)](https://github.com/AlejandroFernandezMunoz/ISO2-LAB-C03/wiki/%235-ITERACI%C3%93N-3)
+  - **Iteración 4** [(ver página)](https://github.com/AlejandroFernandezMunoz/ISO2-LAB-C03/wiki/%236-ITERACI%C3%93N-4)
+  - **Iteración 5** [(ver página)](https://github.com/AlejandroFernandezMunoz/ISO2-LAB-C03/wiki/%237-ITERACI%C3%93N-5)
+  - **Iteración 6** [(ver página)](https://github.com/AlejandroFernandezMunoz/ISO2-LAB-C03/wiki/%238-ITERACI%C3%93N-6)
+
+- Gestión de Calidad [(ver página)](https://github.com/AlejandroFernandezMunoz/ISO2-LAB-C03/wiki/GESTI%C3%93N-DE-CALIDAD)
+
+- Gestión de Configuración [(ver página)](https://github.com/AlejandroFernandezMunoz/ISO2-LAB-C03/wiki/GESTI%C3%93N-DE-LA-CONFIGURACI%C3%93N)
 
 ## Enunciado del Proyecto
 
@@ -24,6 +34,7 @@ Durante el desarrollo del proyecto, se utilizan las siguientes herramientas:
 - **Microsoft Teams**
 - **Eclipse IDE 2024-06**
 - **Maven 3.9.9**
+- **Typora - Editor de archivos de formato markdown de escritorio**
 
 ## Útiles
 Colección de archivos compartidos y descargables utilizados en el proyecto:
