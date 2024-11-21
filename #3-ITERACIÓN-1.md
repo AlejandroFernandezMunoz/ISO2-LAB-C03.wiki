@@ -106,9 +106,9 @@ Para llevar a cabo la implementación se ha trabajado con Eclipse y con Maven, y
 
 | **Grupo de Trabajo** | **Funcionalidades**        | **Responsables**       | **Issue de Trabajo** |
 |-----------------------|---------------------------|-------------------------|--------------------|
-| Grupo de trabajo 1    | RFC1, RFC2, RFS3         | Alejandro y Lucía       | #G1                 |
-| Grupo de trabajo 2    | RFC3, RFC4, RFS4         | Arturo y Belén          | #G2                 |
-| Grupo de trabajo 3    | RFS1, RFS2               | Jesús y Elías           | #G3                 |
+| Grupo de trabajo 1    | RFC1, RFC2, RFS3         | Alejandro y Lucía       | [#G1](https://github.com/AlejandroFernandezMunoz/ISO2-LAB-C03/issues/7)                 |
+| Grupo de trabajo 2    | RFC3, RFC4, RFS4         | Arturo y Belén          | [#G2](https://github.com/AlejandroFernandezMunoz/ISO2-LAB-C03/issues/8)                 |
+| Grupo de trabajo 3    | RFS1, RFS2               | Jesús y Elías           | [#G3](https://github.com/AlejandroFernandezMunoz/ISO2-LAB-C03/issues/9)                 |
 
 
 Donde los números al lado de los grupos son el issue que se crea para cada grupo de trabajo para poder resolver los asuntos que conciernan a esas funcionalidades o problemas, que se cierran una vez se consigue implementar todo con éxito.
