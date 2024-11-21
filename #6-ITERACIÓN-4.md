@@ -64,7 +64,7 @@ Establecemos así las siguientes clases:
 
 - **ControlDatos:** Es una clase de control que gestiona la entrada de los datos y metadatos propuestos por los usuarios, actuando como intermediario entre el Implicado en los datos y las entidades del sistema.
 
-- **MapaDatos:** Es una clase entidad que almacena tanto los datos como los metadatos que se proponen.
+- **MapaDats:** Es una clase entidad que almacena tanto los datos como los metadatos que se proponen.
 
 ![image](https://github.com/user-attachments/assets/e276a3e2-1c23-4139-b49c-c12bec50ece1)
 
