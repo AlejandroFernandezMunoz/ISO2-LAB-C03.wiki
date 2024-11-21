@@ -34,7 +34,7 @@ Durante el desarrollo del proyecto, se utilizan las siguientes herramientas:
 - **Microsoft Teams**
 - **Eclipse IDE 2024-06**
 - **Maven 3.9.9**
-- **Typora - Editor de archivos de formato markdown de escritorio**
+- **Typora** - Editor de archivos de formato markdown de escritorio
 
 ## Útiles
 Colección de archivos compartidos y descargables utilizados en el proyecto:
