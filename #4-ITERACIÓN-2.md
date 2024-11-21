@@ -22,9 +22,9 @@
 
 ## Diagrama de casos de uso
 
-![image-20241121074017783](C:\Users\adefe\AppData\Roaming\Typora\typora-user-images\image-20241121074017783.png)
+![image](https://github.com/user-attachments/assets/fe049f41-6b29-42a9-9e4b-8bda037c76b8)
 
-![image-20241121074056543](C:\Users\adefe\AppData\Roaming\Typora\typora-user-images\image-20241121074056543.png)
+![image](https://github.com/user-attachments/assets/64f246fb-dbcb-4563-aa23-b3db44b5a400)
 
 ## Requisitos
 
@@ -53,11 +53,11 @@ Y se han añadido como el flujo de eventos de cada caso de uso:
 
 - **CDU.PD.02:**
 
-![image-20241121073733021](C:\Users\adefe\AppData\Roaming\Typora\typora-user-images\image-20241121073733021.png)
+![image](https://github.com/user-attachments/assets/7a3d5c39-b5a9-4b2e-a447-a1c283e7af17)
 
 - **CDU.S.02:**
 
-  ![image-20241121073808867](C:\Users\adefe\AppData\Roaming\Typora\typora-user-images\image-20241121073808867.png)
+![image](https://github.com/user-attachments/assets/8fa596aa-d645-4b43-961b-80040f2af098)
 
 
 
@@ -79,7 +79,7 @@ Establecemos así las siguientes clases:
 
   - **FlujoTarea:** representa el flujo o ciclo de vida de una tarea dentro de un proyecto. Contiene las etapas por las que pasa una tarea a lo largo de su ejecución. Esta clase es fundamental para coordinar y gestionar el progreso de las tareas dentro de un proyecto, indicando su estado, prioridad y secuencia
 
-    ![CLS_CDU.PD.02_it2](C:\Users\adefe\OneDrive\Documentos\5º ESI\ISO 2\LABORATORIO - TRABAJO\DOC\NUEVOS_DIAGRAMAS\CLS_CDU.PD.02_it2.png)
+   ![image](https://github.com/user-attachments/assets/98fea23b-9305-49c7-9257-feb9180626cc)
 
   
 
@@ -95,14 +95,16 @@ Establecemos así las siguientes clases:
 
   - **TareaServidor:** epresenta las tareas relacionadas con la gestión de proyectos en el servidor. Es responsable de manejar y gestionar las tareas asociadas con los proyectos en el servidor, incluyendo el procesamiento de tareas pendientes, la actualización del estado de las tareas y la confirmación de su finalización.
 
-    ![CLS_CDU.S.02_it2](C:\Users\adefe\OneDrive\Documentos\5º ESI\ISO 2\LABORATORIO - TRABAJO\DOC\NUEVOS_DIAGRAMAS\CLS_CDU.S.02_it2.png)
+   ![image](https://github.com/user-attachments/assets/d8fb30f7-c079-4988-a334-a375faac92b3)
+
 
 
 
 ## Diseño
 
-![MET_CDU.PD.02_it2](C:\Users\adefe\OneDrive\Documentos\5º ESI\ISO 2\LABORATORIO - TRABAJO\DOC\NUEVOS_DIAGRAMAS\MET_CDU.PD.02_it2.png)
+![image](https://github.com/user-attachments/assets/4a4225d2-5e47-4835-94f2-0cb0e551c910)
 
-![MET_CDU.S.02_it2](C:\Users\adefe\OneDrive\Documentos\5º ESI\ISO 2\LABORATORIO - TRABAJO\DOC\NUEVOS_DIAGRAMAS\MET_CDU.S.02_it2.png)
+![image](https://github.com/user-attachments/assets/0d7fce3c-0468-4f31-ab7d-62406beefad8)
+
 
 
