@@ -22,9 +22,9 @@
 
 ## Diagrama de casos de uso
 
-![casouso_id_mdx](C:\Users\elias\OneDrive\Escritorio\3º ING INFORMATICA\ISO II\casouso_id_mdx.png)
+![image](https://github.com/user-attachments/assets/577a4573-7417-42c1-be33-7d4edb2c4bac)
 
-![casouso_s04_mdx](C:\Users\elias\OneDrive\Escritorio\3º ING INFORMATICA\ISO II\casouso_s04_mdx.png)
+![image](https://github.com/user-attachments/assets/ad9c7caa-60f8-45ca-a3f1-975da65422d3)
 
 ## Requisitos
 
@@ -51,11 +51,11 @@ Y se han añadido como el flujo de eventos de cada caso de uso:
 
 - **CDU.ID.02:**
 
-![FlujoeventosCDU_ID_02](C:\Users\elias\OneDrive\Escritorio\3º ING INFORMATICA\ISO II\FlujoeventosCDU_ID_02)
+![image](https://github.com/user-attachments/assets/4b1cc468-df92-46e3-a33c-9ada9beca4a0)
 
 - **CDU.S.04:**
 
-![FlujoeventosCDU_S04_02](C:\Users\elias\OneDrive\Escritorio\3º ING INFORMATICA\ISO II\FlujoeventosCDU_S04_02)
+![image](https://github.com/user-attachments/assets/41d4a377-cab7-4a78-bd32-c7e27e8fe7b1)
 
 
 
@@ -77,9 +77,8 @@ Establecemos así las siguientes clases:
 
   - **RepositorioDatos:** Implementación concreta de la interfaz IRepositorio, que maneja el descubrimiento de datos en los repositorios y la solicitud de informes de calidad de los datos.
 
-    
+![image](https://github.com/user-attachments/assets/3eaad0b7-6987-4877-8bff-78841e6f465e)
 
-  ![CLASES_CDU.PD.01](C:\Users\adefe\OneDrive\Documentos\5º ESI\ISO 2\LABORATORIO - TRABAJO\DOC\NUEVOS_DIAGRAMAS\CLASES_CDU.PD.01.png)
 
 - **CDU.S.04:**
 
@@ -95,13 +94,11 @@ Establecemos así las siguientes clases:
 
   - **ConectorOrigen:** Es una clase que representa la conexión con orígenes de datos externos, como bases de datos o repositorios.
 
-
-  ![CLASES_CDU.S.01](C:\Users\adefe\OneDrive\Documentos\5º ESI\ISO 2\LABORATORIO - TRABAJO\DOC\NUEVOS_DIAGRAMAS\CLASES_CDU.S.01.png)
-
-
+![image](https://github.com/user-attachments/assets/e43b23da-bd28-4989-a4d1-bd7530c42fc5)
 
 ## Diseño
 
-![cls_cdu_id_02.PNG](C:\Users\elias\OneDrive\Escritorio\3º ING INFORMATICA\ISO II\cls_cdu_id_02.PNG)
-![cls_cdu_s_04](C:\Users\elias\OneDrive\Escritorio\3º ING INFORMATICA\ISO II\cls_cdu_s_04.PNG)
+![MET_CDU ID 02_it5](https://github.com/user-attachments/assets/f9634981-f1a2-4fa2-bf31-3015e7aaa0d1)
+
+![MET_CDU S 04_it5](https://github.com/user-attachments/assets/6b753249-9e61-46ff-be2f-41268fb5c4cd)
 
