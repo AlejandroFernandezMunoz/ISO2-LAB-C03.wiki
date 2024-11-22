@@ -89,15 +89,15 @@ Establecemos así las siguientes clases:
 
   - **ProyectoServidor:** Es una clase que gestiona la configuración y almacenamiento del proyecto a nivel de servidor.
 
-![image](https://github.com/user-attachments/assets/61ca0246-2939-4e5f-98a6-0de6b1e69cc7)
+![image](https://github.com/user-attachments/assets/dd597b87-34dd-4adf-ac34-2a2c20a1f4a3)
 
 
 
 ## Diseño
 
-![image](https://github.com/user-attachments/assets/a109e25d-8715-4c68-8e4e-728c33f72d40)
+![image](https://github.com/user-attachments/assets/0afd0b1c-fbf7-4de1-bda3-f3cc1cc1ef35)
 
-![image](https://github.com/user-attachments/assets/be8d7db7-a458-40ce-86d8-abc28b02502a)
+![image](https://github.com/user-attachments/assets/ba4717cb-f25f-4026-a055-2a4928cac340)
 
 
 ## Implementación
