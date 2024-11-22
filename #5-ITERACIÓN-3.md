@@ -28,21 +28,21 @@
 
 Se han analizado los requisitos funcionales que abarcan los casos de uso que se desarrollan en esta iteración, que son:
 
-- **CDU.GS.01: **Gestionar permisos de acceso
+- **CDU.GS.01:** Gestionar permisos de acceso
   - **RFC12:** Administrar permisos de acceso
 
-- **CDU.S.05 **Controlar el acceso
-  - **RF12: **Controlar y aplicar permisos de acceso
-  - 
+- **CDU.S.05:** Controlar el acceso
+  - **RFS12:** Controlar y aplicar permisos de acceso
 
 Y se han añadido como el flujo de eventos de cada caso de uso:
 
 - **CDU.GS.01:**
 
-![Flujo eventos GS](C:\Users\María Belén\OneDrive - Universidad de Castilla-La Mancha\ISO2\Laboratorio\Flujo eventos GS.png)
+    ![image](https://github.com/user-attachments/assets/35c60b43-fa14-4dbf-b664-ddba9e4e5798)
 
 - **CDU.S.05:**
-  ![Requisitos 2](https://github.com/user-attachments/assets/3a19d50f-207d-4f5c-b351-3152ea3144fb)
+
+    ![image](https://github.com/user-attachments/assets/a2f55406-aa85-46d9-9b81-5ac75e122a37)
 
 
 ## Análisis
@@ -52,32 +52,31 @@ Ya enfocándonos en cómo va a ser la estructura que vamos a seguir en la implem
 Establecemos así las siguientes clases:
 
 - **CDU.GS.01:**
+  - **IGestorSeguridad:** Es una clase que actúa como interfaz que representa las acciones que puede realizar el Gestor de Seguridad, como administrar permisos de acceso.
 
-- **IGestorSeguridad:** Es una clase que actúa como interfaz que representa las acciones que puede realizar el Gestor de Seguridad, como administrar permisos de acceso.
+  - **IServidor:** Es una clase interfaz que permite la comunicación entre el cliente y el servidor.
 
-- **IServidor:** Es una clase interfaz que permite la comunicación entre el cliente y el servidor.
+  - **ControlPermisos:** Es una clase de control que gestiona los permisos de acceso, actuando como intermediario entre el Gestor de Seguridad y las entidades del sistema.
 
-- **ControlPermisos:** Es una clase de control que gestiona los permisos de acceso, actuando como intermediario entre el Gestor de Seguridad y las entidades del sistema.
+  - **ServidorPermisos:** Es una clase entidad que almacena los permisos de acceso que se deben administrar.
 
-- **ServidorPermisos:** Es una clase entidad que almacena los permisos de acceso que se deben administrar.
+![image](https://github.com/user-attachments/assets/c916e2b5-6ae2-4842-938d-0cc35ed588bd)
 
-![AnalisisGS](C:\Users\María Belén\OneDrive - Universidad de Castilla-La Mancha\ISO2\Laboratorio\AnalisisGS.png)
+**CDU.S.05:**
 
-- **CDU.S.05:**
+- **IServidorPermisos:** Es una interfaz que define los métodos y acciones que el sistema puede realizar para interactuar con el servidor en relación con la gestión de permisos. Representa el punto de entrada para el cliente (usuario o componente externo) que necesita gestionar permisos.
 
-- **IServidorPermisos:** Actúa como un punto de entrada al servidor para la gestión de permisos.
+- **ControladorServidor:**  Clase de control que se encarga de procesar las solicitudes relacionadas con la gestión de permisos. Implementa la lógica del negocio para asegurar que las operaciones se realicen según las reglas de seguridad.
 
-- **ControladorServidor:** Controla las operaciones de permisos del servidor, implementando la lógica del negocio.
+- **ServidorBaseDatos:** Clase entidad que representa el almacenamiento persistente de los datos relacionados con los permisos y usuarios del sistema. Es el componente que interactúa directamente con la base de datos.
 
-- **ServidorBaseDatos:** Gestionar el almacenamiento persistente de los permisos y usuarios.
+- **LogsSeguridad:** Clase entidad encargada de registrar todas las operaciones relacionadas con los permisos y seguridad. Estos registros permiten realizar auditorías y revisiones del sistema para cumplir con normativas o identificar posibles brechas de seguridad.
 
-- **LogsSeguridad:** Registrar todas las operaciones relacionadas con la seguridad para cumplir con auditorías o revisiones.
-
-![Analisis2](https://github.com/user-attachments/assets/5ea0af08-e6cb-44d2-9e3a-50571f7298af)
+![image](https://github.com/user-attachments/assets/1af162d4-2d80-4505-bf24-e038ce55591b)
 
 ## Diseño
 
-![DiseñoGS](C:\Users\María Belén\OneDrive - Universidad de Castilla-La Mancha\ISO2\Laboratorio\DiseñoGS.png)
-![Diseño2](https://github.com/user-attachments/assets/b00cea22-dfb5-4de6-b85a-a364d37018bb)
+![image](https://github.com/user-attachments/assets/a5012391-d662-4afc-b6f3-f61db527f964)
+![image](https://github.com/user-attachments/assets/eef0ee44-1f7d-417a-b3aa-7bd203a39e94)
 
 
