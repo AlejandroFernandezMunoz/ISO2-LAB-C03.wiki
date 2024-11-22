@@ -29,7 +29,7 @@
 
 Se han analizado los requisitos funcionales que abarcan los casos de uso que se desarrollan en esta iteración, que son:
 
-- **CDU.GC.01: **Evaluar y generar informes de calidad
+- **CDU.GC.01:** Evaluar y generar informes de calidad
   - **RFC13:** Realizar mediciones de calidad
   - **RFC14:** Realizar evaluaciones de calidad
   - **RFC15:** Generar informes de calidad
