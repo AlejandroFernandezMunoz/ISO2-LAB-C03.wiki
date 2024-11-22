@@ -39,7 +39,6 @@ Analizando los requisitos funcionales que forman parte de los casos de uso que v
 
   - **RFC7:** Finalizar proyectos
 
-
 - **CDU.S.02:** Procesar y almacenar proyectos
 
   - **RFS5:** Confirmar aprobación o rechazo
@@ -53,12 +52,12 @@ Y se han añadido como el flujo de eventos de cada caso de uso:
 
 - **CDU.PD.02:**
 
-![image](https://github.com/user-attachments/assets/7a3d5c39-b5a9-4b2e-a447-a1c283e7af17)
+![image](https://github.com/user-attachments/assets/5b000b4d-2743-4fef-8a00-42a245c3df5c)
+
 
 - **CDU.S.02:**
 
-![image](https://github.com/user-attachments/assets/8fa596aa-d645-4b43-961b-80040f2af098)
-
+![image](https://github.com/user-attachments/assets/10f491a3-dc13-4ce1-8584-6e2ff8a086e9)
 
 
 ## Análisis
@@ -79,7 +78,7 @@ Establecemos así las siguientes clases:
 
   - **FlujoTrabajo:** Representa el flujo o ciclo de vida de una tarea dentro de un proyecto. Contiene las etapas por las que pasa una tarea a lo largo de su ejecución. Esta clase es fundamental para coordinar y gestionar el progreso de las tareas dentro de un proyecto, indicando su estado, prioridad y secuencia
 
-   ![image](https://github.com/user-attachments/assets/98fea23b-9305-49c7-9257-feb9180626cc)
+   ![image](https://github.com/user-attachments/assets/1b3fd97f-4388-4013-90fe-4f69838f3d2c)
 
   
 
@@ -94,16 +93,15 @@ Establecemos así las siguientes clases:
 
 
 
-   ![image](https://github.com/user-attachments/assets/d8fb30f7-c079-4988-a334-a375faac92b3)
+   ![image](https://github.com/user-attachments/assets/e816f7be-d067-489c-9bd0-aeef739c9fae)
 
 
 
 
 ## Diseño
 
-![image](https://github.com/user-attachments/assets/4a4225d2-5e47-4835-94f2-0cb0e551c910)
-
-![image](https://github.com/user-attachments/assets/0d7fce3c-0468-4f31-ab7d-62406beefad8)
+![image](https://github.com/user-attachments/assets/5cd1340a-007c-40b7-9508-1c1ce5c8e86f)
+![image](https://github.com/user-attachments/assets/05f949a2-3f3a-4a20-8912-eb799a0d855a)
 
 
 
