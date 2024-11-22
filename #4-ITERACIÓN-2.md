@@ -63,8 +63,6 @@ Y se han añadido como el flujo de eventos de cada caso de uso:
 
 ## Análisis
 
-## Análisis
-
 Ya enfocándonos en cómo va a ser la estructura que vamos a seguir en la implementación, utilizaremos el diagrama de clases de análisis para identificar y organizar las clases principales y sus relaciones.
 
 Establecemos así las siguientes clases:
