@@ -31,24 +31,23 @@
 
 Se han analizado los requisitos funcionales que abarcan los casos de uso que se desarrollan en esta iteración, que son:
 
-- **CDU.ID.01: **Proponer datos y metadatos
-  - **RFC8:** Proponer datos para el mapa de datos
-
+- **CDU.ID.01:** Proponer datos y metadatos
+  - **RFC8:** Proponer datos para el mapa
   - **RFC9:** Proponer metadatos
+
 - **CDU.S.03:** Validar y registrar datos y metadatos
   - **RFS8:** Validar y registrar datos propuestos
-
   - **RFS9:** Registrar metadatos propuestos
 
 Y se han añadido como el flujo de eventos de cada caso de uso:
 
 - **CDU.ID.01:**
 
-![image](https://github.com/user-attachments/assets/94abf2ec-588e-439a-b80b-bf1eabf4c2da)
+![image](https://github.com/user-attachments/assets/b70f157f-aa70-4aa8-8b96-777e96f21019)
 
 - **CDU.S.03:**
 
-![image](https://github.com/user-attachments/assets/c2b5fe1c-a26a-4363-9dbf-cddf2e35fca2)
+![image](https://github.com/user-attachments/assets/4be19f32-ea41-4094-8747-35b4f1c20ce9)
 
 ## Análisis
 
@@ -58,17 +57,17 @@ Establecemos así las siguientes clases:
 
 - **CDU.ID.01:**
 
-- **IImplicadoDatos:** Es una clase que actúa como interfaz que representa las acciones que puede realizar el Implicado en los datos, como proponer datos y metadatos.
+  - **IImplicadoDatos:** Es una clase que actúa como interfaz que representa las acciones que puede realizar el Implicado en los datos, como proponer datos y metadatos.
 
-- **IServidor:** Es una clase interfaz que permite la comunicación entre el cliente y el servidor.
+  - **ControlPropuesta:** Clase de control que gestiona la lógica relacionada con la propuesta de datos y metadatos. Valida la información antes de procesarla.
 
-- **ControlDatos:** Es una clase de control que gestiona la entrada de los datos y metadatos propuestos por los usuarios, actuando como intermediario entre el Implicado en los datos y las entidades del sistema.
+  - **GestorPropuesta:** Clase de control que organiza y almacena las propuestas realizadas en el sistema para su evaluación y posterior aprobación.
 
-- **MapaDatos:** Es una clase entidad que almacena tanto los datos como los metadatos que se proponen.
+  - **RepositorioPropuestas:** Clase entidad que representa el almacenamiento persistente de las propuestas de datos y metadatos realizadas.
 
-![image](https://github.com/user-attachments/assets/e276a3e2-1c23-4139-b49c-c12bec50ece1)
+![image](https://github.com/user-attachments/assets/d9ea17e2-9c5b-4516-9df7-3741def2e42f)
 
-- **CDU.S.03:**
+**CDU.S.03:**
 
 - **ISistemaMDX:** Es una clase que actúa como la interfaz de comunicación entre el Gestor de los datos y el servidor.
 
@@ -76,15 +75,16 @@ Establecemos así las siguientes clases:
 
 - **ServidorDatos**: Es una clase entidad que gestiona la configuración y almacenamiento de los datos existentes.
 
-![image](https://github.com/user-attachments/assets/25002cec-e3e1-47b3-aa5a-9a2f393ddb25)
+- **GestorDatos:** Clase de control que organiza la lógica específica para procesar los datos (transformación, análisis, preparación).
+
+- **RepositorioDatos:** Clase entidad que representa el almacenamiento físico de los datos en una base de datos o sistema externo.
+
+![image](https://github.com/user-attachments/assets/26a06729-ae2d-4edb-b275-8e872dd927ff)
 
 
 ## Diseño
 
-CDU.ID.01:
 
-![image](https://github.com/user-attachments/assets/f1ef7a22-132b-457a-aea7-1e33fdfb0d87)
+![image](https://github.com/user-attachments/assets/2d4faa19-9a93-44c0-b6d5-55f55642b96e)
 
-CDU.S.03:
-
-![image](https://github.com/user-attachments/assets/d66c38b5-710a-4e53-ade6-bfb80bbb8563)
+![image](https://github.com/user-attachments/assets/afd5fe6e-504a-466f-8714-b34f102ad2e1)
