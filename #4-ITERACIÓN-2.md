@@ -28,16 +28,15 @@
 
 ## Requisitos
 
-Analizando los requisitos funcionales que forman parte de los casos de uso que vamos a desarrollar en esta iteracción tenemos:
+Analizando los requisitos funcionales que forman parte de los casos de uso que vamos a desarrollar en esta iteración tenemos:
 
 
-- **CDU.PD.02**: **Control de trabajo y tareas
+- **CDU.PD.02**: Control de trabajo y tareas
+- **RFC5:** Aprobar o rechazar flujos de trabajo
 
-  - **RFC5:** Aprobar o rechazar flujos de trabajo
+- **RFC6:** Asignar tareas
 
-  - **RFC6:** Asignar tareas
-
-  - **RFC7:** Finalizar tareas
+- **RFC7:** Finalizar proyectos
 
 
 - **CDU.S.02:** Procesar y almacenar proyectos
