@@ -28,34 +28,27 @@
 
 ## Requisitos
 
-Analizando los requisitos funcionales que forman parte de los casos de uso que vamos a desarrollar en esta iteracción tenemos:
+Analizando los requisitos funcionales que forman parte de los casos de uso que vamos a desarrollar en esta iteración tenemos:
 
 
-- **CDU.ID.02**: **Obbtener información para análisis
+- **CDU.ID.02**: Obtener información para análisis
 
   - **RFC10:** Descubrir datos en los repositorios
-
   - **RFC11:** Solicitar informes de calidad de datos
 
-
-
 - **CDU.S.04:** 
-
-  - **RFS10:** Procesar descubrimiento de datos en los repositorios
-
-  - **RFS11:** Procesar solicitud de informe de calidad
-
-
+  - **RFS10:** Procesar descubrimiento de datos
+  - **RFS11:** Generar informes de calidad
 
 Y se han añadido como el flujo de eventos de cada caso de uso:
 
 - **CDU.ID.02:**
 
-![image](https://github.com/user-attachments/assets/4b1cc468-df92-46e3-a33c-9ada9beca4a0)
+![image](https://github.com/user-attachments/assets/bfb309ac-5708-4b23-8b0d-c06f61c190c0)
 
 - **CDU.S.04:**
 
-![image](https://github.com/user-attachments/assets/41d4a377-cab7-4a78-bd32-c7e27e8fe7b1)
+![image](https://github.com/user-attachments/assets/5db4700d-fcbd-440a-990b-c9d2f7d1e8b5)
 
 
 
@@ -77,28 +70,28 @@ Establecemos así las siguientes clases:
 
   - **RepositorioDatos:** Implementación concreta de la interfaz IRepositorio, que maneja el descubrimiento de datos en los repositorios y la solicitud de informes de calidad de los datos.
 
-![image](https://github.com/user-attachments/assets/3eaad0b7-6987-4877-8bff-78841e6f465e)
+![image](https://github.com/user-attachments/assets/dcbed918-91bb-42e9-a217-08cac078d2bc)
 
 
 - **CDU.S.04:**
 
-  - **ISistemaMDX:** Clase que actúa como la interfaz de comunicación entre el organizador de proyectos y el servidor.
+- **ISistemaMDX:** Clase que actúa como la interfaz de comunicación entre el organizador de proyectos y el servidor.
 
-  - **ServicioMDX:** Clase que implementa la interfaz IServicioMDX y gestiona las operaciones de procesamiento y generación de informes.
+- **ServicioMDX:** Clase que implementa la interfaz IServicioMDX y gestiona las operaciones de procesamiento y generación de informes.
 
-  - **ControlServidor:** Es una clase de control que se encarga de administrar los permisos de acceso a los datos, clasificaciones y autorizaciones en el servidor.
+- **ControlServidor:** Es una clase de control que se encarga de administrar los permisos de acceso a los datos, clasificaciones y autorizaciones en el servidor.
 
-  - **ControlInformes:** Clase de control que gestiona la interacción entre el ServicioMDX y el ProveedorInformes para asegurar que los informes sean generados y proporcionados correctamente.
+- **ControlInformes:** Clase de control que gestiona la interacción entre el ServicioMDX y el ProveedorInformes para asegurar que los informes sean generados y proporcionados correctamente.
 
-  - **ProveedorInformes:** Clase encargada de proporcionar los informes de calidad después de ser procesados, sirviendo la información al usuario o sistema.
+- **ProveedorInformes:** Clase encargada de proporcionar los informes de calidad después de ser procesados, sirviendo la información al usuario o sistema.
 
-  - **ConectorOrigen:** Es una clase que representa la conexión con orígenes de datos externos, como bases de datos o repositorios.
+- **ConectorOrigen:** Es una clase que representa la conexión con orígenes de datos externos, como bases de datos o repositorios.
 
-![image](https://github.com/user-attachments/assets/e43b23da-bd28-4989-a4d1-bd7530c42fc5)
+![image](https://github.com/user-attachments/assets/947e94b2-b573-43f8-ab6e-3260aafc5d37)
 
 ## Diseño
 
-![MET_CDU ID 02_it5](https://github.com/user-attachments/assets/f9634981-f1a2-4fa2-bf31-3015e7aaa0d1)
+![image](https://github.com/user-attachments/assets/bcae2cc1-e644-42f2-a653-0ca3ac037b28)
 
-![MET_CDU S 04_it5](https://github.com/user-attachments/assets/6b753249-9e61-46ff-be2f-41268fb5c4cd)
+![image](https://github.com/user-attachments/assets/d5bbd27e-3868-4f41-8141-3ed4ed5f1f42)
 
