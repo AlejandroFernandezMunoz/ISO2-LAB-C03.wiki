@@ -1,5 +1,7 @@
 # ÍNDICE
+
 ## IMPORTANTE
+
 **Artículo desactualizado, se celebran reuniones, pero por practicidad se anotan los aspectos que conciernen a ellas a mano. En el futuro se plasmarán aquí. No tomar el contenido de estas actas como representativo hasta que no se actualice.**
 
 - [Reunión 0 - 09/10/2024](#reunión-0---09102024-)
@@ -464,8 +466,8 @@ Con ese fin, debatimos las posibles maneras de solucionar este tema, y acordamos
 | ----------- | ------------------------------------------------------------ | ------------------------------------------------------------ |
 | **Grupo 1** | *Alejandro Fernández Muñoz*, *Lucía García Sánchez*          | [Casos de Uso Modificado1.pdf](https://github.com/user-attachments/files/17658434/Casos.de.Uso.Modificado1.pdf) |
 | **Grupo 2** | *Jesús Callejas Soto*, *Elías González Valdepeñas*           | [AJUSTES DE CASOS DE USO GRUPO 2.pdf](https://github.com/user-attachments/files/17660196/AJUSTES.DE.CASOS.DE.USO.GRUPO.2.pdf) |
-| **Grupo 3** | *Arturo Avilés Morillas*, *María Belén Gallego-Casilda Sánchez* |  [CDU modificado.pdf](https://github.com/user-attachments/files/17660650/CDU.modificado.pdf)
-     
+| **Grupo 3** | *Arturo Avilés Morillas*, *María Belén Gallego-Casilda Sánchez* | [CDU modificado.pdf](https://github.com/user-attachments/files/17660650/CDU.modificado.pdf) |
+
 
 
 Cada uno de estos grupos se encargará de analizar los requisitos funcionales individualmente y de **hacer un mapeo de casos de uso por grupo, teniendo en cuenta las recomendaciones dadas por el feedback FB3**. 
@@ -508,11 +510,35 @@ Acordamos celebrar la próxima reunión de control el próximo **sábado 9/11, a
 
 
 
-# Reunión 5 - 09/11/2024 [(^)](#índice)
+# Reunión 5 - 12/11/2024 [(^)](#índice)
 
-## Aproximación 
+## Asistentes
 
-Tras la supervisión de proyectos que tiene lugar el día 07/11 en el laboratorio, hacemos una primera aproximación que servirá de guía para la reunión que se celebrará el próximo 09/11, donde haremos los siguientes puntos y este orden:
+- Arturo Avilés Morillas
+- Jesús Calleja Soto
+- Alejandro Fernández Muñoz
+- María Belén Gallego-Casilda Sánchez
+- Lucía García Sánchez
+- Elías González Valdepeñas
+
+## Orden del día
+
+1. Aproximación
+
+2. [Revisión de la Iteración 0](#1-revisión-de-la-iteración-0)
+
+3. [Gestión de Configuración y Versionado](#2-gestión-de-configuración-y-versionado)
+
+4. [Puesta en situación de tareas a llevar a cabo](#3-puesta-en-situación-de-tareas-a-llevar-a-cabo)
+
+5. [Ruegos y preguntas](#4-ruegos-y-preguntas)
+6. [Fijar la próxima reunión](#5-fijar-la-próxima-reunión)
+
+---
+
+### 1. Aproximación
+
+Tras la supervisión de proyectos que tiene lugar el día 07/11 en el laboratorio, hacemos una primera aproximación que servirá de guía para la reunión que se celebrará el próximo 12/11, donde haremos los siguientes puntos y este orden:
 
 - Revisar opciones de casos de uso confeccionados. Si no se ha hecho aún, se recomienda tener en cuenta el **número máximo de casos de uso que hemos establecido es 6-7.** Debemos tener en cuenta que este proyecto está compuesto por 2 sistemas, entonces podríamos establecer un número mayor de requisitos funcionales para que ambos sistemas tengan distintos casos de uso entre sí, lo cuál no quita que deban ser equivalentes para poder hacer grupos funcionales. 
 
@@ -522,6 +548,291 @@ Tras la supervisión de proyectos que tiene lugar el día 07/11 en el laboratori
 
 - Comenzar la rama master con maven y eclipse, debe haber 2 ramas principales, una por sistema. En cada rama del sistema, debería haber una rama por componente aplicado. Como es lógico, se debe tener un código para las ramas. Entonces, lo ideal es hacerse diagramas de clases en Visual Paradigm junto a los diagramas de casos de uso que se alineen con los nombres de los módulos creados en Maven. 
 
-**NOTA: La documentación no tiene versiones, es sólo el código.** 
+**NOTA: La documentación no tiene versiones, es sólo el código.**
 
-Se recomienda tenerlo en cuenta para la siguiente reunión y prepararlo antes. 
+---
+
+### 2. Revisión de la Iteración 0
+
+En esta reunión, revisamos y consolidamos la **Iteración 0** con los siguientes cambios principales:
+
+- **Número de casos de uso reducido a 7 en total.** 
+  - Los requisitos funcionales (RF) se han distribuido discriminando entre cliente y servidor, logrando así una mejor organización.
+  - Se agrupan casos de uso del cliente y servidor en **grupos funcionales** para ser trabajados de manera simultánea en iteraciones.
+- **Actualización de la planificación.**
+  - Se establecieron **días específicos** para cada iteración y se confirmó que el proyecto finalizará en la fecha límite del 16/12/2024.
+  - Se validó la asignación de prioridades y el tiempo de trabajo por iteración, garantizando que los recursos y costos estén correctamente distribuidos.
+- **Detalles específicos del mapa de requisitos a casos de uso:**
+  - Incorporamos los diagramas de casos de uso detallados por tipo de usuario.
+  - Los casos de uso incluyen tanto funcionalidades específicas del cliente como procesos gestionados en el servidor.
+
+Y obtenemos el siguiente calendario:
+
+| ![image](https://github.com/user-attachments/assets/fdaf1bc0-2fb3-47ad-a83d-811e4deb54af) | ![image](https://github.com/user-attachments/assets/bddf45dd-20cf-4490-95fb-ca751d7f3e13) |
+| ------------------------------------------------------------ | ------------------------------------------------------------ |
+| ![image](https://github.com/user-attachments/assets/17ae5038-01d6-450e-aedb-54fd506c560b) |                                                              |
+
+---
+
+### 3. Gestión de Configuración y Versionado
+
+Se establece la estructura definitiva para la **gestión de la configuración y versionado**, siguiendo los lineamientos definidos en la reunión anterior:
+
+- **Componentes y ramas:**
+  - Los casos de uso están asociados a componentes específicos de cliente y servidor.
+  - Las ramas en GitHub se organizan como se detalla en el plan de configuración:
+    - Ramas principales: `master`, `develop`.
+    - Ramas de desarrollo de funcionalidades: `features`.
+    - Ramas de pre-lanzamiento: `release`.
+    - Ramas de correcciones rápidas: `hotfix`.
+
+- **Calendario de versiones:**
+  - El sistema se liberará en tres fases principales:
+    - **Alpha**: versión preliminar (It5).
+    - **Beta**: versión casi final (It7).
+    - **Final**: versión estable (Itf).
+  - Las fechas de liberación fueron revisadas y cuadran con la planificación inicial.
+
+- **Control de cambios:**
+  - Cada commit seguirá el formato: `<Fase RADIP> <Usuario> v.X.Y.Z`, siguiendo las convenciones del **Semantic Versioning**.
+
+- **Integración continua:**
+  - Se utilizará **Maven** para la construcción e integración del sistema.
+  - Se acordó realizar pruebas iterativas al finalizar cada caso de uso antes de fusionar las ramas en `develop`.
+
+Y obtenemos las siguientes fechas de versiones:
+
+| Iteración | Versión           | Fecha de liberalización |
+| --------- | ----------------- | ----------------------- |
+| it1       | **v.0.1.0**       | 11/10/2024              |
+| it2       | **v.0.2.0**       | 18/10/2024              |
+| it3       | **v.0.3.0**       | 25/10/2024              |
+| it4       | **v.0.4.0**       | 05/11/2024              |
+| it5       | **v.0.5.0-alpha** | 12/11/2024              |
+| it6       | **v.0.6.0**       | 18/11/2024              |
+| it7       | **v.1.0.0-beta**  | 22/11/2024              |
+| itf       | **v.1.0.X-final** | 16/12/2024              |
+
+---
+
+### 4. Puesta en situación de tareas a llevar a cabo
+
+Inicialmente, pensamos en distribuir las tareas de cada iteración entre los miembros del grupo, asignando a cada uno responsabilidades específicas dentro de una misma iteración. Sin embargo, debido al retraso acumulado, optamos por una estrategia más eficiente, asignando la **responsabilidad íntegra de cada iteración** a un único miembro.
+
+Las tareas asignadas quedan de la siguiente manera:
+
+- **Alejandro y Lucía:**
+  - Validar que todos los diagramas de casos de uso estén alineados con los grupos funcionales.
+  - Preparar las ramas iniciales en GitHub (`master`, `develop`, y `features` para CDU.PD.01 y CDU.S.01).
+
+- **Elías y Jesús:**
+  - Completar la asignación de prioridades a los casos de uso, validando su coherencia con los grupos funcionales.
+  - Preparar las plantillas para los issues correspondientes a la Iteración 1.
+
+- **Arturo y Belén:**
+  - Realizar la configuración inicial en Maven para garantizar la correcta separación de módulos por componente.
+  - Verificar la documentación en la Wiki para asegurarse de que todas las decisiones tomadas estén correctamente reflejadas.
+
+---
+
+### 5. Ruegos y preguntas
+
+No se plantearon nuevas dudas o problemas. En la próxima reunión, evaluaremos el progreso y resolveremos cualquier inconveniente que surja durante la ejecución de la Iteración 1.
+
+---
+
+### 6. Fijar la próxima reunión
+
+Se acordó celebrar la próxima reunión el **sábado 20/11/2024, a las 18:30**.
+
+
+---
+
+
+
+# Reunión 6 - 20/11/2024 [(^)](#índice)
+
+## Asistentes
+
+- Arturo Avilés Morillas
+- Jesús Calleja Soto
+- Alejandro Fernández Muñoz
+- María Belén Gallego-Casilda Sánchez
+- Lucía García Sánchez
+- Elías González Valdepeñas
+
+## Orden del día
+
+1. [Estado actual del proyecto y análisis del retraso](#1-estado-actual-del-proyecto-y-análisis-del-retraso)
+2. [Nueva planificación adaptada al retraso](#2-nueva-planificación-adaptada-al-retraso)
+3. [Reparto de responsabilidades por iteración](#3-reparto-de-responsabilidades-por-iteración)
+4. [Esquema básico de trabajo para cada iteración](#4-esquema-básico-de-trabajo-para-cada-iteración)
+5. [Ruegos y preguntas](#5-ruegos-y-preguntas)
+6. [Fijar la próxima reunión](#6-fijar-la-próxima-reunión)
+
+
+
+### 1. Estado actual del proyecto y análisis del retraso
+
+Tras una revisión conjunta, confirmamos que según la **planificación actualizada**, deberíamos estar finalizando la **Iteración 5** y comenzando la **Iteración 6**. Sin embargo, únicamente hemos completado la **Iteración 0**, lo que supone un grave retraso.
+
+Este retraso se debe principalmente al exceso de tiempo empleado en redefinir y ajustar los casos de uso y sus requisitos funcionales. La confirmación del profesor, quien indicó que el progreso esperado del trabajo a estas alturas debería ser de al menos un **75%**, refuerza la urgencia de tomar medidas correctivas.
+
+
+
+### 2. Nueva planificación adaptada al retraso
+
+Para recuperar el tiempo perdido y alcanzar el objetivo del proyecto en el plazo estipulado, decidimos implementar una planificación acelerada con los siguientes pasos clave:
+
+1. **Completar la Iteración 1 de forma inmediata.**
+   - Alejandro y Lucía trabajarán exclusivamente en esta iteración para establecer una línea base.
+
+2. **Reasignar iteraciones de manera equitativa entre los miembros del grupo.**
+   - Cada miembro asumirá la responsabilidad completa de una o varias iteraciones posteriores.
+
+3. **Establecer prioridades claras:**
+   - Completar las fases **RAD (Requisitos, Análisis y Diseño)** para todas las iteraciones como mínimo antes de pasar a la implementación.
+
+4. **Iniciar la implementación iterativa:**
+   - Una vez concluidas las fases RAD de todas las iteraciones, la implementación de la Iteración 2 a la Iteración 7 se llevará a cabo en paralelo por los responsables asignados.
+
+
+
+### 3. Reparto de responsabilidades por iteración
+
+El nuevo reparto de trabajo queda asignado de la siguiente manera:
+
+| **Miembro**         | **Iteraciones asignadas**             |
+| ------------------- | ------------------------------------- |
+| Alejandro Fernández | Iteración 1                           |
+| Lucía García        | Iteración 1, Iteración 6, Iteración 7 |
+| Jesús Calleja       | Iteración 2, Iteración 5              |
+| Elías González      | Iteración 2, Iteración 5              |
+| Arturo Avilés       | Iteración 3                           |
+| María Belén Gallego | Iteración 4                           |
+
+
+
+### 4. Esquema básico de trabajo para cada iteración
+
+Para garantizar un avance uniforme y organizado, se establece el siguiente esquema de trabajo para cada iteración, basado en las fases del Proceso Unificado de Desarrollo (PUD):
+
+1. **Fases RAD:**
+   - **Requisitos:** Identificar los RF y RNF específicos de la iteración.
+   - **Análisis:** Definir cómo se abordarán los requisitos en términos de arquitectura y diseño.
+   - **Diseño:** Preparar diagramas y esquemas que detallen la solución a implementar.
+
+2. **Fases de implementación y pruebas:**
+   - **Implementación:** Desarrollar el código correspondiente a la iteración.
+   - **Pruebas:** Realizar pruebas funcionales, unitarias e integrales para validar el cumplimiento de los requisitos.
+
+3. **Secuencia de trabajo:**
+   - Alejandro y Lucía completarán la Iteración 1.
+   - Una vez listas las fases RAD de todas las iteraciones, se procederá a la implementación de manera paralela para las Iteraciones 2 a 7.
+   - Las pruebas se llevarán a cabo al concluir las implementaciones de todas las iteraciones.
+
+
+
+### 5. Ruegos y preguntas
+
+- **¿Se espera apoyo adicional para completar las iteraciones asignadas?**
+  - Decidimos que cada miembro será responsable de sus iteraciones asignadas, pero podrá solicitar ayuda puntual si encuentra dificultades técnicas o de tiempo.
+
+- **¿Cómo verificaremos el progreso del grupo?**
+  - Se realizarán reuniones de control semanales para revisar avances y resolver problemas.
+
+
+
+### 6. Fijar la próxima reunión
+
+Se acordó celebrar la próxima reunión el **26/11/2024, a las 18:00**.
+
+
+
+---
+
+
+
+# Reunión 7 - 26/11/2024 [(^)](#índice)
+
+## Asistentes
+
+- Arturo Avilés Morillas
+- Jesús Calleja Soto
+- Alejandro Fernández Muñoz
+- María Belén Gallego-Casilda Sánchez
+- Lucía García Sánchez
+- Elías González Valdepeñas
+
+
+
+## Orden del día
+
+1. [Revisión de avances en las iteraciones](#1-revisión-de-avances-en-las-iteraciones)
+2. [Implementación urgente del resto de iteraciones](#2-implementación-urgente-del-resto-de-iteraciones)
+3. [Resolución de dificultades técnicas](#3-resolución-de-dificultades-técnicas)
+4. [Lecciones aprendidas de la Iteración 1](#4-lecciones-aprendidas-de-la-iteración-1)
+5. [Ruegos y preguntas](#5-ruegos-y-preguntas)
+6. [Fijar la próxima reunión](#6-fijar-la-próxima-reunión)
+
+
+
+### 1. Revisión de avances en las iteraciones
+
+- Se verifica que las **fases RADI** de la **Iteración 1** se completaron con éxito, sentando la línea base para el resto del proyecto.
+- Las **fases RAD** del resto de iteraciones (2 a 7) también se completaron satisfactoriamente. Estas fases incluyen los requisitos, análisis y diseño de cada iteración.
+
+
+
+### 2. Implementación urgente del resto de iteraciones
+
+Para recuperar el tiempo perdido y avanzar en el proyecto, se acuerda proceder de inmediato con la implementación de las iteraciones 2 a 7. Los responsables de cada iteración subirán el código correspondiente siguiendo el siguiente flujo de trabajo:
+
+1. **Subida del código en la rama correspondiente:** 
+   - Cada caso de uso se subirá a una rama de `feature` específica. Por ejemplo, para **CDU.PD.02**, la rama será `feature/pd/CDU.PD.02`.
+
+2. **Integración con la rama de componente:**
+   - Una vez terminado el trabajo en la rama `feature`, se hará un merge con la rama del componente correspondiente (e.g., `pd/feature`).
+
+3. **Integración con la rama general `develop`:**
+   - Finalmente, se hará un merge de la rama del componente (`pd/feature`) con la rama general de desarrollo (`develop`).
+
+Se recuerda la importancia de realizar **pull requests** para cada merge, tanto hacia la rama de componente como hacia `develop`, a fin de garantizar la trazabilidad y revisión del código.
+
+
+
+### 3. Resolución de dificultades técnicas
+
+Algunos miembros del grupo informan sobre dificultades al enlazar **Eclipse** con **GitHub** y **Maven**. Para abordar esto:
+
+- **Asistencia personalizada:**
+  - La coordinación asistirá a los miembros que encuentren problemas técnicos para configurar correctamente sus entornos de desarrollo.
+
+- **Envío de código al coordinador:**
+  - Si el problema persiste, el miembro afectado enviará su código al coordinador, quien se encargará de realizar los commits y merges necesarios según las reglas establecidas.
+
+
+
+### 4. Lecciones aprendidas de la Iteración 1
+
+Se identificó un error en el flujo de trabajo durante la Iteración 1:
+
+- No se realizó un **pull request** al integrar el código base en la rama `develop`, debido al desconocimiento del equipo.
+- A partir de esta reunión, se asegura que todos los merges hacia `develop` se realizarán mediante pull requests, siguiendo las mejores prácticas para revisión y aprobación de código.
+
+
+
+### 5. Ruegos y preguntas
+
+- **¿Cómo aseguraremos la uniformidad en los commits y merges?**
+  - Se continuará siguiendo el esquema definido de ramas (`feature`, `pd/feature`, `develop`) y commits estándar (`<Fase RADIP> <Usuario> v.X.Y.Z`).
+  - La coordinación supervisará el cumplimiento de este flujo en cada iteración.
+
+- **¿Habrá una revisión grupal antes del próximo control?**
+  - Sí, se programará una revisión grupal antes de la próxima reunión para resolver dudas y verificar avances.
+
+
+
+### 6. Fijar la próxima reunión
+
+Se acordó celebrar la próxima reunión el **sábado 03/12/2024, a las 18:00**.
