@@ -2,8 +2,6 @@
 
 ## IMPORTANTE
 
-**Artículo desactualizado, se celebran reuniones, pero por practicidad se anotan los aspectos que conciernen a ellas a mano. En el futuro se plasmarán aquí. No tomar el contenido de estas actas como representativo hasta que no se actualice.**
-
 - [Reunión 0 - 09/10/2024](#reunión-0---09102024-)
 - [Reunión 1 - 11/10/2024](#reunión-1---11102024-)
 - [Reunión 2 - 16/10/2024](#reunión-2---16102024-)
