@@ -89,7 +89,7 @@ En esta iteración, desarrollamos las funcionalidades correspondientes a los cas
 
 **Planificación y Organización del Trabajo**
 
-### División de Grupos**
+**División de Grupos**
 
 | **Grupo de Trabajo** | **Funcionalidades** | **Responsables** | **Issue de Trabajo** |
 |-----------------------|---------------------|------------------|----------------------|
@@ -97,7 +97,7 @@ En esta iteración, desarrollamos las funcionalidades correspondientes a los cas
 
 ---
 
-### Ramas de Trabajo
+**Ramas de Trabajo**
 
 - **Rama de Features:**
   - **CDU.GS.01:** Gestión de permisos de acceso  
