@@ -102,9 +102,11 @@ Establecemos así las siguientes clases:
 
 ## Implementación
 
-En esta iteración, se desarrollan las funcionalidades relacionadas con los casos de uso **CDU.PD.01** y **CDU.S.01**, organizando el código en componentes y ramas específicas de trabajo. Este diseño se centra en implementar y organizar las clases, interfaces y controladores necesarias para cubrir los requisitos funcionales y estructurales definidos.
+En esta iteración, se desarrollan las funcionalidades relacionadas con los casos de uso **CDU.PD.02** y **CDU.S.02**, organizando el código en componentes y ramas específicas de trabajo. Este diseño se centra en implementar y organizar las clases, interfaces y controladores necesarias para cubrir los requisitos funcionales y estructurales definidos.
 
-Realizado por Alejandro el 21 de noviembre
+Realizado por Alejandro el 28 de noviembre.
+
+
 ---
 
 **Planificación y Organización del Trabajo**
