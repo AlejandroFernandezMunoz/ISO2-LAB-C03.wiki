@@ -91,6 +91,45 @@ Establecemos así las siguientes clases:
 ![image](https://github.com/user-attachments/assets/fa12b922-bbc2-4ac0-97be-74731d678f93)
 
 
+## Implementación
+
+En la Iteración 7, se abordan los casos de uso **CDU.UM.01** y **CDU.S.07**, centrados en la gestión y provisión de acceso a los metadatos dentro del sistema. Esto asegura que los usuarios puedan consultar metadatos de manera eficiente y que el sistema facilite el acceso de manera segura.
+
+**Realizado el 10 de diciembre por Alejandro**
+
+---
+
+**Planificación y Organización del Trabajo**
+
+**División de Grupos**
+
+| **Grupo de Trabajo** | **Funcionalidades** | **Responsables** | **Issue de Trabajo** |
+|----------------------|---------------------|------------------|----------------------|
+| Grupo de trabajo 1    | RFC16, RFS16        | Alejandro        | [#G1](https://github.com/AlejandroFernandezMunoz/ISO2-LAB-C03/issues/7) |
+
+---
+
+### Ramas de Trabajo
+
+- **Rama de Features:**
+  - **CDU.UM.01:** Acceso y consulta de metadatos  
+    *(feature/CDU.UM.01)*  
+    [Rama de Features - CDU.UM.01](https://github.com/AlejandroFernandezMunoz/ISO2-LAB-C03/tree/um/feature/CDU.UM.01)
+  - **CDU.S.07:** Gestión y provisión de metadatos  
+    *(feature/CDU.S.07)*  
+    [Rama de Features - CDU.S.07](https://github.com/AlejandroFernandezMunoz/ISO2-LAB-C03/tree/server/feature/CDU.S.07)
+
+- **Rama de Desarrollo (Integración Final):**
+  - **develop**  
+    [Rama de Develop](https://github.com/AlejandroFernandezMunoz/ISO2-LAB-C03/tree/develop)
+
+---
+
+## Pruebas
+
+Para validar las funcionalidades implementadas, se realizaron pruebas preliminares de acceso y consulta de metadatos. Estas pruebas incluyeron la verificación del acceso seguro y eficiente a los metadatos por parte de los usuarios. 
+
+Se obtuvieron resultados satisfactorios, demostrando que los usuarios pueden consultar los metadatos sin problemas de rendimiento o seguridad. Sin embargo, se seguirán realizando pruebas adicionales conforme avanzan las iteraciones, enfocándose en aspectos más específicos como la escalabilidad del sistema y su seguridad a gran escala.
 
 
 
