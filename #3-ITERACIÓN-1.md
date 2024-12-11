@@ -102,25 +102,33 @@ Establecemos así las siguientes clases:
 
 ## Implementación
 
-Para llevar a cabo la implementación se ha trabajado con Eclipse y con Maven, y las funcionalidades a llevar a cabo dentro de cada caso de uso se han repartido de la siguiente manera:
+En esta iteración, se desarrollan las funcionalidades relacionadas con los casos de uso **CDU.PD.01** y **CDU.S.01**, organizando el código en componentes y ramas específicas de trabajo. Este diseño se centra en implementar y organizar las clases, interfaces y controladores necesarias para cubrir los requisitos funcionales y estructurales definidos.
 
-| **Grupo de Trabajo** | **Funcionalidades**        | **Responsables**       | **Issue de Trabajo** |
-|-----------------------|---------------------------|-------------------------|--------------------|
-| Grupo de trabajo 1    | RFC1, RFC2, RFS3         | Alejandro y Lucía       | [#G1](https://github.com/AlejandroFernandezMunoz/ISO2-LAB-C03/issues/7)                 |
-| Grupo de trabajo 2    | RFC3, RFC4, RFS4         | Arturo y Belén          | [#G2](https://github.com/AlejandroFernandezMunoz/ISO2-LAB-C03/issues/8)                 |
-| Grupo de trabajo 3    | RFS1, RFS2               | Jesús y Elías           | [#G3](https://github.com/AlejandroFernandezMunoz/ISO2-LAB-C03/issues/9)                 |
+---
 
+**Planificación y Organización del Trabajo**
 
-Donde los números al lado de los grupos son el issue que se crea para cada grupo de trabajo para poder resolver los asuntos que conciernan a esas funcionalidades o problemas, que se cierran una vez se consigue implementar todo con éxito.
+**División de Grupos**
 
-Y la manera de trabajar con los casos de uso que corresponden a esta iteración se ha dividido en las siguientes ramas de GitHub:
+| **Grupo de Trabajo**  | **Funcionalidades**                                                         | **Responsables** | **Issue de Trabajo** |
+|------------------------|---------------------------------------------------------------------------|------------------|-----------------------|
+| Grupo de trabajo 1     | RFC1, RFC2, RFC3, RFC4, RFS1, RFS2, RFS3, RFS4                           | Alejandro        | #G1                  |
 
-- [Rama de Features - CDU.PD.01](https://github.com/AlejandroFernandezMunoz/ISO2-LAB-C03/tree/pd/feature/CDU.PD.01)
-- [Rama de Features - CDU.S.01](https://github.com/AlejandroFernandezMunoz/ISO2-LAB-C03/tree/server/feature/CDU.S.01)
+---
 
-Y el resultado obtenido de ambas, una vez terminado, se ha fusionado en la rama de develop:
+### **Ramas de Trabajo**
 
-- [Rama de Develop](https://github.com/AlejandroFernandezMunoz/ISO2-LAB-C03/tree/develop)
+- **Ramas de Features:**
+  - **CDU.PD.01:** Configuración de proyectos y asignación de colaboradores.  
+    *(feature/CDU.PD.01)*
+    [Rama de Features - CDU.PD.01](https://github.com/AlejandroFernandezMunoz/ISO2-LAB-C03/tree/pd/feature/CDU.PD.01)
+  - **CDU.S.01:** Administración de proyectos en el servidor.  
+    *(feature/CDU.S.01)*
+    [Rama de Features - CDU.S.01](https://github.com/AlejandroFernandezMunoz/ISO2-LAB-C03/tree/server/feature/CDU.S.01)
+
+- **Rama de Desarrollo (Integración Final):**
+  - **develop**
+    [Rama de Develop](https://github.com/AlejandroFernandezMunoz/ISO2-LAB-C03/tree/develop)
 
 ## Pruebas
 Realizamos una serie de pruebas con prints y con entradas de teclado de manera tentativa para comprobar si todas las funcionalidades que se pretendía implementar funcionaban como se esperaban, en las que, a falta de seguir avanzando con las siguientes iteraciones, se obtienen buenos resultados. Estas pruebas, según se avance, se harán mediante pruebas formales.
