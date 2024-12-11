@@ -16,6 +16,7 @@ El contenido de la wiki de este proyecto se organiza de la siguiente manera:
   - **Iteración 4** [(ver página)](https://github.com/AlejandroFernandezMunoz/ISO2-LAB-C03/wiki/%236-ITERACI%C3%93N-4)
   - **Iteración 5** [(ver página)](https://github.com/AlejandroFernandezMunoz/ISO2-LAB-C03/wiki/%237-ITERACI%C3%93N-5)
   - **Iteración 6** [(ver página)](https://github.com/AlejandroFernandezMunoz/ISO2-LAB-C03/wiki/%238-ITERACI%C3%93N-6)
+  - **Iteración 7** [(ver página)](https://github.com/AlejandroFernandezMunoz/ISO2-LAB-C03/wiki/%239-ITERACI%C3%93N-7)
 
 - **Gestión de Calidad** [(ver página)](https://github.com/AlejandroFernandezMunoz/ISO2-LAB-C03/wiki/GESTI%C3%93N-DE-CALIDAD)
 
