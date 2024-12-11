@@ -116,7 +116,7 @@ En esta iteración, se desarrollan las funcionalidades relacionadas con los caso
 
 ---
 
-### **Ramas de Trabajo**
+**Ramas de Trabajo**
 
 - **Ramas de Features:**
   - **CDU.PD.01:** Configuración de proyectos y asignación de colaboradores.  
