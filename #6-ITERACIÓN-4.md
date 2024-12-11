@@ -88,3 +88,45 @@ Establecemos así las siguientes clases:
 ![image](https://github.com/user-attachments/assets/2d4faa19-9a93-44c0-b6d5-55f55642b96e)
 
 ![image](https://github.com/user-attachments/assets/afd5fe6e-504a-466f-8714-b34f102ad2e1)
+
+
+## Implementación
+
+En esta iteración se abordan las funcionalidades correspondientes a los casos de uso **CDU.ID.01** y **CDU.S.03**, relacionadas con la propuesta, validación y registro de datos y metadatos. Se desarrollan clases, interfaces y controladores organizados en los componentes definidos, cubriendo así los requisitos establecidos.
+
+**Realizado el 1 de diciembre por Belén**
+
+---
+
+**Planificación y Organización del Trabajo**
+
+**División de Grupos**
+
+| **Grupo de Trabajo** | **Funcionalidades**           | **Responsables** | **Issue de Trabajo** |
+|-----------------------|-------------------------------|------------------|----------------------|
+| Grupo de trabajo 2    | RFC8, RFC9, RFS8, RFS9       | Belén            | [#G2](https://github.com/AlejandroFernandezMunoz/ISO2-LAB-C03/issues/8) |
+
+---
+
+**Ramas de Trabajo**
+
+- **Rama de Features:**
+  - **CDU.ID.01:** Propuesta de datos y metadatos  
+    *(feature/CDU.ID.01)*  
+    [Rama de Features - CDU.ID.01](https://github.com/AlejandroFernandezMunoz/ISO2-LAB-C03/tree/id/feature/CDU.ID.01)
+  - **CDU.S.03:** Validación y registro de datos y metadatos  
+    *(feature/CDU.S.03)*  
+    [Rama de Features - CDU.S.03](https://github.com/AlejandroFernandezMunoz/ISO2-LAB-C03/tree/server/feature/CDU.S.03)
+
+- **Rama de Desarrollo (Integración Final):**
+  - **develop**  
+    [Rama de Develop](https://github.com/AlejandroFernandezMunoz/ISO2-LAB-C03/tree/develop)
+
+---
+
+## Pruebas
+
+Durante esta iteración, se llevaron a cabo pruebas preliminares mediante simulaciones y verificaciones rápidas para asegurar que las funcionalidades clave estuvieran operando según lo esperado. Estos tests iniciales se realizaron utilizando *prints* y entradas manuales de datos, lo que permitió detectar posibles inconsistencias de forma temprana.
+
+En el futuro, estas pruebas informales serán reemplazadas por un conjunto de pruebas automatizadas más exhaustivas que cubrirán diversos escenarios y situaciones del sistema para garantizar su estabilidad y eficiencia en producción.
+
