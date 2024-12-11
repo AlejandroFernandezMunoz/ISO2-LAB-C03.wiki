@@ -103,5 +103,34 @@ Establecemos así las siguientes clases:
 ![image](https://github.com/user-attachments/assets/5cd1340a-007c-40b7-9508-1c1ce5c8e86f)
 ![image](https://github.com/user-attachments/assets/05f949a2-3f3a-4a20-8912-eb799a0d855a)
 
+## Implementación
+
+En esta iteración, se desarrollan las funcionalidades relacionadas con los casos de uso **CDU.PD.02** y **CDU.S.02**, organizando el código en componentes y ramas específicas de trabajo. Este diseño se centra en implementar y organizar las clases, interfaces y controladores necesarias para cubrir los requisitos funcionales y estructurales definidos.
+
+**Realizado el 28 de noviembre por Alejandro**
+
+---
+
+**Planificación y Organización del Trabajo**
+
+**División de Grupos**
+
+| **Grupo de Trabajo**  | **Funcionalidades**                        | **Responsables**       | **Issue de Trabajo** |
+|------------------------|--------------------------------------------|------------------------|-----------------------|
+| Grupo de trabajo 1 y 2    | RFC5, RFC6, RFC7, RFS5, RFS6, RFS7        | Alejandro, Elías y Jesús | #G1 y #G3                  |
+
+---
+
+**Ramas de Trabajo**
+
+- **Rama de Features:**
+  - **CDU.PD.02:** Control de trabajo y tareas  
+    *(feature/CDU.PD.02)*  
+    [Repositorio en GitHub](https://github.com/AlejandroFernandezMunoz/ISO2-LAB-C03/tree/pd/feature/CDU.PD.02)
+  - **CDU.S.02:** Procesar estados de trabajos y tareas  
+    *(feature/CDU.S.02)* *(Pendiente de creación)*
+
+- **Rama de Desarrollo (Integración Final):**
+  - **develop**
 
 
