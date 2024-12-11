@@ -95,3 +95,45 @@ Establecemos así las siguientes clases:
 
 ![image](https://github.com/user-attachments/assets/d5bbd27e-3868-4f41-8141-3ed4ed5f1f42)
 
+
+## Implementación
+
+En esta iteración, se desarrollan los casos de uso **CDU.ID.02** y **CDU.S.04**, enfocados en la obtención, procesamiento y provisión de información para análisis. Se implementan funcionalidades específicas para cumplir con los requisitos funcionales en los componentes asignados.
+
+**Realizado el 3 de diciembre por Jesús**
+
+---
+
+**Planificación y Organización del Trabajo**
+
+**División de Grupos**
+
+| **Grupo de Trabajo** | **Funcionalidades**          | **Responsables** | **Issue de Trabajo** |
+|----------------------|------------------------------|------------------|----------------------|
+| Grupo de trabajo 3    | RFC10, RFC11, RFS10, RFS11   | Elías y Jesús    | [#G3](https://github.com/AlejandroFernandezMunoz/ISO2-LAB-C03/issues/9) |
+
+---
+
+### Ramas de Trabajo
+
+- **Rama de Features:**
+  - **CDU.ID.02:** Obtener información para análisis  
+    *(feature/CDU.ID.02)*  
+    [Rama de Features - CDU.ID.02](https://github.com/AlejandroFernandezMunoz/ISO2-LAB-C03/tree/id/feature/CDU.id.02)
+  - **CDU.S.04:** Procesar y proporcionar información  
+    *(feature/CDU.S.04)*  
+    [Rama de Features - CDU.S.04](https://github.com/AlejandroFernandezMunoz/ISO2-LAB-C03/tree/server/feature/CDU.s.04)
+
+- **Rama de Desarrollo (Integración Final):**
+  - **develop**  
+    [Rama de Develop](https://github.com/AlejandroFernandezMunoz/ISO2-LAB-C03/tree/develop)
+
+---
+
+## Pruebas
+
+Durante esta iteración, se realizaron pruebas iniciales con el objetivo de verificar que las funcionalidades de obtención y procesamiento de datos fueran efectivas y precisas. Estas pruebas se llevaron a cabo utilizando un enfoque exploratorio, donde se introdujeron diferentes tipos de datos y se verificó su correcta manipulación por parte del sistema.
+
+Aunque las pruebas fueron principalmente informales, los resultados obtenidos han sido prometedores. Se anticipa que las pruebas más formales y automatizadas se llevarán a cabo en fases posteriores para asegurar la robustez del sistema y cubrir diversos casos de uso en el análisis de información.
+
+
