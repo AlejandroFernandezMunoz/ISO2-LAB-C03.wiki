@@ -95,3 +95,44 @@ Se definen las siguientes clases y relaciones:
 ![image](https://github.com/user-attachments/assets/b95a5f7f-0573-4de0-b823-e88dfba02d7c)
 
 ![image](https://github.com/user-attachments/assets/dd80dbc7-de7f-4859-a537-114e584321ec)
+
+
+## Implementación
+
+En esta iteración, se desarrollan los casos de uso **CDU.GC.01** y **CDU.S.06**, orientados a evaluar y generar informes de calidad, así como realizar mediciones de calidad dentro del sistema. Estos casos de uso permiten gestionar y analizar la calidad mediante reportes y mediciones.
+
+**Realizado el 4 de diciembre por Lucía**
+
+---
+
+**Planificación y Organización del Trabajo**
+
+**División de Grupos**
+
+| **Grupo de Trabajo** | **Funcionalidades**            | **Responsables** | **Issue de Trabajo** |
+|----------------------|--------------------------------|------------------|----------------------|
+| Grupo de trabajo 1    | RFC13, RFC14, RFC15, RFS13, RFS14, RFS15 | Lucía           | [#G1](https://github.com/AlejandroFernandezMunoz/ISO2-LAB-C03/issues/7) |
+
+---
+
+**Ramas de Trabajo**
+
+- **Rama de Features:**
+  - **CDU.GC.01:** Evaluar y generar informes de calidad  
+    *(feature/CDU.GC.01)*  
+    [Rama de Features - CDU.GC.01](https://github.com/AlejandroFernandezMunoz/ISO2-LAB-C03/tree/gc/feature/CDU.GC.01)
+  - **CDU.S.06:** Generar mediciones de calidad  
+    *(feature/CDU.S.06)*  
+    [Rama de Features - CDU.S.06](https://github.com/AlejandroFernandezMunoz/ISO2-LAB-C03/tree/server/feature/CDU.S.06)
+
+- **Rama de Desarrollo (Integración Final):**
+  - **develop**  
+    [Rama de Develop](https://github.com/AlejandroFernandezMunoz/ISO2-LAB-C03/tree/develop)
+
+---
+
+## Pruebas
+
+Durante esta iteración, se realizaron pruebas iniciales para evaluar la correcta implementación de las funcionalidades relacionadas con la generación de informes y mediciones de calidad. Estas pruebas se centraron en verificar la precisión y fiabilidad de los datos generados, así como asegurar que el sistema cumpliera con los objetivos establecidos.
+
+Aunque las pruebas realizadas fueron informales, los resultados obtenidos indicaron que las funcionalidades implementadas cumplen con los requisitos básicos. Se espera que, conforme avancen las iteraciones, se realicen pruebas más exhaustivas y formales para garantizar el rendimiento y la calidad del sistema a largo plazo.
