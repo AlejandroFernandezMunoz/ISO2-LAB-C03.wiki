@@ -129,7 +129,7 @@ En esta iteración, se desarrollan las funcionalidades relacionadas con los caso
     [Rama de Features - CDU.PD.02](https://github.com/AlejandroFernandezMunoz/ISO2-LAB-C03/tree/pd/feature/CDU.PD.02)
   - **CDU.S.02:** Procesar estados de trabajos y tareas  
     *(feature/CDU.S.02)*
-     [Rama de Features - CDU.S.02] *(Pendiente de creación)*
+     [Rama de Features - CDU.S.02](https://github.com/AlejandroFernandezMunoz/ISO2-LAB-C03/tree/server/feature/CDU.S.02)
 
 - **Rama de Desarrollo (Integración Final):**
   - **develop**
