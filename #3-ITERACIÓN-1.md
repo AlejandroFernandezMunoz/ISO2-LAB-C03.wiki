@@ -115,7 +115,7 @@ Realizado por Alejandro el 28 de noviembre.
 
 | **Grupo de Trabajo**  | **Funcionalidades**                                                         | **Responsables** | **Issue de Trabajo** |
 |------------------------|---------------------------------------------------------------------------|------------------|-----------------------|
-| Grupo de trabajo 1     | RFC1, RFC2, RFC3, RFC4, RFS1, RFS2, RFS3, RFS4                           | Alejandro        | #G1                  |
+| Grupo de trabajo 1     | RFC1, RFC2, RFC3, RFC4, RFS1, RFS2, RFS3, RFS4                           | Alejandro        | [#G1](https://github.com/AlejandroFernandezMunoz/ISO2-LAB-C03/issues/7)                  |
 
 ---
 
