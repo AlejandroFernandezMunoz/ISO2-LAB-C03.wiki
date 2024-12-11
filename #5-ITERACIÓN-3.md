@@ -79,4 +79,44 @@ Establecemos así las siguientes clases:
 ![image](https://github.com/user-attachments/assets/a5012391-d662-4afc-b6f3-f61db527f964)
 ![image](https://github.com/user-attachments/assets/eef0ee44-1f7d-417a-b3aa-7bd203a39e94)
 
+## Implementación
+
+En esta iteración, desarrollamos las funcionalidades correspondientes a los casos de uso **CDU.GS.01** y **CDU.S.05**, organizando las clases, interfaces y controladores en componentes definidos, siguiendo el enfoque modular.
+
+**Realizado el 29 de noviembre por Arturo**
+
+---
+
+**Planificación y Organización del Trabajo**
+
+### División de Grupos**
+
+| **Grupo de Trabajo** | **Funcionalidades** | **Responsables** | **Issue de Trabajo** |
+|-----------------------|---------------------|------------------|----------------------|
+| Grupo de trabajo 2    | RFC12, RFS12        | Arturo           | [#G2](https://github.com/AlejandroFernandezMunoz/ISO2-LAB-C03/issues/8) |
+
+---
+
+### Ramas de Trabajo
+
+- **Rama de Features:**
+  - **CDU.GS.01:** Gestión de permisos de acceso  
+    *(feature/CDU.GS.01)*  
+    [Rama de Features - CDU.GS.01](https://github.com/AlejandroFernandezMunoz/ISO2-LAB-C03/tree/gs/feature/CDU.GS.01)
+  - **CDU.S.05:** Control y aplicación de permisos  
+    *(feature/CDU.S.05)*  
+    [Rama de Features - CDU.S.05](https://github.com/AlejandroFernandezMunoz/ISO2-LAB-C03/tree/server/feature/CDU.S.05)
+
+- **Rama de Desarrollo (Integración Final):**
+  - **develop**  
+    [Rama de Develop](https://github.com/AlejandroFernandezMunoz/ISO2-LAB-C03/tree/develop)
+
+---
+
+## Pruebas
+
+Se llevaron a cabo diversas pruebas utilizando *prints* y entradas de teclado para verificar de forma tentativa que las funcionalidades desarrolladas operaran según lo esperado. 
+
+Aunque estas pruebas iniciales han demostrado resultados satisfactorios, a medida que se avancen en las siguientes iteraciones, se emplearán métodos de pruebas formales para garantizar una validación más rigurosa de los módulos implementados.
+
 
