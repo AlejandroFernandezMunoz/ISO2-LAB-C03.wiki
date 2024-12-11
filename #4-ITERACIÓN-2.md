@@ -117,7 +117,7 @@ En esta iteración, se desarrollan las funcionalidades relacionadas con los caso
 
 | **Grupo de Trabajo**  | **Funcionalidades**                        | **Responsables**       | **Issue de Trabajo** |
 |------------------------|--------------------------------------------|------------------------|-----------------------|
-| Grupo de trabajo 1 y 2    | RFC5, RFC6, RFC7, RFS5, RFS6, RFS7        | Alejandro, Elías y Jesús | #G1 y #G3                  |
+| Grupo de trabajo 1 y 2    | RFC5, RFC6, RFC7, RFS5, RFS6, RFS7        | Alejandro, Elías y Jesús | [#G1](https://github.com/AlejandroFernandezMunoz/ISO2-LAB-C03/issues/7) y [#G3](https://github.com/AlejandroFernandezMunoz/ISO2-LAB-C03/issues/9)                  |
 
 ---
 
