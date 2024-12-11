@@ -109,7 +109,7 @@ En la Iteración 7, se abordan los casos de uso **CDU.UM.01** y **CDU.S.07**, ce
 
 ---
 
-### Ramas de Trabajo
+**Ramas de Trabajo**
 
 - **Rama de Features:**
   - **CDU.UM.01:** Acceso y consulta de metadatos  
