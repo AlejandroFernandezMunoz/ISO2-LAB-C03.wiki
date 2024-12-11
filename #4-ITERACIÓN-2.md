@@ -137,4 +137,8 @@ En esta iteración, se desarrollan las funcionalidades relacionadas con los caso
 
 ## Pruebas
 
+Realizamos una serie de pruebas con prints y entradas de teclado de manera tentativa para comprobar si todas las funcionalidades que se pretendía implementar funcionaban como se esperaban. 
+
+A falta de seguir avanzando con las siguientes iteraciones, se obtienen buenos resultados. Estas pruebas, según se avance, se realizarán mediante pruebas formales.
+
 
