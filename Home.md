@@ -23,6 +23,8 @@ El contenido de la wiki de este proyecto se organiza de la siguiente manera:
 
 - **Gestión de Configuración** [(ver página)](https://github.com/AlejandroFernandezMunoz/ISO2-LAB-C03/wiki/GESTI%C3%93N-DE-LA-CONFIGURACI%C3%93N)
 
+- **Autoevalucaión** [(ver página)](https://github.com/AlejandroFernandezMunoz/ISO2-LAB-C03/wiki/AUTOEVALUCI%C3%93N)
+
 ## Enunciado del Proyecto
 
 En este proyecto se seguirán las directrices e instrucciones marcadas por el siguiente enunciado: [enunciadoPracticaESPv1.13.pdf](https://campusvirtual.uclm.es/mod/resource/view.php?id=429997)
