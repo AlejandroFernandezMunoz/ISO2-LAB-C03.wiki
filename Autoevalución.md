@@ -1,0 +1,69 @@
+# Autoevaluación del Proyecto
+
+## 1. Diario del Proyecto  
+
+## 2. Autoevaluación como Grupo 
+### Introducción  
+Queremos expresar nuestra opinión sobre el laboratorio de ISO2 basándonos en nuestra experiencia. 
+
+Pensamos que nuestro desempeño merece una calificación general de 8/9, valorando el esfuerzo realizado a pesar de todos los problemas que han surgido y la falta de experiencia tanto al trabajar en grupo como con las aplicaciones y programas utilizados a lo largo de las prácticas.
+
+-**Lucía**
+
+Nota: 8/9
+
+En mi opinión, la nota que nos pondría es un 8/9. Creo que hemos cumplido con los requisitos de la práctica a la hora de trabajar todos los días y en equipo. Aunque hemos cometidos muchos errores, siempre los hemos solucionado, y hemos hecho todo lo posible por hacerlo bien y en el tiempo establecido. Se ha conseguido hacer un buen proyecto final y ha sido terminado con puntualidad.
+
+En cuanto a las clases, pienso que se deberían haber visto los contenidos más en detalle, sobre todo el cómo utilizar las herramientas, porque nos ha llevado mucho tiempo entenderlas y podríamos haberlo dedicado a trabajar en el proyecto. También decir que no se han hecho todas las revisiones de proyectos que ponían en la planificación. Se hizo una en la primera semana, para comprobar que habíamos empezado a hacer algo con la wiki del github y que nos habíamos reunido como grupo, pero ya no se volvió ha hacer otra revisión hasta mediados de noviembre, lo que dificultó mucho llevar el trabajo al día, ya que en esas revisiones se nos indica qué es lo que llevamos mal y bien, pero sin esos comentarios del profesor, se sigue avanzando en la práctica, hasta que te das cuenta de los errores y entonces se rompe con la planificación inicial planteada y se convierte todo en una bola de errores muy difícil de solucionar y con pérdidas de tiempo.
+
+Por otro lado, está el tema de cómo se ha enfocado la asignatura para enseñarnos a utilizar las herramientas. Creo que no se ha aprendido realmente a utilizarlas, sobre todo Maven y JUnit, o por lo menos no todos los miembros del equipo, al delegar las tareas de este tipo al coordinador.
+
+Por todo esto pienso que, aunque el proyecto es muy completo y sirve para evaluar si se han adquirido los conocimientos para tener una base de ingeniería de software útil para la futura vida laboral, se deberían enfocar las clases desde un punto de vista totalmente práctico, saliéndose de lo que ya hemos visto en las clases de teoría y enseñando con ejemplos prácticos cómo funcionan las herramientas utilizadas, para así aprender de verdad lo que se pretende con estas prácticas.
+
+## 3. Autoevaluación Personal 
+
+
+## 4. Evaluación de la Asignatura  
+
+### Aspectos Negativos 
+
+Consideramos que la planificación del laboratorio no ha estado lo suficientemente bien planteada. Muchas sesiones de laboratorio eran más teóricas que prácticas. En estas prácticas es importante trabajar desde el primer día, pero con la planificación del laboratorio, las sesiones iniciales solo eran teóricas y no se podía aprovechar ese tiempo en avanzar el trabajo, ya que no teníamos los suficientes conocimientos para empezar a hacerlo. 
+
+La peor parte del proyecto es el inicio. Al principio, los alumnos vamos sin ninguna supervisión haciendo la práctica y eso conlleva que, si cometemos errores, no podamos corregirlos a tiempo y tengamos que echar más tiempo del debido a modificarlos.
+ 
+Además, no se nos explica mucho sobre las aplicaciones y programas que debemos utilizar(Visual Paradigm, GitHub, Maven y Junit) y tenemos que aprenderlo por nuestra cuenta, lo que nos lleva muchísimo más tiempo que si se hicieran algunos ejemplos durante las clases prácticas. 
+
+Con respecto a la planificación de las sesiones, cuando parece que ya se van viendo las cosas que hay que hacer, ya es mediados de noviembre, y con el problema que comentamos antes de que no se pueden corregir los errores a tiempo, esto se hace una bola difícil de corregir y desmotiva bastante no poder llegar a más, con todo el tiempo anterior que le dedicamos a la práctica.
+
+Por último, decir que nosotros tenemos claro que es lo que NO hay que hacer, pero no sabemos cómo SÍ hay que hacerlo, lo que supone un problema grave, sobre todo cuando se inicia el proyecto.
+
+### Aspectos Positivos
+
+En estas prácticas se aprender a ser organizado y a tener disciplina, ya que tenemos que “jugar”  a trabajar en una empresa real, y debemos cumplir con nuestras tareas y plazos en las fechas indicadas.
+
+También, después de todos los errores cometidos, se aprende cómo funcionan las herramientas utilizadas.
+
+Además, en estas prácticas, el código no es lo importante y eso es algo que hasta ahora no se había dado en ninguna otra asignatura. Lo que cuenta es que utilicemos las herramientas y cumplamos los plazos de entrega.
+
+
+### Resumen
+
+| **Aspectos Positivos**                            | **Aspectos Negativos**                                    |
+|---------------------------------------------------|----------------------------------------------------------|
+| Fomenta organización y disciplina.               | Planificación inicial poco efectiva.                     |
+| Enseña a cumplir con plazos.                     | Falta de supervisión al inicio.                          |
+| Se aprende el uso de herramientas con la práctica.| Escasa explicación de aplicaciones como Maven o JUnit.   |
+| Permite aprender de los errores.                 | Retrasos en la planificación dificultan corregir errores.|
+| El código no es lo principal.                    | Falta de orientación clara sobre cómo hacer las tareas.  |
+
+
+## 5. Consejos para futuros alumnos
+
+1. **Tomad responsabilidad:** Si podéis asumir tareas y cumplirlas bien, hacedlo. Liderar y comunicaros con el equipo es clave para superar el laboratorio.  
+2. **Fomentad la confianza:** Construid un grupo en el que todos puedan apoyarse y resolver problemas juntos.  
+3. **Planificad desde el inicio:** Organizad vuestro trabajo desde el principio para evitar contratiempos.  
+4. **No os bloqueéis por errores:** Aprended a actuar rápido y corregid fallos sin miedo.  
+5. **Comunicad siempre:** La comunicación constante entre el equipo es esencial para avanzar.  
+6. **Trabajad a diario:** La constancia es clave para completar el proyecto.  
+7. **Preguntad a los profesores:** No dudéis en resolver dudas cuanto antes.  
+8. **Sed responsables:** Cumplid con las tareas asignadas y comprometeos con el grupo.  
