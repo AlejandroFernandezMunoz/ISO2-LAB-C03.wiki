@@ -11,3 +11,6 @@ G2:
 Arturo y Belén
 
 - [ISO2-2024-C03-P2](https://github.com/Arturolol871/ISO2-2024-C03-Testing-2.git): Problema 2
+
+G3:
+Elías y Jesús
