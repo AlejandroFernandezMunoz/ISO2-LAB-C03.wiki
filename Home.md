@@ -23,7 +23,7 @@ El contenido de la wiki de este proyecto se organiza de la siguiente manera:
 
 - **Gestión de Configuración** [(ver página)](https://github.com/AlejandroFernandezMunoz/ISO2-LAB-C03/wiki/GESTI%C3%93N-DE-LA-CONFIGURACI%C3%93N)
 
-- **Autoevalucaión** [(ver página)](https://github.com/AlejandroFernandezMunoz/ISO2-LAB-C03/wiki/AUTOEVALUCI%C3%93N)
+- **Autoevaluación** [(ver página)](https://github.com/AlejandroFernandezMunoz/ISO2-LAB-C03/wiki/%239%E2%80%90AUTOEVALUCI%C3%93N)
 
 ## Enunciado del Proyecto
 
