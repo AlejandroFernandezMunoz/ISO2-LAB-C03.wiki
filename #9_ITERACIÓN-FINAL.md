@@ -5,7 +5,7 @@
 G1:
 Lucía y Alejandro
 
-- [ISO2-2024-C03-P3](https://github.com/Lugs72/ISO2-2024-C03-P3.git): Problema 3
+- [ISO2-2024-C03-P3](https://github.com/Lugs72/ISO2-2024-C03-Testing-P3.git): Problema 3
 
 G2:
 Arturo y Belén
