@@ -30,6 +30,10 @@ También y por ultimo decir que veo mejor el que se empiece a enseñar el uso de
 
 ## 3. Autoevaluación Personal 
 
+-**Arturo**
+
+A la hora de describir mi desempeño creo que he sido resolutivo, incluso mas de ayuda de lo que me esperaba, creo que ha habido momentos donde podría haber estado mas atento o mas activo al igual que teniendo en cuenta mi experiencia en esta asignatura haber metido mas prisa al comienzo pero mas alla de eso considero que mi rendimiento en el grupo ha sido correcto
+
 
 ## 4. Evaluación de la Asignatura  
 
