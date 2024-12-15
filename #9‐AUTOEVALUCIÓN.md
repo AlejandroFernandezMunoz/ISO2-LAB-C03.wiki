@@ -22,6 +22,8 @@ Por todo esto pienso que, aunque el proyecto es muy completo y sirve para evalua
 
 -**Arturo**
 
+Nota: 8
+
 Yo pienso que la nota que deberíamos recibir se debería situar sobre el 8, en mi opinión hemos trabajado de manera conjunta y bastante eficaz par lo que me esperaba y aunque hallamos tenido nuestros fallos de organización pienso que hemos sabido sobrellevarlos fantásticamente recuperando un tiempo atrasado en un punto que se veía imposible. También querría decir que todo ha salido en gran parte gracias al trabajo y las noches en vela de Alex como organizador y coordinador y el apoyo de Lucia sin los cuales creo firmemente que nos hubiera ido mucho peor. A fin de cuentas ha sido un trabajo tanto desafiante como entretenido teniendo sus momentos buenos y malos, creo que se debería de dar mucha mas caña al principio, sobre todo para arrancar que es lo que mas cuesta porque una vez entiendes el funcionamiento de todo el trabajo se hace mucho mas liviano. 
 
 También y por ultimo decir que veo mejor el que se empiece a enseñar el uso de Maven y junit con visual studio code además de con eclipse que a mi gusto se hace mas sencillo de emplear e instalar los plugins necesarios.
