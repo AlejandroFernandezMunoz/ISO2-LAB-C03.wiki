@@ -10,13 +10,29 @@ Pensamos que nuestro desempeño merece una calificación general de 8/9, valoran
 
 -**Lucía**
 
-Nota: 8/9
+Nota: 5/6
 
-En mi opinión, la nota que nos pondría es un 8/9. Creo que hemos cumplido con los requisitos de la práctica a la hora de trabajar todos los días y en equipo. Aunque hemos cometidos muchos errores, siempre los hemos solucionado, y hemos hecho todo lo posible por hacerlo bien y en el tiempo establecido. Se ha conseguido hacer un buen proyecto final y ha sido terminado con puntualidad.
+En mi opinión, la nota que nos pondría como grupo, independientemente del contenido del proyecto que hemos ido haciendo y entregando, es un 5/6. 
+
+Aunque al final hemos conseguido sacar la práctica adelante, no hemos trabajo como un equipo.
+
+Han surgido muchos problemas a lo largo del proyecto y ha sido por la falta de compromiso y responsabilidad por algunos integrantes del grupo,
+lo que ha derivado en muchos días de atraso en la planificación, ya que no se hacían las tareas hasta última hora y cuando surgía algún problema, ya era muy tarde para llegar solucionarlo, y al final lo que se conseguía era aumentar la carga de trabajo para los miembros que sí querían trabajar 
+y hacer bien este proyecto.
+
+Ha habido que insistir mucho en el compromiso de la realización de tareas, cosa que no me ha parecido bien, ya que todos deberíamos haber estado
+dispuestos a trabajar desde el día 1 y no tendríamos que haber estado encima de otra persona porque no hace su trabajo. 
+Ya somos bastante mayores para saber la responsabilidad que debe tener cada uno y más si se trabaja en grupo. 
+Este tipo de trabajos se supone que son una preparación para nuestra futura vida laboral, pero como ahora no cobramos, no se toman en serio.
+
+Creo que lo mínimo que se espera de trabajar en grupo es responsabilidad y en este caso se ha echado en falta.
+
+Aunque el proyecto consiguió salir adelante, personalmente no he tenido una buena experiencia grupal.
 
 En cuanto a las clases, pienso que se deberían haber visto los contenidos más en detalle, sobre todo el cómo utilizar las herramientas, porque nos ha llevado mucho tiempo entenderlas y podríamos haberlo dedicado a trabajar en el proyecto. También decir que no se han hecho todas las revisiones de proyectos que ponían en la planificación. Se hizo una en la primera semana, para comprobar que habíamos empezado a hacer algo con la wiki del github y que nos habíamos reunido como grupo, pero ya no se volvió ha hacer otra revisión hasta mediados de noviembre, lo que dificultó mucho llevar el trabajo al día, ya que en esas revisiones se nos indica qué es lo que llevamos mal y bien, pero sin esos comentarios del profesor, se sigue avanzando en la práctica, hasta que te das cuenta de los errores y entonces se rompe con la planificación inicial planteada y se convierte todo en una bola de errores muy difícil de solucionar y con pérdidas de tiempo.
 
-Por otro lado, está el tema de cómo se ha enfocado la asignatura para enseñarnos a utilizar las herramientas. Creo que no se ha aprendido realmente a utilizarlas, sobre todo Maven y JUnit, o por lo menos no todos los miembros del equipo, al delegar las tareas de este tipo al coordinador.
+Por otro lado, está el tema de cómo se ha enfocado la asignatura para enseñarnos a utilizar las herramientas. Creo que no se ha aprendido realmente a utilizarlas, sobre todo Maven y JUnit, o por lo menos no todos los miembros del equipo, ya que por la falta de compromiso comentada anteriormente,
+ha habido miembros que no han trabajado con ellas.
 
 Por todo esto pienso que, aunque el proyecto es muy completo y sirve para evaluar si se han adquirido los conocimientos para tener una base de ingeniería de software útil para la futura vida laboral, se deberían enfocar las clases desde un punto de vista totalmente práctico, saliéndose de lo que ya hemos visto en las clases de teoría y enseñando con ejemplos prácticos cómo funcionan las herramientas utilizadas, para así aprender de verdad lo que se pretende con estas prácticas.
 
@@ -34,6 +50,23 @@ También y por ultimo decir que veo mejor el que se empiece a enseñar el uso de
 
 A la hora de describir mi desempeño creo que he sido resolutivo, incluso mas de ayuda de lo que me esperaba, creo que ha habido momentos donde podría haber estado mas atento o mas activo al igual que teniendo en cuenta mi experiencia en esta asignatura haber metido mas prisa al comienzo pero mas alla de eso considero que mi rendimiento en el grupo ha sido correcto
 
+-**Lucía**
+
+  Nota: 9
+
+En este proyecto, he trabajado muchísimo, dedicándole bastante más tiempo del que debería.
+
+El laboratorio conlleva una carga de trabajo muy grande y, ha sido frustrante lidiar con los problemas que surgieron en el trabajo en equipo, ya que no ha habido compromiso ni responsabilidad por algunos miembros del grupo.
+
+Por eso, he tenido que dedicar el tiempo a hacer muchas tareas adicionales, como trabajar por los demás o sobre lo que han hecho los demás, bien porque no estaba completo o bien porque estaba hecho sin esfuerzo o simplemente porque cada uno hacía su parte independiente y no tenía en cuenta lo que hacía su compañero, etc., y todo esto ha restado tiempo a mi propio trabajo. 
+
+También decir que estas prácticas se han llevado mucho tiempo que debería haber dedicado a otras asignaturas por los problemas comentados anteriormente, y que debería tenerse en cuenta que no solo tenemos 1 asignatura, sino que son 5, y cada una cuenta con sus respectivas prácticas y trabajos a los que también hay que dedicarles tiempo.
+
+A pesar de las dificultades, estas prácticas me han permitido aprender y mejorar en varios aspectos. He adquirido una mayor capacidad para gestionar problemas en equipo, a asumir un rol de liderazgo cuando no me tocaba y adaptarme a situaciones complejas. También he desarrollado una mejor organización del tiempo gracias a los compañeros que sí han trabajado y ha sido más fácil hacer posible todo esto.
+
+En conclusión, más allá del contenido del código y la práctica, valoro especialmente haber aprendido a manejar las herramientas que se nos pedían y haber cumplido siempre con las fechas de entrega de las tareas asignadas, intentando siempre sacar adelante el proyecto. 
+
+Me siento muy orgullosa del esfuerzo realizado y de la dedicación que le he puesto, y, por tanto, considero que todo este trabajo merece una nota de 9. Estas prácticas han sido una experiencia de aprendizaje que no solo me ha permitido mejorar mis habilidades en temas académicos, sino también a desarrollar una mayor capacidad para trabajar en equipo y adaptarme a los desafíos. Estoy satisfecha con el crecimiento a nivel personal y profesional que he logrado durante esta asignatura.
 
 ## 4. Evaluación de la Asignatura  
 
