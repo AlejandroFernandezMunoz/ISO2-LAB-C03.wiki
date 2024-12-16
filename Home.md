@@ -48,6 +48,5 @@ Colección de archivos compartidos y descargables utilizados en el proyecto:
 - **Calendario:** [CALENDARIO.xlsm](https://pruebasaluuclm-my.sharepoint.com/:x:/g/personal/alejandro_fdez3_alu_uclm_es/Ea4V96dGMpdMpujh7cIpLwUB6-m5KdrqM5lz3FknlcRgsg?e=nV3ud7)
 - **Diagrama de casos de uso:** [Diagrama de Casos de Uso 22_10.pdf](https://github.com/user-attachments/files/17479576/Diagrama.de.Casos.de.Uso.22_10.pdf)
 - **Posibles RF adicionales:** [RF_adicionales.pdf](https://github.com/user-attachments/files/17480410/LISTA.DE.RECURSOS.FUNCIONALES.ADICIONALES.PARA.CADA.CASO.DE.USO.pdf)
-
-
+- **Diagramas de Visual Paradigm:** [Diagramas.zip](https://github.com/user-attachments/files/18156969/Diagramas.zip)
 
