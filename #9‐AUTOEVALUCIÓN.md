@@ -60,6 +60,8 @@ Creo que deberíamos recibir una nota de 8,5 hemos trabajado mucho en este proye
 
 -**Arturo**
 
+  Nota: 8
+
 A la hora de describir mi desempeño creo que he sido resolutivo, incluso mas de ayuda de lo que me esperaba, creo que ha habido momentos donde podría haber estado mas atento o mas activo al igual que teniendo en cuenta mi experiencia en esta asignatura haber metido mas prisa al comienzo pero mas alla de eso considero que mi rendimiento en el grupo ha sido correcto
 
 -**Lucía**
