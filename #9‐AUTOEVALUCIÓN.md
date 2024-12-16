@@ -74,7 +74,11 @@ En conclusión, más allá del contenido del código y la práctica, valoro espe
 
 Me siento muy orgullosa del esfuerzo realizado y de la dedicación que le he puesto, y, por tanto, considero que todo este trabajo merece una nota de 9. Estas prácticas han sido una experiencia de aprendizaje que no solo me ha permitido mejorar mis habilidades en temas académicos, sino también a desarrollar una mayor capacidad para trabajar en equipo y adaptarme a los desafíos. Estoy satisfecha con el crecimiento a nivel personal y profesional que he logrado durante esta asignatura.
 
--**Elias**: en cuanto a mi trabajo de forma individual creo que en los aspectos que mejor domino  he conseguido aportar al equipo. Es cierto que me ha costado entender el funcionamiento de nuevas herramientas pero gracias a mis compañeros y a tutoriales he conseguido adquirir más conocimientos de los que tenía al principio de curso. 
+-**Elias**:
+
+Nota: 7,5/10
+
+En cuanto a mi trabajo de forma individual creo que en los aspectos que mejor domino  he conseguido aportar al equipo. Es cierto que me ha costado entender el funcionamiento de nuevas herramientas pero gracias a mis compañeros y a tutoriales he conseguido adquirir más conocimientos de los que tenía al principio de curso. 
 
 ## 4. Evaluación de la Asignatura  
 
