@@ -45,7 +45,9 @@ Yo pienso que la nota que deberíamos recibir se debería situar sobre el 8, en 
 También y por ultimo decir que veo mejor el que se empiece a enseñar el uso de Maven y junit con visual studio code además de con eclipse que a mi gusto se hace mas sencillo de emplear e instalar los plugins necesarios.
 
 -**Elias**
+
 Nota 9/10
+
 Al comienzo del proyecto nos costó bastante arrancar ya que no salíamos realmente lo que teníamos que hacer y lo que estábamos haciendo era dar palos de ciego. Hubo una semana que sí que empezamos a entender todo mejor y ahí fue cuando cambiamos el chip y empezamos todos a trabajar, a partir de ese momento si que considero que nos hemos organizado bastante bien como grupo y hemos trabajado de forma eficaz. Destacar la figura de algunos miembros del grupo que sin ellos no hubiera sido posible sacar el trabajo adelante, ayudándonos con herramientas que son difíciles de entender ya que considero que en clase se deberían enfocar a enseñar ejemplos prácticos de las herramientas utilizadas. 
 
 ## 3. Autoevaluación Personal 
