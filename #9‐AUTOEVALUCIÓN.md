@@ -36,6 +36,24 @@ ha habido miembros que no han trabajado con ellas.
 
 Por todo esto pienso que, aunque el proyecto es muy completo y sirve para evaluar si se han adquirido los conocimientos para tener una base de ingeniería de software útil para la futura vida laboral, se deberían enfocar las clases desde un punto de vista totalmente práctico, saliéndose de lo que ya hemos visto en las clases de teoría y enseñando con ejemplos prácticos cómo funcionan las herramientas utilizadas, para así aprender de verdad lo que se pretende con estas prácticas.
 
+---
+
+-**Alejandro**
+
+**Nota:** 6/10
+
+Refiriéndome expresamente a lo que concierne a nuestra nota global como grupo, y tratando de ser lo más objetivo posible, creo que la nota que meremos corresponde a un 6/10. Esta en absoluto se refiere a la calidad del trabajo, pues creo que, a pesar de los inconvenientes que a continuación voy a detallar, el resultado obtenido es bastante decente. Al trabajo en sí le pondría un 8/10.
+
+Lo que me motiva a asignar esta nota y no otra ha sido que, desde el principio, este grupo ha encontrado muchos problemas para organizarse correctamente, hallando en más ocasiones de las que me gustaría faltas de formalidad y responsabilidad improcedentes a la hora de llevar a cabo las tareas asignadas por parte de los participantes. El núcleo más activo del trabajo se ha concentrado en dos miembros del grupo, Lucía y yo, que a consecuencia de esas faltas, hemos tenido que emplear más parte de nuestro tiempo en arreglar lo que no se había hecho correctamente o en llevar a cabo las tareas que en principio habían sido designadas a otra persona. Además, hemos tenido que movilizar insistente y machaconamente en muchas ocasiones para evitar un escenario en el que la totalidad del trabajo fuese realizado por nosotros dos, movilización que muchas veces cosa que en mayor o menor medida, creo que hemos conseguido. 
+
+Aunque la forma de trabajar dentro del grupo no creo que haya sido la mejor, si bien es cierto hay que valorar algunos puntos que han sido positivos. Como grupo, la mayor parte del tiempo no hemos trabajado en un entorno hostil, aunque si bien si que era distendido (incluso de más). Creo que, aunque el volumen de trabajo de unos y otros es distinto, el entorno no ha sido malo. Además, la experiencia aportada del año pasado por parte de Arturo nos ha servido como guía de cara a la organización del GitHub y la utilización de Eclipse con el repositorio, que creo que ha sido explicado de forma más bien difusa en clase.
+
+Hablando ya de cara al desarrollo de las clases de prácticas, aunque el ambiente de trabajo y la atención recibida cuando lo hemos precisado por parte del profesor ha sido buena en mi opinión, he percibido cierta superficialidad a la hora de explicar los contenidos que debíamos llevar a cabo tanto en la práctica del PUD como en la práctica de testing. Sobre todo en el cómo se debían utilizar las distintas herramientas, conocimientos que el núcleo más activo de este trabajo ha terminado adquiriendo en un ejercicio de resiliencia investigando en Internet e indagando entre las diapositivas subidas en el Campus Virtual. Creo que si se hubieran destinado un par de clases a modo de tutorial/seminario a asegurarse de que todos controlábamos estas herramientas, el trabajo habría sido mucho más fluido.
+
+Ya para terminar, en lo que respecta al objetivo de este trabajo, creo que está hecho con bastante buena intención, la de sumergirnos en una metodología de trabajo con la que en nuestra vida laboral nos vamos a topar de forma muy frecuente, sobre todo con la herramienta GitHub y el uso de ramas para el desarrollo de aplicaciones, que siendo sincero, creo que resulta bastante útil para la colaboración efectiva entre desarrolladores. Dejando aparte las dificultades dentro del grupo, creo que este trabajo nos ha sido útil a todos.
+
+---
+
 -**Arturo**
 
 Nota: 8/10
@@ -44,17 +62,23 @@ Yo pienso que la nota que deberíamos recibir se debería situar sobre el 8, en 
 
 También y por ultimo decir que veo mejor el que se empiece a enseñar el uso de Maven y junit con visual studio code además de con eclipse que a mi gusto se hace mas sencillo de emplear e instalar los plugins necesarios.
 
+---
+
 -**Elias**
 
 Nota: 9/10
 
-Al comienzo del proyecto nos costó bastante arrancar ya que no salíamos realmente lo que teníamos que hacer y lo que estábamos haciendo era dar palos de ciego. Hubo una semana que sí que empezamos a entender todo mejor y ahí fue cuando cambiamos el chip y empezamos todos a trabajar, a partir de ese momento si que considero que nos hemos organizado bastante bien como grupo y hemos trabajado de forma eficaz. Destacar la figura de algunos miembros del grupo que sin ellos no hubiera sido posible sacar el trabajo adelante, ayudándonos con herramientas que son difíciles de entender ya que considero que en clase se deberían enfocar a enseñar ejemplos prácticos de las herramientas utilizadas. 
+Al comienzo del proyecto nos costó bastante arrancar ya que no salíamos realmente lo que teníamos que hacer y lo que estábamos haciendo era dar palos de ciego. Hubo una semana que sí que empezamos a entender todo mejor y ahí fue cuando cambiamos el chip y empezamos todos a trabajar, a partir de ese momento si que considero que nos hemos organizado bastante bien como grupo y hemos trabajado de forma eficaz. Destacar la figura de algunos miembros del grupo que sin ellos no hubiera sido posible sacar el trabajo adelante, ayudándonos con herramientas que son difíciles de entender ya que considero que en clase se deberían enfocar a enseñar ejemplos prácticos de las herramientas utilizadas.
+
+---
 
 -**Jesús**
 
  Nota: 8,5/10
 
 Creo que deberíamos recibir una nota de 8,5 hemos trabajado mucho en este proyecto, cuando las cosas no nos salían nos hemos apoyado unos en otros y hemos sabido aprender y mejorar como grupo, siempre estaba el uno para el otro y viceversa, incluso así nos hemos reforzado como grupo y hemos echo un grupo con el que poder contar para lo que me resta de carrera, incluso así me llevare unos amigos, me alegro mucho de haber cogido este grupo y que me conozcan de como he sido y mi manera de trabajar. En cuanto al trabajo en grupo ha estado muy bien, es divertido pero a veces es un poco agotable, a mi me ha gustado mucho hacer un trabajo de estos como grupo, la verdad que ha estado muy bien y me alegro mucho de haber compartido este laboratorio con este grupo.
+
+---
 
 -**Belén**
 
@@ -68,7 +92,9 @@ En mi opinión, no pondría un 10 porque sería la perfección y claramente ha h
 
   Nota: 8/10
 
-A la hora de describir mi desempeño creo que he sido resolutivo, incluso mas de ayuda de lo que me esperaba, creo que ha habido momentos donde podría haber estado mas atento o mas activo al igual que teniendo en cuenta mi experiencia en esta asignatura haber metido mas prisa al comienzo pero mas alla de eso considero que mi rendimiento en el grupo ha sido correcto
+A la hora de describir mi desempeño creo que he sido resolutivo, incluso mas de ayuda de lo que me esperaba, creo que ha habido momentos donde podría haber estado mas atento o mas activo al igual que teniendo en cuenta mi experiencia en esta asignatura haber metido mas prisa al comienzo pero mas alla de eso considero que mi rendimiento en el grupo ha sido correcto.
+
+---
 
 -**Lucía**
 
@@ -88,11 +114,27 @@ En conclusión, más allá del contenido del código y la práctica, valoro espe
 
 Me siento muy orgullosa del esfuerzo realizado y de la dedicación que le he puesto, y, por tanto, considero que todo este trabajo merece una nota de 9. Estas prácticas han sido una experiencia de aprendizaje que no solo me ha permitido mejorar mis habilidades en temas académicos, sino también a desarrollar una mayor capacidad para trabajar en equipo y adaptarme a los desafíos. Estoy satisfecha con el crecimiento a nivel personal y profesional que he logrado durante esta asignatura.
 
+---
+
+-**Alejandro**
+
+Nota: 9/10
+
+En cuanto a lo personal, considero que he trabajado bastante, dedicando incluso más tiempo del que objetivamente era necesario, en un empeño de tratar de conseguir el mejor trabajo posible, que, afortunadamente, creo que ha tenido sus frutos.
+
+He dedicado muchas noches en vela, sobre todo las del miércoles, antes de la clase de prácticas de ISO2, a tratar de alcanzar el nivel que para cada una creía que era necesario encontrar, a entender el funcionamiento de las ramas con Eclipse, a entender como se conectaba con la terminal el GitHub, a actualizar las ramas, a actualizar la Wiki...
+
+A pesar de las dificultades halladas en el grupo y del gran esfuerzo que he dedicado, debo decir que el trabajo me ha terminado gustando en su contenido, aunque lo he llegado a aborrecer en ocasiones por su tediosidad. Lo cierto es que, si hubiéramos contado con un nivel de compromiso en el grupo igual en todos los casos, lo habría llegado a considerar entretenido. Además, estoy seguro que en mi futuro laboral en más de una vez tendré que echar mano de este proyecto, tanto como para saber lo que he de hacer como lo que debo evitar.
+
+---
+
 -**Elias**:
 
 Nota: 7,5/10
 
 En cuanto a mi trabajo de forma individual creo que en los aspectos que mejor domino  he conseguido aportar al equipo. Es cierto que me ha costado entender el funcionamiento de nuevas herramientas pero gracias a mis compañeros y a tutoriales he conseguido adquirir más conocimientos de los que tenía al principio de curso. 
+
+---
 
 -**Jesús**
  
@@ -103,6 +145,8 @@ En cuanto a mi trabajo individual creo que me merezco un 8 o 8,5.
 Cuando no me salian las cosas siempre me he esforzado en poner mas de mi para sacarlo, he mejorado mis conocimientos de como hacer commits por ejemplo, o de como realizar un nuevo repositorio... Gracias a esto he aprendido a mejorar tambien a trabajar con personas e incluso trabajar con un compañero cuando no teniamos los conocimientos suficientes siempre hemos sacado mas de nosotros y lo hemos sacado. Me alegro mucho de haber hecho este laboratorio y a mejorar mi aprendizaje en cuanto a la ingenieria del software. 
 
 Tambien a parte del codigo y lo practicado, he valorado mucho la manera de trabajar y de dar mas de ti cuando las cosas no me salian como yo queria, de esta manera siempre evitando los obstaculos que nos hemos llevado en el camino, siempre me he sabido reponer y hacer mi trabajo a tiempo.
+
+---
 
 -**Belén**
 
