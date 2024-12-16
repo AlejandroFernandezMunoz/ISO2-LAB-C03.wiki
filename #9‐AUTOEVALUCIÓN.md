@@ -14,7 +14,7 @@ Nota: 5/6
 
 En mi opinión, la nota que nos pondría como grupo, independientemente del contenido del proyecto que hemos ido haciendo y entregando, es un 5/6. 
 
-Aunque al final hemos conseguido sacar la práctica adelante, no hemos trabajo como un equipo.
+Aunque al final hemos conseguido sacar la práctica adelante, no hemos trabajado como un equipo.
 
 Han surgido muchos problemas a lo largo del proyecto y ha sido por la falta de compromiso y responsabilidad por algunos integrantes del grupo,
 lo que ha derivado en muchos días de atraso en la planificación, ya que no se hacían las tareas hasta última hora y cuando surgía algún problema, ya era muy tarde para llegar solucionarlo, y al final lo que se conseguía era aumentar la carga de trabajo para los miembros que sí querían trabajar 
