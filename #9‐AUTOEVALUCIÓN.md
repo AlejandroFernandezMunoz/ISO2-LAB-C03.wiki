@@ -2,6 +2,40 @@
 
 ## 1. Diario del Proyecto  
 
+## Diario de Proyecto
+
+Comenzamos el trabajo sin tener mucha idea de que era lo que exactamente había que hacer. Por este motivo, decidimos, erróneamente, centrarnos en un comienzo con lo que ya conocíamos sobre PUD, fruto de las clases teóricas destinadas a la resolución de ejercicios. 
+
+Debido a esto, empezamos analizando minuciosamente los requisitos indicados en el enunciado de la práctica. De este análisis, obtenemos 9 casos de uso en total y una planificación que, en un comienzo, nos haría concluir nuestro proyecto el 24 de marzo.
+
+Como no sabíamos si el número de casos de uso extraídos era óptimo ni si la fecha final debía ajustarse con la fecha real de entrega, preguntamos a Ismael, y nos dimos cuenta de que teníamos demasiados casos de uso para el tiempo del que disponíamos, así que redujimos el número de 9 a 7, aunque sin tener muy claro aún si eran suficientes o debíamos restar alguno más. Además, Ismael confirmó nuestras sospechas y nos aseguró que si no queríamos suspender, debíamos ajustarlo a la fecha real de entrega, el 16 de diciembre.
+
+En consecuencia, procedimos a ajustarlo tal y como nos dijo, y elaboramos la planificación y los casos de uso con los que hasta el día de hoy hemos trabajado. Cuando llegamos a este punto, nos dimos cuenta de que habíamos sobrepasado el tiempo con mucho que deberíamos haber empleado en este aspecto, percepción que confirmamos posteriormente cuando en un control de proyectos, Ismael nos dijo que no debíamos centrarnos tanto en la exactitud de casos de uso, puesto que nos estaba haciendo perder un tiempo muy necesario que después íbamos a echar en falta. Y tenía mucha razón, puesto que, fijándonos en la nueva planficación que habíamos hecho, para esas alturas deberíamos ir al menos por la Iteración 5.
+
+En ese momento, nos entraron súbitamente las prisas, al saber el dato de que la próxima semana se empezaba con el testing y nosotros tan sólo teníamos hecha en ese momento la Iteración 0. Como fruto de esas prisas, yo, Alejandro, hice la iteración 1 para tener la línea base del proyecto sobre el que elaboraríamos un plan de choque para ponernos al día lo antes posible, que consistía en repartir las iteraciones a realizar de la siguiente manera:
+
+| Iteración       | Encargado     |
+| --------------- | ------------- |
+| **Iteración 1** | Alejandro     |
+| **Iteración 2** | Elías y Jesús |
+| **Iteración 3** | Arturo        |
+| **Iteración 4** | Belén         |
+| **Iteración 5** | Elías y Jesús |
+| **Iteración 6** | Lucía         |
+| **Iteración 7** | Alejandro     |
+
+Para seguir además la evolución del proyecto, creamos 3 issues, a modo de grupo de trabajo, donde recogeríamos los posibles problemas que pudieran surgirnos durante el desarrollo de cada iteración, aunque finalmente, acabamos resolviéndolos por WhatsApp.
+
+Este plan de choque inicialmente estaba pensado para ponerse al día en una semana desde el día 21/11 que yo, Alejandro, hice el commit de la Iteración 1, nuestro primer commit. Para tal efecto, celebramos una reunión el miércoles 26/11 en la que todos estuvimos de acuerdo en que este plan de choque era necesario, y que en un plazo de una semana debía estar hecho, es decir, para alrededor del 03/12, sin embargo, debido a retrasos de diversa índole entre los miembros del grupo, finalmente el último commit se hizo el 10/12, una semana más tarde. De nuevo íbamos con retraso, y faltaban 6 días para la entrega del proyecto. 
+
+Debido a ello, decidimos comenzar con el testing sin más tardar el 11/12, estableciendo una nueva planificación para la elaboración del testing, que pretendía respetar la separación entre el implementador del código y el tester, obteniendo esta tabla:
+
+![image](https://github.com/user-attachments/assets/c65c3db2-f53c-45cb-8faf-3cfdf55bf981)
+
+Así, acordamos todos que para el 15/12 debían estar hechas, y al final, no sin incovenientes de por medio, conseguimos hacerlo.
+
+Ya hablando en presente, hoy nos damos cuenta de que, aunque todas las iteraciones están hechas, falta hacer el merge final y etiquetar los commits realizados como versiones, de modo que nos ponemos a ello y finalmente damos por acabada la práctica, en la que, a pesar de estos inconvenientes, creemos que ha quedado bastante decente.
+
 ## 2. Autoevaluación como Grupo 
 ### Introducción  
 Queremos expresar nuestra opinión sobre el laboratorio de ISO2 basándonos en nuestra experiencia. 
