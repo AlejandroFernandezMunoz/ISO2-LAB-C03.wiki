@@ -50,7 +50,7 @@ Nota 9/10
 
 Al comienzo del proyecto nos costó bastante arrancar ya que no salíamos realmente lo que teníamos que hacer y lo que estábamos haciendo era dar palos de ciego. Hubo una semana que sí que empezamos a entender todo mejor y ahí fue cuando cambiamos el chip y empezamos todos a trabajar, a partir de ese momento si que considero que nos hemos organizado bastante bien como grupo y hemos trabajado de forma eficaz. Destacar la figura de algunos miembros del grupo que sin ellos no hubiera sido posible sacar el trabajo adelante, ayudándonos con herramientas que son difíciles de entender ya que considero que en clase se deberían enfocar a enseñar ejemplos prácticos de las herramientas utilizadas. 
 
-_**Jesús**
+-**Jesús**
 
 Creo que deberíamos recibir una nota de 8,5 hemos trabajado mucho en este proyecto, cuando las cosas no nos salían nos hemos apoyado unos en otros y hemos sabido aprender y mejorar como grupo, siempre estaba el uno para el otro y viceversa, incluso así nos hemos reforzado como grupo y hemos echo un grupo con el que poder contar para lo que me resta de carrera, incluso así me llevare unos amigos, me alegro mucho de haber cogido este grupo y que me conozcan de como he sido y mi manera de trabajar. En cuanto al trabajo en grupo ha estado muy bien, es divertido pero a veces es un poco agotable, a mi me ha gustado mucho hacer un trabajo de estos como grupo, la verdad que ha estado muy bien y me alegro mucho de haber compartido este laboratorio con este grupo.
 
@@ -84,7 +84,7 @@ Nota: 7,5/10
 
 En cuanto a mi trabajo de forma individual creo que en los aspectos que mejor domino  he conseguido aportar al equipo. Es cierto que me ha costado entender el funcionamiento de nuevas herramientas pero gracias a mis compañeros y a tutoriales he conseguido adquirir más conocimientos de los que tenía al principio de curso. 
 
-_**Jesús**
+-**Jesús**
 
 En cuanto a mi trabajo individual creo que me merezco un 8 o 8,5. Cuando no me salian las cosas siempre me he esforzado en poner mas de mi para sacarlo, he mejorado mis conocimientos de como hacer commits por ejemplo, o de como realizar un nuevo repositorio... Gracias a esto he aprendido a mejorar tambien a trabajar con personas e incluso trabajar con un compañero cuando no teniamos los conocimientos suficientes siempre hjemos sacado mas de nosotros y lo hemos sacado. Me alegro mucho de haber hecho este laboratorio y a mejorar mi aprendizaje en cuanto a la ingenieria del software. Tambien a parte del codigo y lo practicado, he valorado mucho la manera de trabajar y de dar mas de ti cuando las cosas no me salian como yo queria, de esta manera siempre evitando los obstaculos que nos hemos llevado en el camino, siempre me he sabido reponer y hacer mi trabajo a tiempo.
 
