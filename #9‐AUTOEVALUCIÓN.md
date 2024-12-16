@@ -6,13 +6,13 @@
 ### Introducción  
 Queremos expresar nuestra opinión sobre el laboratorio de ISO2 basándonos en nuestra experiencia. 
 
-Pensamos que nuestro desempeño merece una calificación general de 8/9, valorando el esfuerzo realizado a pesar de todos los problemas que han surgido y la falta de experiencia tanto al trabajar en grupo como con las aplicaciones y programas utilizados a lo largo de las prácticas.
+Pensamos que nuestro desempeño merece una calificación general de 8-9/10, valorando el esfuerzo realizado a pesar de todos los problemas que han surgido y la falta de experiencia tanto al trabajar en grupo como con las aplicaciones y programas utilizados a lo largo de las prácticas.
 
 -**Lucía**
 
-Nota: 5/6
+Nota: 5-6/10
 
-En mi opinión, la nota que nos pondría como grupo, independientemente del contenido del proyecto que hemos ido haciendo y entregando, es un 5/6. 
+En mi opinión, la nota que nos pondría como grupo, independientemente del contenido del proyecto que hemos ido haciendo y entregando, es un 5-6/10. 
 
 Aunque al final hemos conseguido sacar la práctica adelante, no hemos trabajado como un equipo.
 
@@ -38,7 +38,7 @@ Por todo esto pienso que, aunque el proyecto es muy completo y sirve para evalua
 
 -**Arturo**
 
-Nota: 8
+Nota: 8/10
 
 Yo pienso que la nota que deberíamos recibir se debería situar sobre el 8, en mi opinión hemos trabajado de manera conjunta y bastante eficaz par lo que me esperaba y aunque hallamos tenido nuestros fallos de organización pienso que hemos sabido sobrellevarlos fantásticamente recuperando un tiempo atrasado en un punto que se veía imposible. También querría decir que todo ha salido en gran parte gracias al trabajo y las noches en vela de Alex como organizador y coordinador y el apoyo de Lucia sin los cuales creo firmemente que nos hubiera ido mucho peor. A fin de cuentas ha sido un trabajo tanto desafiante como entretenido teniendo sus momentos buenos y malos, creo que se debería de dar mucha mas caña al principio, sobre todo para arrancar que es lo que mas cuesta porque una vez entiendes el funcionamiento de todo el trabajo se hace mucho mas liviano. 
 
@@ -52,7 +52,7 @@ Al comienzo del proyecto nos costó bastante arrancar ya que no salíamos realme
 
 -**Jesús**
 
- Nota: 8,5
+ Nota: 8,5/10
 
 Creo que deberíamos recibir una nota de 8,5 hemos trabajado mucho en este proyecto, cuando las cosas no nos salían nos hemos apoyado unos en otros y hemos sabido aprender y mejorar como grupo, siempre estaba el uno para el otro y viceversa, incluso así nos hemos reforzado como grupo y hemos echo un grupo con el que poder contar para lo que me resta de carrera, incluso así me llevare unos amigos, me alegro mucho de haber cogido este grupo y que me conozcan de como he sido y mi manera de trabajar. En cuanto al trabajo en grupo ha estado muy bien, es divertido pero a veces es un poco agotable, a mi me ha gustado mucho hacer un trabajo de estos como grupo, la verdad que ha estado muy bien y me alegro mucho de haber compartido este laboratorio con este grupo.
 
@@ -60,13 +60,13 @@ Creo que deberíamos recibir una nota de 8,5 hemos trabajado mucho en este proye
 
 -**Arturo**
 
-  Nota: 8
+  Nota: 8/10
 
 A la hora de describir mi desempeño creo que he sido resolutivo, incluso mas de ayuda de lo que me esperaba, creo que ha habido momentos donde podría haber estado mas atento o mas activo al igual que teniendo en cuenta mi experiencia en esta asignatura haber metido mas prisa al comienzo pero mas alla de eso considero que mi rendimiento en el grupo ha sido correcto
 
 -**Lucía**
 
-  Nota: 9
+  Nota: 9/10
 
 En este proyecto, he trabajado muchísimo, dedicándole bastante más tiempo del que debería.
 
@@ -90,7 +90,7 @@ En cuanto a mi trabajo de forma individual creo que en los aspectos que mejor do
 
 -**Jesús**
  
-  Nota: 8/8,5
+  Nota: 8-8,5/10
 
 En cuanto a mi trabajo individual creo que me merezco un 8 o 8,5. 
 
