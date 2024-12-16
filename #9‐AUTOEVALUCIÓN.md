@@ -56,6 +56,12 @@ Al comienzo del proyecto nos costó bastante arrancar ya que no salíamos realme
 
 Creo que deberíamos recibir una nota de 8,5 hemos trabajado mucho en este proyecto, cuando las cosas no nos salían nos hemos apoyado unos en otros y hemos sabido aprender y mejorar como grupo, siempre estaba el uno para el otro y viceversa, incluso así nos hemos reforzado como grupo y hemos echo un grupo con el que poder contar para lo que me resta de carrera, incluso así me llevare unos amigos, me alegro mucho de haber cogido este grupo y que me conozcan de como he sido y mi manera de trabajar. En cuanto al trabajo en grupo ha estado muy bien, es divertido pero a veces es un poco agotable, a mi me ha gustado mucho hacer un trabajo de estos como grupo, la verdad que ha estado muy bien y me alegro mucho de haber compartido este laboratorio con este grupo.
 
+-**Belén**
+
+Nota: 9/10
+
+En mi opinión, no pondría un 10 porque sería la perfección y claramente ha habido claros ejemplos de que no lo hemos sido como grupo, pero por mi parte, la experiencia que he tenido con el grupo si que se merece una alta nota ya que he podido trabajar con cada uno de los integrantes y mientras a mi me han ayudado en algunas partes, yo también he tenido la intención de ayudar e intentar compensar como mínimo esas ayudas. Más que una unión de grupo, hemos sido un conjunto de parejas y creo que en esos subgrupos hemos trabajado estupendamente, Lucía se ha entendido mejor con Alejandro, Jesús con Elías y yo con Arturo, el problema era cuando nos teníamos que poner de acuerdo todos juntos porque trabajábamos de forma diferente y creo que el problema principal es que nos hemos tomado el trabajo de formas muy distintas. Mientras que unos nos quedamos con la idea de simular un proyecto y más que hacer un código perfecto, nos consiguiesemos organizar para hacer buenas simulaciones, otros estaban mucho más preocupados porque nos estábamos retrasando porque teníamos que hacer ciertas cosas, o mejorar ciertas cosas cuando no nos habíamos acabado de poner de acuerdo en si eso era lo que teníamos que hacer en vez de hacerlo de otra forma. Aún así, hemos sacado el proyecto, y por tanto, significa que en algún momento nos hemos tenido que poner de acuerdo como grupo, hemos terminado trabajando todos con todos y por el resultado que ha quedado, creo que no es para menos.
+
 ## 3. Autoevaluación Personal 
 
 -**Arturo**
@@ -97,6 +103,12 @@ En cuanto a mi trabajo individual creo que me merezco un 8 o 8,5.
 Cuando no me salian las cosas siempre me he esforzado en poner mas de mi para sacarlo, he mejorado mis conocimientos de como hacer commits por ejemplo, o de como realizar un nuevo repositorio... Gracias a esto he aprendido a mejorar tambien a trabajar con personas e incluso trabajar con un compañero cuando no teniamos los conocimientos suficientes siempre hemos sacado mas de nosotros y lo hemos sacado. Me alegro mucho de haber hecho este laboratorio y a mejorar mi aprendizaje en cuanto a la ingenieria del software. 
 
 Tambien a parte del codigo y lo practicado, he valorado mucho la manera de trabajar y de dar mas de ti cuando las cosas no me salian como yo queria, de esta manera siempre evitando los obstaculos que nos hemos llevado en el camino, siempre me he sabido reponer y hacer mi trabajo a tiempo.
+
+-**Belén**
+
+Nota: 8,5/10
+
+A pesar de al principio no tener muy claro lo que tenía que hacer, he intentado dar mi opinión y trabajar para hacer las cosas bien según mi criterio, si no me merezco más nota es porque de lo que ha quedado al final y no de lo que yo personalmente esperaba que era este trabajo, hay menos de mi mano de lo que me gustaría, aún así, he hecho todas las tareas que se me han asignado de la mejor manera. Y me quedo muy satisfecha con mi trabajo, que tampoco ha sido poco aún así, y con todo lo aprendido. Aunque también puntualizo, que me hubiese gustado mucho más aprendizaje en la clase porque por mi parte, ha sido una odisea incluso solamente instalar los programas y he echado un poco en falta que nos enseñasen a utilizar las herramientas un poco más para pelearnos aunque sea 1 día menos con cada nueva fase del proyecto.
 
 ## 4. Evaluación de la Asignatura  
 
